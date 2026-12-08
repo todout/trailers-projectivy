@@ -4,6 +4,58 @@
       "category": "Últimos fondos de tu TV",
       "items": [
         {
+          "title": "El secuestro de Toos van der Valk",
+          "subtitle": "SERIE • 2026 • Miniserie",
+          "media_type": "SERIE",
+          "year": "2026",
+          "extra_info": "Miniserie",
+          "poster_url": "https://image.tmdb.org/t/p/w500/yTn41duVqEmiBimV3itSyOpUPnU.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
+          "overview": "Tras el secuestro en 1982 de la matriarca de un poderoso imperio hotelero neerlandés, su familia hará lo imposible para conseguir su rescate",
+          "youtube_id": "XWwGKye9aMw",
+          "trailer_url": "https://www.youtube.com/watch?v=XWwGKye9aMw",
+          "provider": "Reddit r/IMDB_esp"
+        },
+        {
+          "title": "La ley de Alicia",
+          "subtitle": "SERIE • 2026 • 1 Temporada",
+          "media_type": "SERIE",
+          "year": "2026",
+          "extra_info": "1 Temporada",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/yb58l4VGT687EbQAYjc6ecPRjmg.jpg",
+          "overview": "Alicia retoma la abogacía tras ver que su vida se desmorona, y entonces comprende que, mientras rehace su carrera, se redefine a sí misma.",
+          "youtube_id": "nkodVSNUF9c",
+          "trailer_url": "https://www.youtube.com/watch?v=nkodVSNUF9c",
+          "provider": "Reddit r/IMDB_esp"
+        },
+        {
+          "title": "El botín",
+          "subtitle": "PELÍCULA • 2026 • 1h 53m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 53m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/55C5loKFkw7Cj0nMLWux4FJCRHI.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
+          "overview": "El descubrimiento de varios millones de dólares en efectivo en un zulo abandonado de Miami quiebra la confianza de un grupo de policías. Ahora, todo y todos están bajo sospecha.",
+          "youtube_id": "QyNsK7ds8uU",
+          "trailer_url": "https://www.youtube.com/watch?v=QyNsK7ds8uU",
+          "provider": "Reddit r/IMDB_esp"
+        },
+        {
+          "title": "Hombre de guerra",
+          "subtitle": "PELÍCULA • 2026 • 1h 51m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 51m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7GgfYK5bd66Er4LIVXc3u1DPxP9.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/jEvff0AJue5DtzNd2rvFDgSNVuH.jpg",
+          "overview": "Cuando una trabajadora humanitaria desaparece en las primeras horas de la guerra en Ucrania, un antiguo agente de los Navy SEAL y de la CIA cruza el país destrozado para llevarla de vuelta. Se enfrenta a mercenarios que se enfrentan a sus casas, líneas de batalla cambiantes y fantasmas que creía haber dejado atrás.",
+          "youtube_id": "7Y-ffN5O1ZQ",
+          "trailer_url": "https://www.youtube.com/watch?v=7Y-ffN5O1ZQ",
+          "provider": "Reddit r/IMDB_esp"
+        },
+        {
           "title": "El claroscuro",
           "subtitle": "SERIE • 2026 • 1 Temporada",
           "media_type": "SERIE",
@@ -27,19 +79,6 @@
           "overview": "La historia comienza tras el brutal asesinato de cuatro niños en Polonia. El caso sitúa a la comandante e investigadora principal Anna Berz y a la psiquiatra Agnieszka Grabska ante la misión de evaluar la salud mental del principal sospechoso, Mariusz Trynkiewicz. Bajo presión, ambas toman una decisión profesional que marcará y fracturará su relación.",
           "youtube_id": "b2RmfDv1TFw",
           "trailer_url": "https://www.youtube.com/watch?v=b2RmfDv1TFw",
-          "provider": "Reddit r/IMDB_esp"
-        },
-        {
-          "title": "El botín",
-          "subtitle": "PELÍCULA • 2026 • 1h 53m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 53m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/55C5loKFkw7Cj0nMLWux4FJCRHI.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
-          "overview": "El descubrimiento de varios millones de dólares en efectivo en un zulo abandonado de Miami quiebra la confianza de un grupo de policías. Ahora, todo y todos están bajo sospecha.",
-          "youtube_id": "QyNsK7ds8uU",
-          "trailer_url": "https://www.youtube.com/watch?v=QyNsK7ds8uU",
           "provider": "Reddit r/IMDB_esp"
         },
         {
@@ -90,8 +129,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/dlpWn4myksmqq5wolzHmdlKgUjI.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
           "overview": "Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.",
-          "youtube_id": "GceqsRFDsbQ",
-          "trailer_url": "https://www.youtube.com/watch?v=GceqsRFDsbQ",
+          "youtube_id": "qfyjbS1oC6k",
+          "trailer_url": "https://www.youtube.com/watch?v=qfyjbS1oC6k",
           "provider": "Reddit r/IMDB_esp"
         },
         {
@@ -122,13 +161,13 @@
         },
         {
           "title": "Orgullo y prejuicio",
-          "subtitle": "SERIE • 2026 • Miniserie",
+          "subtitle": "SERIE • 1995 • Miniserie",
           "media_type": "SERIE",
-          "year": "2026",
+          "year": "1995",
           "extra_info": "Miniserie",
-          "poster_url": "https://image.tmdb.org/t/p/w500/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-          "overview": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fKUTpRxv1mnedNtHTufzWR37WkA.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/6d1yCaiI7AexmtGX2vORqEbZ0oV.jpg",
+          "overview": "Miniserie de TV de 6 episodios. Adaptación en formato miniserie de la famosa novela de Jane Austen ambientada a comienzos del siglo XIX, en la que los prejuicios y las diferencias sociales constituyen un obstáculo casi insalvable en las relaciones amorosas.",
           "youtube_id": "JrZuEkH4dhE",
           "trailer_url": "https://www.youtube.com/watch?v=JrZuEkH4dhE",
           "provider": "Reddit r/IMDB_esp"
@@ -288,45 +327,6 @@
           "youtube_id": "vTA_MQzWz3w",
           "trailer_url": "https://www.youtube.com/watch?v=vTA_MQzWz3w",
           "provider": "Reddit r/IMDB_esp"
-        },
-        {
-          "title": "Ángeles cotidianos",
-          "subtitle": "PELÍCULA • 2024 • 1h 58m",
-          "media_type": "PELÍCULA",
-          "year": "2024",
-          "extra_info": "1h 58m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/x1jkzJGnerhMrweZsoCVgefPQ0L.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/rBo0yYQTruIYEuXdyCAyVVlNb2H.jpg",
-          "overview": "Inspirada en la historia real de una peluquera que, sin ayuda de nadie, intentó reunir a toda una comunidad para ayudar a un padre viudo a intentar salvar la vida de su pequeña hija gravemente enferma.",
-          "youtube_id": "v9HQin8mxaM",
-          "trailer_url": "https://www.youtube.com/watch?v=v9HQin8mxaM",
-          "provider": "Reddit r/IMDB_esp"
-        },
-        {
-          "title": "The Crow Girl",
-          "subtitle": "SERIE • 2025 • 2 Temporadas",
-          "media_type": "SERIE",
-          "year": "2025",
-          "extra_info": "2 Temporadas",
-          "poster_url": "https://image.tmdb.org/t/p/w500/9vCFSNwql5Be5W1LrS7hGVZYnbm.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/qNvL8eup1eTFeKXEG402mjxNAzU.jpg",
-          "overview": "La detective Jeanette Kihlberg investiga el asesinato de un joven inmigrante enfrentándose a los obstáculos de un fiscal y de un cuerpo de policía. Dos niños más aparecen mutilados y se descubre la existencia de un asesino en serie.",
-          "youtube_id": "UI1SXwGLQuw",
-          "trailer_url": "https://www.youtube.com/watch?v=UI1SXwGLQuw",
-          "provider": "Reddit r/IMDB_esp"
-        },
-        {
-          "title": "A.mar, donde el amor teje sus redes",
-          "subtitle": "SERIE • 2025 • 1 Temporada",
-          "media_type": "SERIE",
-          "year": "2025",
-          "extra_info": "1 Temporada",
-          "poster_url": "https://image.tmdb.org/t/p/w500/bPXEgBoxbLtUAbbGsG7P7xolSxb.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/wstv4u10ylaMdnnPi50lMx8f9le.jpg",
-          "overview": "Estrella, madre soltera, regresa al pequeño pueblo pesquero de su juventud tras la muerte de su padre. Se enamora de Fabián, padre viudo y pescador, y se enfrenta a un huracán de problemas que ponen en riesgo el bienestar de sus familias.",
-          "youtube_id": "zP-Uqi-FA30",
-          "trailer_url": "https://www.youtube.com/watch?v=zP-Uqi-FA30",
-          "provider": "Reddit r/IMDB_esp"
         }
       ]
     },
@@ -334,55 +334,16 @@
       "category": "Recomendado para Ti",
       "items": [
         {
-          "title": "La sociedad de la nieve",
-          "subtitle": "PELÍCULA • 2023 • 2h 23m",
+          "title": "El botín",
+          "subtitle": "PELÍCULA • 2026 • 1h 53m",
           "media_type": "PELÍCULA",
-          "year": "2023",
-          "extra_info": "2h 23m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
-          "overview": "El 13 de octubre de 1972, el vuelo 571 de la Fuerza Aérea Uruguaya, fletado para llevar a un equipo de rugby a Chile, se estrella en un glaciar en el corazón de los Andes.",
-          "youtube_id": "l9tP4M8URhQ",
-          "trailer_url": "https://www.youtube.com/watch?v=l9tP4M8URhQ",
-          "provider": "Recomendado para Ti"
-        },
-        {
-          "title": "Sugar",
-          "subtitle": "SERIE • 2024 • 2 Temporadas • 16 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2024",
-          "extra_info": "2 Temporadas • 16 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/hL8GNwTjFlvB3nyMuIYldLWWYb5.jpg",
-          "overview": "John Sugar es un detective privado que se adentra en los barrios más oscuros de L.A., aunque él solo ve lo bueno de la humanidad. A Sugar lo acecha un secreto demasiado peligroso.",
-          "youtube_id": "bb_UeDI7rT4",
-          "trailer_url": "https://www.youtube.com/watch?v=bb_UeDI7rT4",
-          "provider": "Recomendado para Ti"
-        },
-        {
-          "title": "Severance",
-          "subtitle": "SERIE • 2022 • 2 Temporadas • 19 cap. • 48m",
-          "media_type": "SERIE",
-          "year": "2022",
-          "extra_info": "2 Temporadas • 19 cap. • 48m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/wrZjYKxObEaWZmjB7scQMYo40o8.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
-          "overview": "Mark Scout dirige un equipo en Lumon Industries cuyos empleados se han sometido a un procedimiento quirúrgico que separa sus recuerdos entre trabajo y vida personal. Este arriesgado experimento de conciliación es puesto en tela de juicio cuando Mark se encuentra envuelto en un misterio que le obligará a confrontar la verdadera naturaleza de su trabajo y de sí mismo.",
-          "youtube_id": "69p1h2en2OI",
-          "trailer_url": "https://www.youtube.com/watch?v=69p1h2en2OI",
-          "provider": "Recomendado para Ti"
-        },
-        {
-          "title": "La casa del dragón",
-          "subtitle": "SERIE • 2022 • 26 cap. • 19m",
-          "media_type": "SERIE",
-          "year": "2022",
-          "extra_info": "26 cap. • 19m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/8MaxftF69sEAAD5673vTjIl8yT3.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
-          "overview": "Basada en el libro 'Fuego y Sangre' de George R.R. Martin. La serie se centra en la casa Targaryen, trescientos años antes de los eventos vistos en 'Juego de Tronos'.",
-          "youtube_id": "n9ANzBmOxho",
-          "trailer_url": "https://www.youtube.com/watch?v=n9ANzBmOxho",
+          "year": "2026",
+          "extra_info": "1h 53m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/55C5loKFkw7Cj0nMLWux4FJCRHI.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
+          "overview": "El descubrimiento de varios millones de dólares en efectivo en un zulo abandonado de Miami quiebra la confianza de un grupo de policías. Ahora, todo y todos están bajo sospecha.",
+          "youtube_id": "QyNsK7ds8uU",
+          "trailer_url": "https://www.youtube.com/watch?v=QyNsK7ds8uU",
           "provider": "Recomendado para Ti"
         },
         {
@@ -399,16 +360,16 @@
           "provider": "Recomendado para Ti"
         },
         {
-          "title": "Los renglones torcidos de Dios",
-          "subtitle": "PELÍCULA • 2022 • 1h 38m",
-          "media_type": "PELÍCULA",
+          "title": "La casa del dragón",
+          "subtitle": "SERIE • 2022 • 26 cap. • 19m",
+          "media_type": "SERIE",
           "year": "2022",
-          "extra_info": "1h 38m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/vCBC2DX5jQjPpVe9oqeCa19l1Fo.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/lHhRU3jEnju4pKibOeYOgxaEw2y.jpg",
-          "overview": "Una familia danesa visita a una familia holandesa que conocieron en unas vacaciones. Lo que se suponía que iba a ser un fin de semana idílico comienza a desmoronarse lentamente a medida que los daneses intentan mantenerse educados frente a lo desagradable.",
-          "youtube_id": "VpZjyY4wPi0",
-          "trailer_url": "https://www.youtube.com/watch?v=VpZjyY4wPi0",
+          "extra_info": "26 cap. • 19m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/8MaxftF69sEAAD5673vTjIl8yT3.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+          "overview": "Basada en el libro 'Fuego y Sangre' de George R.R. Martin. La serie se centra en la casa Targaryen, trescientos años antes de los eventos vistos en 'Juego de Tronos'.",
+          "youtube_id": "n9ANzBmOxho",
+          "trailer_url": "https://www.youtube.com/watch?v=n9ANzBmOxho",
           "provider": "Recomendado para Ti"
         },
         {
@@ -425,6 +386,32 @@
           "provider": "Recomendado para Ti"
         },
         {
+          "title": "Duna: Parte dos",
+          "subtitle": "PELÍCULA • 2024 • 1h 48m",
+          "media_type": "PELÍCULA",
+          "year": "2024",
+          "extra_info": "1h 48m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xCHmhHeO7aOCMlzcNukGH6Q7EiD.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+          "overview": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+          "youtube_id": "ni55SHApxhA",
+          "trailer_url": "https://www.youtube.com/watch?v=ni55SHApxhA",
+          "provider": "Recomendado para Ti"
+        },
+        {
+          "title": "Los renglones torcidos de Dios",
+          "subtitle": "PELÍCULA • 2022 • 1h 38m",
+          "media_type": "PELÍCULA",
+          "year": "2022",
+          "extra_info": "1h 38m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vCBC2DX5jQjPpVe9oqeCa19l1Fo.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/lHhRU3jEnju4pKibOeYOgxaEw2y.jpg",
+          "overview": "Una familia danesa visita a una familia holandesa que conocieron en unas vacaciones. Lo que se suponía que iba a ser un fin de semana idílico comienza a desmoronarse lentamente a medida que los daneses intentan mantenerse educados frente a lo desagradable.",
+          "youtube_id": "VpZjyY4wPi0",
+          "trailer_url": "https://www.youtube.com/watch?v=VpZjyY4wPi0",
+          "provider": "Recomendado para Ti"
+        },
+        {
           "title": "Fundación",
           "subtitle": "SERIE • 2021 • 2 Temporadas • 30 cap. • 48m",
           "media_type": "SERIE",
@@ -438,6 +425,32 @@
           "provider": "Recomendado para Ti"
         },
         {
+          "title": "Terapia alternativa",
+          "subtitle": "SERIE • 2021 • 1 Temporada • 17 cap. • 39m",
+          "media_type": "SERIE",
+          "year": "2021",
+          "extra_info": "1 Temporada • 17 cap. • 39m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kWete6wKQJB90idzRN5MLon1Pd8.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/vW7YFbpHDSkKLHwEbgPMCohbVLz.jpg",
+          "overview": "Selva es una consejera matrimonial excéntrica que se ha hecho famosa por sus sesiones poco convencionales. Pero la carrera de Selva se topa con un obstáculo cuando trata a Elías y a Malena, una joven pareja que busca orientación para separarse.",
+          "youtube_id": "lX15xJHRVtA",
+          "trailer_url": "https://www.youtube.com/watch?v=lX15xJHRVtA",
+          "provider": "Recomendado para Ti"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "subtitle": "PELÍCULA • 2023 • 2h 23m",
+          "media_type": "PELÍCULA",
+          "year": "2023",
+          "extra_info": "2h 23m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
+          "overview": "El 13 de octubre de 1972, el vuelo 571 de la Fuerza Aérea Uruguaya, fletado para llevar a un equipo de rugby a Chile, se estrella en un glaciar en el corazón de los Andes.",
+          "youtube_id": "l9tP4M8URhQ",
+          "trailer_url": "https://www.youtube.com/watch?v=l9tP4M8URhQ",
+          "provider": "Recomendado para Ti"
+        },
+        {
           "title": "El Reino",
           "subtitle": "SERIE • 2021 • 1 Temporada • 719 cap. • 20m",
           "media_type": "SERIE",
@@ -446,21 +459,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/gG7VzFKAOuGqCJyHQJRTn9f7UMl.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/5772mIxerrOtleSmFadAV8RyXQZ.jpg",
           "overview": "Hailing from a middle-class family, Lakshmi’s life is upended when she realises that her marriage to Rishi Oberoi, an industrialist’s son, is a sham to keep his death at bay.",
-          "youtube_id": "XXqHt-WiAVI",
-          "trailer_url": "https://www.youtube.com/watch?v=XXqHt-WiAVI",
-          "provider": "Recomendado para Ti"
-        },
-        {
-          "title": "El botín",
-          "subtitle": "PELÍCULA • 2026 • 1h 45m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/28hTjQCq0ul6WUR22qRsWEeuxlj.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/kwNIQW7egAmI66sb0zIugMbpCfU.jpg",
-          "overview": "El descubrimiento de varios millones de dólares en efectivo en un zulo abandonado de Miami quiebra la confianza de un grupo de policías. Ahora, todo y todos están bajo sospecha.",
-          "youtube_id": "QyNsK7ds8uU",
-          "trailer_url": "https://www.youtube.com/watch?v=QyNsK7ds8uU",
+          "youtube_id": "QMWtJ3Mx-8g",
+          "trailer_url": "https://www.youtube.com/watch?v=QMWtJ3Mx-8g",
           "provider": "Recomendado para Ti"
         },
         {
@@ -477,19 +477,6 @@
           "provider": "Recomendado para Ti"
         },
         {
-          "title": "El irlandés",
-          "subtitle": "PELÍCULA • 2019 • 1h 45m",
-          "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "1h 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/sNilmIAwBbH0DmBOWBS6gWvNDex.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/1RDto0tLo8Fhq7OcwgDaM7nECb7.jpg",
-          "overview": "Pennsylvania, 1956. Frank Sheeran, un veterano de guerra de origen irlandés que trabaja como camionero, conoce accidentalmente al mafioso Russell Bufalino. Una vez convertido en su hombre de confianza, Bufalino envía a Frank a Chicago con el encargo de ayudar a Jimmy Hoffa, un poderoso líder sindical relacionado con el crimen organizado, con quien Frank mantendrá una estrecha amistad durante casi veinte años.",
-          "youtube_id": "7strG6Gmoos",
-          "trailer_url": "https://www.youtube.com/watch?v=7strG6Gmoos",
-          "provider": "Recomendado para Ti"
-        },
-        {
           "title": "Knives Out",
           "subtitle": "PELÍCULA • 2019 • 1h 45m",
           "media_type": "PELÍCULA",
@@ -500,32 +487,6 @@
           "overview": "Cuando el renombrado novelista de misterio Harlan Thrombey es encontrado muerto en su mansión justo después de su 85 cumpleaños, el inquisitivo y cortés detective Benoit Blanc es misteriosamente reclutado para investigar. Se moverá entre una red de pistas falsas y mentiras interesadas para tratar de descubrir la verdad tras la prematura muerte del escritor.",
           "youtube_id": "WoB-N1h4NlQ",
           "trailer_url": "https://www.youtube.com/watch?v=WoB-N1h4NlQ",
-          "provider": "Recomendado para Ti"
-        },
-        {
-          "title": "La noche de 12 años",
-          "subtitle": "PELÍCULA • 2018 • 1h 45m",
-          "media_type": "PELÍCULA",
-          "year": "2018",
-          "extra_info": "1h 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/mPipNlgQ63KmDEmKzMtKgF9cgBw.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/cdGuUnVxlngUNjfl7APfZLrQiZx.jpg",
-          "overview": "Año 1973. Uruguay está bajo el poder de la dictadura militar. Una noche de otoño, nueve presos Tupamaros son sacados de sus celdas en una operación militar secreta. La orden es precisa: \"como no pudimos matarles, vamos a volverles locos\". Los tres hombres permanecerán aislados durante 12 años. Durante más de una década, los presos permanecerán aislados en diminutas celdas en dónde pasarán la mayoría del tiempo encapuchados, atados, en silencio, privados de sus necesidades básicas, apenas alimentados, y viendo reducidos al mínimo sus sentidos. Entre ellos estaba Pepe Mújica, quien más tarde llegó a convertirse en presidente de Uruguay.",
-          "youtube_id": "sibdnOVc-fA",
-          "trailer_url": "https://www.youtube.com/watch?v=sibdnOVc-fA",
-          "provider": "Recomendado para Ti"
-        },
-        {
-          "title": "Huye",
-          "subtitle": "SERIE • 2013 • 6 Temporadas • 89 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2013",
-          "extra_info": "6 Temporadas • 89 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/x0BOmMjIslyH9ZP5h2eMOdaZ8QX.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/13kblIK8DnxMurcRDkeyy2sGR7v.jpg",
-          "overview": "Sigue las aventuras de Ragnar Lothbrok, el héroe más grande de su época. La serie narra las sagas de la banda de hermanos vikingos de Ragnar y su familia, cuando él se levanta para convertirse en el rey de las tribus vikingas. Además de ser un guerrero valiente, Ragnar encarna las tradiciones nórdicas de la devoción a los dioses, la leyenda dice que él era un descendiente directo de Odín, el dios de la guerra y los guerreros.",
-          "youtube_id": "xGhKr2uNkI4",
-          "trailer_url": "https://www.youtube.com/watch?v=xGhKr2uNkI4",
           "provider": "Recomendado para Ti"
         },
         {
@@ -542,19 +503,6 @@
           "provider": "Recomendado para Ti"
         },
         {
-          "title": "El lobo de Wall Street",
-          "subtitle": "PELÍCULA • 2013 • 1h 45m",
-          "media_type": "PELÍCULA",
-          "year": "2013",
-          "extra_info": "1h 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uthRoUeTtiep5HCoySlOjQSPCbJ.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
-          "overview": "Película basada en hechos reales del corredor de bolsa neoyorquino Jordan Belfort. A mediados de los años 80, Belfort era un joven honrado que perseguía el sueño americano, pero pronto en la agencia de valores aprendió que lo más importante no era hacer ganar a sus clientes, sino ser ambicioso y ganar una buena comisión. Su enorme éxito y fortuna le valió el mote de \"El lobo de Wall Street\". Dinero. Poder. Mujeres. Drogas. Las tentaciones abundaban y el temor a la ley era irrelevante. Jordan y su manada de lobos consideraban que la discreción era una cualidad anticuada; nunca se conformaban con lo que tenían.",
-          "youtube_id": "DEMZSa0esCU",
-          "trailer_url": "https://www.youtube.com/watch?v=DEMZSa0esCU",
-          "provider": "Recomendado para Ti"
-        },
-        {
           "title": "El jardín de bronce",
           "subtitle": "SERIE • 2017 • 2 Temporadas • 24 cap. • 45m",
           "media_type": "SERIE",
@@ -568,6 +516,71 @@
           "provider": "Recomendado para Ti"
         },
         {
+          "title": "Huye",
+          "subtitle": "SERIE • 2013 • 6 Temporadas • 89 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2013",
+          "extra_info": "6 Temporadas • 89 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/x0BOmMjIslyH9ZP5h2eMOdaZ8QX.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/13kblIK8DnxMurcRDkeyy2sGR7v.jpg",
+          "overview": "Sigue las aventuras de Ragnar Lothbrok, el héroe más grande de su época. La serie narra las sagas de la banda de hermanos vikingos de Ragnar y su familia, cuando él se levanta para convertirse en el rey de las tribus vikingas. Además de ser un guerrero valiente, Ragnar encarna las tradiciones nórdicas de la devoción a los dioses, la leyenda dice que él era un descendiente directo de Odín, el dios de la guerra y los guerreros.",
+          "youtube_id": "xGhKr2uNkI4",
+          "trailer_url": "https://www.youtube.com/watch?v=xGhKr2uNkI4",
+          "provider": "Recomendado para Ti"
+        },
+        {
+          "title": "La noche de 12 años",
+          "subtitle": "PELÍCULA • 2018 • 1h 45m",
+          "media_type": "PELÍCULA",
+          "year": "2018",
+          "extra_info": "1h 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/mPipNlgQ63KmDEmKzMtKgF9cgBw.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/cdGuUnVxlngUNjfl7APfZLrQiZx.jpg",
+          "overview": "Año 1973. Uruguay está bajo el poder de la dictadura militar. Una noche de otoño, nueve presos Tupamaros son sacados de sus celdas en una operación militar secreta. La orden es precisa: \"como no pudimos matarles, vamos a volverles locos\". Los tres hombres permanecerán aislados durante 12 años. Durante más de una década, los presos permanecerán aislados en diminutas celdas en dónde pasarán la mayoría del tiempo encapuchados, atados, en silencio, privados de sus necesidades básicas, apenas alimentados, y viendo reducidos al mínimo sus sentidos. Entre ellos estaba Pepe Mújica, quien más tarde llegó a convertirse en presidente de Uruguay.",
+          "youtube_id": "sibdnOVc-fA",
+          "trailer_url": "https://www.youtube.com/watch?v=sibdnOVc-fA",
+          "provider": "Recomendado para Ti"
+        },
+        {
+          "title": "El irlandés",
+          "subtitle": "PELÍCULA • 2019 • 1h 45m",
+          "media_type": "PELÍCULA",
+          "year": "2019",
+          "extra_info": "1h 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/sNilmIAwBbH0DmBOWBS6gWvNDex.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/1RDto0tLo8Fhq7OcwgDaM7nECb7.jpg",
+          "overview": "Pennsylvania, 1956. Frank Sheeran, un veterano de guerra de origen irlandés que trabaja como camionero, conoce accidentalmente al mafioso Russell Bufalino. Una vez convertido en su hombre de confianza, Bufalino envía a Frank a Chicago con el encargo de ayudar a Jimmy Hoffa, un poderoso líder sindical relacionado con el crimen organizado, con quien Frank mantendrá una estrecha amistad durante casi veinte años.",
+          "youtube_id": "7strG6Gmoos",
+          "trailer_url": "https://www.youtube.com/watch?v=7strG6Gmoos",
+          "provider": "Recomendado para Ti"
+        },
+        {
+          "title": "El lobo de Wall Street",
+          "subtitle": "PELÍCULA • 2013 • 1h 45m",
+          "media_type": "PELÍCULA",
+          "year": "2013",
+          "extra_info": "1h 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uthRoUeTtiep5HCoySlOjQSPCbJ.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
+          "overview": "Película basada en hechos reales del corredor de bolsa neoyorquino Jordan Belfort. A mediados de los años 80, Belfort era un joven honrado que perseguía el sueño americano, pero pronto en la agencia de valores aprendió que lo más importante no era hacer ganar a sus clientes, sino ser ambicioso y ganar una buena comisión. Su enorme éxito y fortuna le valió el mote de \"El lobo de Wall Street\". Dinero. Poder. Mujeres. Drogas. Las tentaciones abundaban y el temor a la ley era irrelevante. Jordan y su manada de lobos consideraban que la discreción era una cualidad anticuada; nunca se conformaban con lo que tenían.",
+          "youtube_id": "DEMZSa0esCU",
+          "trailer_url": "https://www.youtube.com/watch?v=DEMZSa0esCU",
+          "provider": "Recomendado para Ti"
+        },
+        {
+          "title": "Severance",
+          "subtitle": "SERIE • 2022 • 2 Temporadas • 19 cap. • 48m",
+          "media_type": "SERIE",
+          "year": "2022",
+          "extra_info": "2 Temporadas • 19 cap. • 48m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wrZjYKxObEaWZmjB7scQMYo40o8.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
+          "overview": "Mark Scout dirige un equipo en Lumon Industries cuyos empleados se han sometido a un procedimiento quirúrgico que separa sus recuerdos entre trabajo y vida personal. Este arriesgado experimento de conciliación es puesto en tela de juicio cuando Mark se encuentra envuelto en un misterio que le obligará a confrontar la verdadera naturaleza de su trabajo y de sí mismo.",
+          "youtube_id": "69p1h2en2OI",
+          "trailer_url": "https://www.youtube.com/watch?v=69p1h2en2OI",
+          "provider": "Recomendado para Ti"
+        },
+        {
           "title": "Bellas Artes",
           "subtitle": "SERIE • 2024 • 1 Temporada • 12 cap. • 29m",
           "media_type": "SERIE",
@@ -578,19 +591,6 @@
           "overview": "Antonio Dumas, un prestigioso historiador de arte y gestor cultural. Culto y sofisticado, aunque bastante cínico y engreído, es nombrado director de un importante museo de arte contemporáneo en Madrid al salir victorioso en un concurso para ese cargo. Una vez asumida su nueva posición deberá afrontar, en medio de la fauna insólita del mundo del arte, un abanico de circunstancias y conflictos dispares: desde problemas gremiales y presiones políticas, hasta situaciones disparatadas en relación a las exposiciones y a los artistas.",
           "youtube_id": "GETmKHsvTnM",
           "trailer_url": "https://www.youtube.com/watch?v=GETmKHsvTnM",
-          "provider": "Recomendado para Ti"
-        },
-        {
-          "title": "Duna: Parte dos",
-          "subtitle": "PELÍCULA • 2024 • 1h 48m",
-          "media_type": "PELÍCULA",
-          "year": "2024",
-          "extra_info": "1h 48m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/xCHmhHeO7aOCMlzcNukGH6Q7EiD.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
-          "overview": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
-          "youtube_id": "ni55SHApxhA",
-          "trailer_url": "https://www.youtube.com/watch?v=ni55SHApxhA",
           "provider": "Recomendado para Ti"
         }
       ]
