@@ -32,6 +32,16 @@ jobs:
         with:
           gradle-version: '8.5'
 
+      - name: Restaurar Keystore desde GitHub Secrets
+        env:
+          DEBUG_KEYSTORE_BASE64: ${{ secrets.DEBUG_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$DEBUG_KEYSTORE_BASE64" ]; then
+            echo "ERROR: DEBUG_KEYSTORE_BASE64 secret is missing"
+            exit 1
+          fi
+          printf '%s' "$DEBUG_KEYSTORE_BASE64" | base64 -d > app/debug.keystore
+
       - name: Compilar APK (Debug)
         run: gradle assembleDebug
 
