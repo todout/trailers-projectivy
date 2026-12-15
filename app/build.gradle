@@ -19,10 +19,6 @@ android {
 
     signingConfigs {
         debug {
-            debuggable false
-            minifyEnabled true
-            shrinkResources true
-            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             storeFile file('debug.keystore')
             storePassword 'android'
             keyAlias 'androiddebugkey'
@@ -32,11 +28,11 @@ android {
 
     buildTypes {
         debug {
+            signingConfig signingConfigs.debug
             debuggable false
             minifyEnabled true
             shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            signingConfig signingConfigs.debug
         }
         release {
             signingConfig signingConfigs.debug
