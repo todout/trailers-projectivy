@@ -696,15 +696,15 @@
         },
         {
           "title": "Hasta el final",
-          "subtitle": "SERIE • 2005 • 1 Temporada • 13 cap. • 60m",
+          "subtitle": "SERIE • 2026 • 1 Temporada • 8 cap. • 45m",
           "media_type": "SERIE",
-          "year": "2005",
-          "extra_info": "1 Temporada • 13 cap. • 60m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/u9bB7TKDuBn9N0vZcmOqMuCOcjX.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/lmMf0k2U4Zko9IV6qXtSdmnVLRL.jpg",
-          "overview": "Una serie bélica sobre una unidad militar de los EE.UU. en Irak que se enfrenta a los desafíos físicos, emocionales y culturales de ese país.",
-          "youtube_id": "BPCh_4wCe6g",
-          "trailer_url": "https://www.youtube.com/watch?v=BPCh_4wCe6g"
+          "year": "2026",
+          "extra_info": "1 Temporada • 8 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xkx9wU9L0HynhjNYnbdp8CK4Cyh.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/jwCXxvbLno5GrGDA9KvQ22uLziM.jpg",
+          "overview": "Las mejores amigas Debbie y Judith se ven obligadas a huir cuando Debbie descubre que Judith no es contadora forense, ¡sino una asesina internacional! Con una misteriosa figura pisándoles los talones y el esposo de Debbie involucrado en algo profundamente corrupto, se desata una carrera contra el tiempo y un viaje por carretera a través de Europa para desentrañar la verdad y mantenerse con vida.",
+          "youtube_id": "7KzVRBAOK_8",
+          "trailer_url": "https://www.youtube.com/watch?v=7KzVRBAOK_8"
         },
         {
           "title": "Frankenstein",
@@ -732,8 +732,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/mW2qLgX1Z336obi5rWKQFaKw98n.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/4TdmuuwiIiKw3JOjIuhdgYxRXnN.jpg",
           "overview": "Sigue la lucha de Oswald “Oz” Cobb por hacerse con el control de Gotham. Con la ciudad destrozada después del colapso de los diques, Oz busca llenar el vacío de poder que dejó la muerte de Carmine Falcone y darle a su madre Francis la vida que siempre le prometió. Pero antes Oz tendrá que enfrentarse a sus enemigos, incluidos los hijos de Falcone: Sofia y Alberto; la familia Maroni, dirigida por su patriarca encarcelado, Salvatore Maroni; y la propia reputación desmoralizadora de Oz como El Pingüino.",
-          "youtube_id": "RNEt4JPlrFE",
-          "trailer_url": "https://www.youtube.com/watch?v=RNEt4JPlrFE"
+          "youtube_id": "5zEf7JbGp9M",
+          "trailer_url": "https://www.youtube.com/watch?v=5zEf7JbGp9M"
         },
         {
           "title": "Presunto inocente",
@@ -780,8 +780,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/8jClvC5U756Uhd8zDYek50ihO49.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/jZAtLKNZbQZZLm9OLcY9rdZZV5F.jpg",
           "overview": "Un grupo de estudiantes se da cuenta de que tienen que enfrentarse con las pocas existencias que tienen a una situación de crisis extrema. Estos quedan atrapados en el instituto donde estudian mientras que un virus zombie se propaga por todo el mundo.\n\nLa escuela está llena de infectados, pero nadie puede salir de allí. El gupo de amigos deberá hacer todo lo posible para sobrevivir y salir del colegio sanos y salvos cuando el apocalipsis zombie termine.",
-          "youtube_id": "F9nxON8GzMA",
-          "trailer_url": "https://www.youtube.com/watch?v=F9nxON8GzMA"
+          "youtube_id": "UUPWCmPiYj0",
+          "trailer_url": "https://www.youtube.com/watch?v=UUPWCmPiYj0"
         },
         {
           "title": "El asesino",
@@ -861,18 +861,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=gMPEbJQun68"
         },
         {
-          "title": "Los asesinos de la luna",
-          "subtitle": "PELÍCULA • 2023 • 3h 26m",
-          "media_type": "PELÍCULA",
-          "year": "2023",
-          "extra_info": "3h 26m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/731ydMfVJaIyR1bhFEeX7rubqGH.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
-          "overview": "Miembros de la tribu Osage de los Estados Unidos, son asesinados bajo misteriosas circunstancias en la década de 1920 provocando una importante investigación por el FBI involucrando a J. Edgar Hoover.",
-          "youtube_id": "57yrWZt5z2g",
-          "trailer_url": "https://www.youtube.com/watch?v=57yrWZt5z2g"
-        },
-        {
           "title": "La sociedad de la nieve",
           "subtitle": "PELÍCULA • 2023 • 2h 23m",
           "media_type": "PELÍCULA",
@@ -885,88 +873,100 @@
           "trailer_url": "https://www.youtube.com/watch?v=l9tP4M8URhQ"
         },
         {
-          "title": "Shogun",
-          "subtitle": "SERIE • 2024 • 1 Temporada • 10 cap. • 45m",
+          "title": "Mi reno de peluche",
+          "subtitle": "SERIE • 2024 • Miniserie • 7 cap. • 45m",
           "media_type": "SERIE",
           "year": "2024",
-          "extra_info": "1 Temporada • 10 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uIoDvVOQaKjSfz2oihkVS8M7l1v.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
-          "overview": "Ambientada en el Japón de 1600, lord Yoshii Toranaga lucha por su vida mientras que sus enemigos en el Consejo de regentes se alían contra él cuando un misterioso barco europeo aparece abandonado cerca de un pueblo pesquero.",
-          "youtube_id": "uqn6-Bk2Ezs",
-          "trailer_url": "https://www.youtube.com/watch?v=uqn6-Bk2Ezs"
+          "extra_info": "Miniserie • 7 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/jw9nQ72ggrdQHFU3KbtegCi2KJP.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/2qLYxCyxf4fim0X5OqM5FjZqWXu.jpg",
+          "overview": "Cuando un cómico en apuros tiene un gesto amable con una mujer vulnerable, desencadena una obsesión enfermiza que amenaza con destrozar la vida de ambos.",
+          "youtube_id": "vraMiLcAabQ",
+          "trailer_url": "https://www.youtube.com/watch?v=vraMiLcAabQ"
         },
         {
-          "title": "Chernobyl",
-          "subtitle": "SERIE • 2019 • Miniserie • 5 cap. • 45m",
+          "title": "Griselda",
+          "subtitle": "SERIE • 2014 • 2 Temporadas • 139 cap. • 45m",
           "media_type": "SERIE",
-          "year": "2019",
-          "extra_info": "Miniserie • 5 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
-          "overview": "En Abril de 1986, la Central Nuclear de Chernóbil en Ucrania (en aquel entonces, la Unión Soviética), sufrió una explosión masiva que liberó material radioactivo en Bielorrusia, Rusia, Ucrania, así como en zonas de Escandinavia y Europa Central. La serie relata lo que aconteció en 1986, en uno de los mayores desastres provocados por el hombre en la historia reciente, así como los sacrificios realizados para salvar al continente de un desastre sin precedentes.",
-          "youtube_id": "s9APLXM9Ei8",
-          "trailer_url": "https://www.youtube.com/watch?v=s9APLXM9Ei8"
+          "year": "2014",
+          "extra_info": "2 Temporadas • 139 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xkdGdQDXzL6uKDgSJRz3oJqOcrC.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/yec9CEAVgwVLiXHfqMKeMN3pff5.jpg",
+          "overview": "Es una adaptación del libro «La patrona de Pablo Escobar» de José Guarnizo basada en la historia de la narcotraficante colombiana Griselda Blanco, más conocida como \"la reina de la coca\".",
+          "youtube_id": "z2i5i5tmbJc",
+          "trailer_url": "https://www.youtube.com/watch?v=z2i5i5tmbJc"
         },
         {
-          "title": "El precio de la verdad",
-          "subtitle": "PELÍCULA • 2019 • 2h 7m",
-          "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "2h 7m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/qqWh6R1bxntTrEDkgcGonwG0y14.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/jRqHItD7rORpbB0lx2ke8StSntb.jpg",
-          "overview": "Inspirada en una impactante historia real, un tenaz abogado descubre el oscuro secreto que conecta un número creciente de muertes inexplicables con una de las corporaciones más grandes del mundo. En el proceso, arriesga todo: su futuro, su familia y su propia vida, para sacar a la luz la verdad.",
-          "youtube_id": "fYOB8D9xr4U",
-          "trailer_url": "https://www.youtube.com/watch?v=fYOB8D9xr4U"
-        },
-        {
-          "title": "Bohemian Rhapsody",
-          "subtitle": "PELÍCULA • 2018 • 2h 14m",
-          "media_type": "PELÍCULA",
-          "year": "2018",
-          "extra_info": "2h 14m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/gk6IErM0acV6HJRwKZy8ecBoddc.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/dcvbs8z0GEXslC1kCT77x19XDeR.jpg",
-          "overview": "Londres, 1970. El joven Farrokh (al que sus amigos llaman Freddie) vive en Londres, trabaja en el aeropuerto, estudia diseño gráfico y escribe canciones. Un día, tras escuchar al grupo Smile en un bar, se ofrece como cantante de la banda al enterarse de que se han quedado sin vocalista. Los otros miembros de Smile se llaman Brian May y Roger Taylor.",
-          "youtube_id": "LTAIlPsMOs4",
-          "trailer_url": "https://www.youtube.com/watch?v=LTAIlPsMOs4"
-        },
-        {
-          "title": "Ford v Ferrari",
-          "subtitle": "PELÍCULA • 2019 • 2h 33m",
-          "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "2h 33m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/kFkZFPBU7vnDDu4m9eOgk7w9W7O.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
-          "overview": "Se centra en un excéntrico y decidido equipo americano de ingenieros y diseñadores liderados por el visionario automovilístico Carroll Shelby y su conductor británico Ken Miles. Henry Ford II y Lee Iacocca les dan la misión de construir desde cero un nuevo automóvil con el fin de derrocar el dominio de Ferrari en el Campeonato del Mundo de Le Mans de 1966.",
-          "youtube_id": "7S2FOhGVGfE",
-          "trailer_url": "https://www.youtube.com/watch?v=7S2FOhGVGfE"
-        },
-        {
-          "title": "El irlandes",
-          "subtitle": "PELÍCULA • 2019 • 3h 29m",
-          "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "3h 29m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/sNilmIAwBbH0DmBOWBS6gWvNDex.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/1RDto0tLo8Fhq7OcwgDaM7nECb7.jpg",
-          "overview": "Pennsylvania, 1956. Frank Sheeran, un veterano de guerra de origen irlandés que trabaja como camionero, conoce accidentalmente al mafioso Russell Bufalino. Una vez convertido en su hombre de confianza, Bufalino envía a Frank a Chicago con el encargo de ayudar a Jimmy Hoffa, un poderoso líder sindical relacionado con el crimen organizado, con quien Frank mantendrá una estrecha amistad durante casi veinte años.",
-          "youtube_id": "B3cJXk9IaH0",
-          "trailer_url": "https://www.youtube.com/watch?v=B3cJXk9IaH0"
-        },
-        {
-          "title": "Sound of Freedom",
-          "subtitle": "PELÍCULA • 2023 • 2h 11m",
+          "title": "Los asesinos de la luna",
+          "subtitle": "PELÍCULA • 2023 • 3h 26m",
           "media_type": "PELÍCULA",
           "year": "2023",
-          "extra_info": "2h 11m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/aKfNw4vqbI62HAMI04imwAPjC05.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/7JqWWLCajnt6XWCrRlgvtsYP0u6.jpg",
-          "overview": "Tim Ballard, un exagente del gobierno de Estados Unidos, que decide renunciar a su trabajo para dedicar su vida a la lucha contra la explotación infantil.",
-          "youtube_id": "M5W3596a2xo",
-          "trailer_url": "https://www.youtube.com/watch?v=M5W3596a2xo"
+          "extra_info": "3h 26m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/731ydMfVJaIyR1bhFEeX7rubqGH.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
+          "overview": "Miembros de la tribu Osage de los Estados Unidos, son asesinados bajo misteriosas circunstancias en la década de 1920 provocando una importante investigación por el FBI involucrando a J. Edgar Hoover.",
+          "youtube_id": "57yrWZt5z2g",
+          "trailer_url": "https://www.youtube.com/watch?v=57yrWZt5z2g"
+        },
+        {
+          "title": "El caso Asunta",
+          "subtitle": "SERIE • 2024 • Miniserie • 6 cap. • 55m",
+          "media_type": "SERIE",
+          "year": "2024",
+          "extra_info": "Miniserie • 6 cap. • 55m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/mqVwu7nwNyYv6ehdVbRGCkLraUQ.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/sU43u8iWvCT6aQ0Mvi4hB6VkuDg.jpg",
+          "overview": "Cuando un matrimonio denuncia la desaparición de su hija de 12 años, la investigación no tarda en volverse contra ellos.",
+          "youtube_id": "ve9EAJ41zhU",
+          "trailer_url": "https://www.youtube.com/watch?v=ve9EAJ41zhU"
+        },
+        {
+          "title": "Monstruos: La historia de Lyle y Erik Menéndez",
+          "subtitle": "SERIE • 2024 • Miniserie • 9 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2024",
+          "extra_info": "Miniserie • 9 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ziGwbvZvcyy8i3cYNUCDLkQGsU0.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/is3ZdGCPEKTW7IyDe0khvE1nc6R.jpg",
+          "overview": "Este estremecedor drama de crímenes reales investiga la vida de los hermanos Menendez, condenados por el brutal asesinato de sus padres en Beverly Hills en 1989.",
+          "youtube_id": "hkLYf2f1LUw",
+          "trailer_url": "https://www.youtube.com/watch?v=hkLYf2f1LUw"
+        },
+        {
+          "title": "The Crown",
+          "subtitle": "SERIE • 2016 • 6 Temporadas • 60 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2016",
+          "extra_info": "6 Temporadas • 60 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/1ZMVKJoWK5KfxaQA8BwpfOEYKKy.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/8VXhcrl5z2I1zEU9X3pkkNrZlD.jpg",
+          "overview": "Drama sobre las rivalidades políticas y los romances acaecidos durante el reinado de Isabel II, así como de los eventos que moldearían la segunda mitad del siglo XX.",
+          "youtube_id": "taDT59MHnrE",
+          "trailer_url": "https://www.youtube.com/watch?v=taDT59MHnrE"
+        },
+        {
+          "title": "Bob Marley: One Love",
+          "subtitle": "PELÍCULA • 2024 • 1h 44m",
+          "media_type": "PELÍCULA",
+          "year": "2024",
+          "extra_info": "1h 44m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/2QlWpWXZ7exFSsWm8K0Gu9Yqfib.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/lHPap2xBR7DgWLiu6RsfKESgzAi.jpg",
+          "overview": "Biopic sobre Bob Marley dirigido por Reinaldo Marcus Green (El método Williams) . Un tributo a la que ha sido la mayor leyenda del reggae y que falleció con tan solo 36 años, a causa de un cáncer de piel, en 1981.",
+          "youtube_id": "8dqnaBra3lQ",
+          "trailer_url": "https://www.youtube.com/watch?v=8dqnaBra3lQ"
+        },
+        {
+          "title": "El clan de hierro",
+          "subtitle": "PELÍCULA • 2023 • 2h 10m",
+          "media_type": "PELÍCULA",
+          "year": "2023",
+          "extra_info": "2h 10m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bsw7Bxhm2eYHzdEOTI0yHi7N3jl.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/mTJgBqtRNOMox06T40q6AyXfhGP.jpg",
+          "overview": "Basada en la vida de los inseparables hermanos Von Erich, que hicieron historia en el competitivo mundo de la lucha libre profesional a principios de la década de los 80. A través de la tragedia y el triunfo, bajo la sombra de su dominante padre y entrenador, los hermanos buscan la inmortalidad en el escenario más importante del deporte.",
+          "youtube_id": "i5SUTL2n2XU",
+          "trailer_url": "https://www.youtube.com/watch?v=i5SUTL2n2XU"
         }
       ]
     },
@@ -982,8 +982,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/fiK3u7oQb2Nsi2kuR73RRyIIGDD.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/mAJ84W6I8I272Da87qplS2Dp9ST.jpg",
           "overview": "To exact vengeance, a young woman infiltrates the household of an influential family as a housemaid to expose their dirty secrets. However, love will get in the way of her revenge plot.",
-          "youtube_id": "zw8eFypaCOo",
-          "trailer_url": "https://www.youtube.com/watch?v=zw8eFypaCOo"
+          "youtube_id": "9nNy6_l5kpI",
+          "trailer_url": "https://www.youtube.com/watch?v=9nNy6_l5kpI"
         },
         {
           "title": "Reina Roja",
@@ -994,8 +994,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/kWp6VEXlh7mMxbIZyYHWfVHetts.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/2SJ6OOyK8tWaKF7W7PzYxOKKStZ.jpg",
           "overview": "Antonia es la mujer más inteligente del mundo, lo que la convirtió en la Reina Roja de un proyecto policial secreto. Tras dejar el servicio por una tragedia personal, el policía Jon -fuerte, vasco, gay- revoluciona su vida y sus métodos en un emocionante caso doble, de secuestro y asesinato.",
-          "youtube_id": "bH1g07mBHGw",
-          "trailer_url": "https://www.youtube.com/watch?v=bH1g07mBHGw"
+          "youtube_id": "vEe5AVLRnYM",
+          "trailer_url": "https://www.youtube.com/watch?v=vEe5AVLRnYM"
         },
         {
           "title": "El Reino",
@@ -1099,6 +1099,30 @@
       "category": "Top 10 Disney+",
       "items": [
         {
+          "title": "Solo Asesinatos En El Edificio",
+          "subtitle": "SERIE • 2021 • 6 Temporadas • 60 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2021",
+          "extra_info": "6 Temporadas • 60 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fOEiX00L6uw4GSYKD0JrxRr7Zrc.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+          "overview": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
+          "youtube_id": "kmgT20OXV1o",
+          "trailer_url": "https://www.youtube.com/watch?v=kmgT20OXV1o"
+        },
+        {
+          "title": "Percy Jackson y los dioses del Olimpo",
+          "subtitle": "SERIE • 2023 • 3 Temporadas • 24 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2023",
+          "extra_info": "3 Temporadas • 24 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+          "overview": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
+          "youtube_id": "7X1K6EQtEY8",
+          "trailer_url": "https://www.youtube.com/watch?v=7X1K6EQtEY8"
+        },
+        {
           "title": "La constelación del perro",
           "subtitle": "PELÍCULA • 2026 • 1h 59m",
           "media_type": "PELÍCULA",
@@ -1109,30 +1133,6 @@
           "overview": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
           "youtube_id": "HtK3tdVH9GM",
           "trailer_url": "https://www.youtube.com/watch?v=HtK3tdVH9GM"
-        },
-        {
-          "title": "Backrooms",
-          "subtitle": "PELÍCULA • 2026 • 1h 51m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 51m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-          "overview": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
-          "youtube_id": "B3aL5JyR0ys",
-          "trailer_url": "https://www.youtube.com/watch?v=B3aL5JyR0ys"
-        },
-        {
-          "title": "VisionQuest",
-          "subtitle": "SERIE • 2026 • Miniserie • 8 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2026",
-          "extra_info": "Miniserie • 8 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-          "overview": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio que rodea a su joven compañero si quiere sobrevivir.",
-          "youtube_id": "Oqf2hvtqE6Y",
-          "trailer_url": "https://www.youtube.com/watch?v=Oqf2hvtqE6Y"
         },
         {
           "title": "The Dropout: Auge y caída de Elizabeth Holmes",
@@ -1147,28 +1147,40 @@
           "trailer_url": "https://www.youtube.com/watch?v=dL0J5_dF5lA"
         },
         {
-          "title": "La emperatriz divorciada",
-          "subtitle": "SERIE • 2026 • 1 Temporada • 10 cap. • 45m",
-          "media_type": "SERIE",
+          "title": "Backrooms",
+          "subtitle": "PELÍCULA • 2026 • 1h 51m",
+          "media_type": "PELÍCULA",
           "year": "2026",
-          "extra_info": "1 Temporada • 10 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/7cS90VaWOqQhgmsT0FYXYmIMcRp.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-          "overview": "Navier, la querida emperatriz del Imperio Oriental, gobierna junto al emperador Sovieshu. Pero cuando Sovieshu se enamora de una esclava fugitiva y pide el divorcio, Navier accede con la condición de poder volver a casarse con su rival, el príncipe Heinrey del Reino Occidental.",
-          "youtube_id": "AK7ifrn25nY",
-          "trailer_url": "https://www.youtube.com/watch?v=AK7ifrn25nY"
+          "extra_info": "1h 51m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+          "overview": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
+          "youtube_id": "h9L6Q4dcpjw",
+          "trailer_url": "https://www.youtube.com/watch?v=h9L6Q4dcpjw"
         },
         {
-          "title": "Ahora los padres son ellos",
-          "subtitle": "PELÍCULA • 2010 • 1h 38m",
-          "media_type": "PELÍCULA",
-          "year": "2010",
-          "extra_info": "1h 38m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/c2dwe7H0jrDKEAxNxZONp8E3ITm.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/sLDoVwrzmKNdiBmykPSxaJA7uQh.jpg",
-          "overview": "Han tenido que pasar diez años, dos pequeños Fockers con su mujer, Pam (Polo) e incontables obstáculos para que Greg consiga finalmente entenderse con su exigente suegro Jack. Tras los problemas económicos, Greg consigue un segundo empleo en una compañía farmacéutica. Sin embargo, los recelos de Jack hacia su enfermero favorito regresan con más fuerza que nunca.",
-          "youtube_id": "4k4u4iF5lpo",
-          "trailer_url": "https://www.youtube.com/watch?v=4k4u4iF5lpo"
+          "title": "VisionQuest",
+          "subtitle": "SERIE • 2026 • Miniserie • 8 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2026",
+          "extra_info": "Miniserie • 8 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+          "overview": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio que rodea a su joven compañero si quiere sobrevivir.",
+          "youtube_id": "Oqf2hvtqE6Y",
+          "trailer_url": "https://www.youtube.com/watch?v=Oqf2hvtqE6Y"
+        },
+        {
+          "title": "Farsante",
+          "subtitle": "SERIE • 2020 • 2 Temporadas • 27 cap. • 24m",
+          "media_type": "SERIE",
+          "year": "2020",
+          "extra_info": "2 Temporadas • 27 cap. • 24m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/F8GyqlAlKLEZ42ERAP2ymWc8MN.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/am5RPNJ2msb91Uza8wIIxWbjTKp.jpg",
+          "overview": "Makoto Edamura, un gran estafador japonés, se mete en la boca del lobo al intentar robar a Laurent Thierry, un delincuente de talla internacional.",
+          "youtube_id": "MFKYzSVqGQ4",
+          "trailer_url": "https://www.youtube.com/watch?v=MFKYzSVqGQ4"
         },
         {
           "title": "Los padres de ella",
@@ -1183,6 +1195,18 @@
           "trailer_url": "https://www.youtube.com/watch?v=RSE81uH42Rk"
         },
         {
+          "title": "Vengadores: Endgame Encore",
+          "subtitle": "PELÍCULA • 2019 • 3h 1m",
+          "media_type": "PELÍCULA",
+          "year": "2019",
+          "extra_info": "3h 1m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+          "overview": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
+          "youtube_id": "u7QErIFCc7k",
+          "trailer_url": "https://www.youtube.com/watch?v=u7QErIFCc7k"
+        },
+        {
           "title": "Dragon Ball Super: Beerus",
           "subtitle": "SERIE • 2026 • 1 Temporada • 19 cap. • 45m",
           "media_type": "SERIE",
@@ -1193,30 +1217,6 @@
           "overview": "Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.",
           "youtube_id": "W-4klThpoco",
           "trailer_url": "https://www.youtube.com/watch?v=W-4klThpoco"
-        },
-        {
-          "title": "Percy Jackson y los dioses del Olimpo",
-          "subtitle": "SERIE • 2023 • 3 Temporadas • 24 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2023",
-          "extra_info": "3 Temporadas • 24 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-          "overview": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
-          "youtube_id": "k8pEsTyg2cA",
-          "trailer_url": "https://www.youtube.com/watch?v=k8pEsTyg2cA"
-        },
-        {
-          "title": "Coppola, el representante",
-          "subtitle": "SERIE • 2024 • 2 Temporadas • 12 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2024",
-          "extra_info": "2 Temporadas • 12 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/1YjZ2U8m5hphz7RmEYmegQB0oTt.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/mE9t0xryrKlTdbbhmM06rJPy2M4.jpg",
-          "overview": "La vida y las anécdotas de Guillermo Coppola, célebre \"bon vivant\", y su lucha por conciliar su agitada vida privada con las insólitas consecuencias de ser el mánager de Diego Armando Maradona, el jugador de fútbol más famoso del mundo.",
-          "youtube_id": "Z4PEQb1sFts",
-          "trailer_url": "https://www.youtube.com/watch?v=Z4PEQb1sFts"
         }
       ]
     },
@@ -1224,40 +1224,16 @@
       "category": "Top 10 Netflix",
       "items": [
         {
-          "title": "Pacífico",
-          "subtitle": "SERIE • 2019 • 7 Temporadas • 148 cap. • 26m",
+          "title": "El niño",
+          "subtitle": "SERIE • 2002 • 3 Temporadas • 76 cap. • 45m",
           "media_type": "SERIE",
-          "year": "2019",
-          "extra_info": "7 Temporadas • 148 cap. • 26m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/1ZWVRzRLjrSN7OaQTB3yTBfHnW7.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/qBmJh0bKQ9AfyCrC9E1S34zNibl.jpg",
-          "overview": "Jackson Bellerose, un investigador policial de Martinica, se traslada a Nouméa, Nueva Caledonia, después de trabajar durante algún tiempo en la Francia metropolitana. Su personalidad rígida choca de inmediato con las relajadas actitudes tropicales de sus nuevos colegas, en particular Gaspard Watson, un hombre de mediana edad que atraviesa un complicado divorcio. Su otra colega, Clarissa Huarau, capitana de policía de la isla Reunión, es más comprensiva, pero tiene sus propios problemas con su rebelde hija adolescente. Jackson tiene problemas considerables para adaptarse a la forma de vida de Nueva Caledonia y ciertos aspectos de la cultura melanesia. A pesar de sus diferencias, el equipo resuelve una serie de casos, aprendiendo gradualmente a apreciarse mutuamente y ayudándose en asuntos personales.",
-          "youtube_id": "M1Amu-PKU6g",
-          "trailer_url": "https://www.youtube.com/watch?v=M1Amu-PKU6g"
-        },
-        {
-          "title": "Hermanastras",
-          "subtitle": "PELÍCULA • 2026 • 1h 47m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 47m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-          "overview": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
-          "youtube_id": "PrUmaqhAN-A",
-          "trailer_url": "https://www.youtube.com/watch?v=PrUmaqhAN-A"
-        },
-        {
-          "title": "Cómo proteger a una estrella",
-          "subtitle": "PELÍCULA • 2026 • 1h 49m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 49m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-          "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
-          "youtube_id": "iz9IdB0628s",
-          "trailer_url": "https://www.youtube.com/watch?v=iz9IdB0628s"
+          "year": "2002",
+          "extra_info": "3 Temporadas • 76 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hFOdbXGvx3xaVU2Jm7oQUNnNX0E.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/yvi2WGSFbFK0PKL8WsXpTSgryc8.jpg",
+          "overview": "La serie sigue las aventuras de Jimmy, su fiel perro Goddard y sus amigos y familia en Retroville, Texas. Para hacer su vida un poco más interesante, Jimmy se la pasa inventando aparatos y cosas increíbles, pero éstas suelen fallar a menudo; y debe salvar su ciudad de las consecuencias. No obstante, tiene también que enfrentar los problemas de un pre-adolescente común, como lidiar con abusones en la escuela y enamorarse.",
+          "youtube_id": "5Nz38sJAtL8",
+          "trailer_url": "https://www.youtube.com/watch?v=5Nz38sJAtL8"
         },
         {
           "title": "Quasimodo, el alma de París",
@@ -1268,32 +1244,68 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
           "overview": "París, 1830. Mientras el cólera se extiende, un jorobado al que persiguen para hacer experimentos médicos con él se ve atrapado entre la inestabilidad política y un amor imposible.",
-          "youtube_id": "1D1LnSG-Q7c",
-          "trailer_url": "https://www.youtube.com/watch?v=1D1LnSG-Q7c"
+          "youtube_id": "f1gCbWj1LIM",
+          "trailer_url": "https://www.youtube.com/watch?v=f1gCbWj1LIM"
         },
         {
-          "title": "Mi villano favorito 4",
-          "subtitle": "PELÍCULA • 2024 • 1h 34m",
+          "title": "Rio",
+          "subtitle": "SERIE • 2011 • 2 Temporadas • 410 cap. • 43m",
+          "media_type": "SERIE",
+          "year": "2011",
+          "extra_info": "2 Temporadas • 410 cap. • 43m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bGLhOJH5U10ExR6MWRpq0kyC3yM.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/roIlyzrpvTTcbmgew5b34KvW9Gh.jpg",
+          "overview": "Elite Way es una de las instituciones educativas más prestigiosas del país, donde los estudiantes tienen acceso a educación de alta calidad y practican muchos deportes. A pesar del horario bastante rígido, las familias más ricas en Río de Janeiro quieren que sus hijos estudien en la escuela Elite Way. Este es el caso de Alice, Diego, Roberta Carla y Thomas, adolescentes rebeldes y llenos de caprichos que van a descubrir en la música un objetivo común.",
+          "youtube_id": "K2eEIELfg_Y",
+          "trailer_url": "https://www.youtube.com/watch?v=K2eEIELfg_Y"
+        },
+        {
+          "title": "Rio 2",
+          "subtitle": "PELÍCULA • 2014 • 1h 41m",
+          "media_type": "PELÍCULA",
+          "year": "2014",
+          "extra_info": "1h 41m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/n52k2FD0ub5I3goqnj5qr98ROk4.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
+          "overview": "Secuela de la película \"Río\" (2010) dirigida por Carlos Saldanha, encargado también de esta segunda parte.. Blu, Perla y sus pequeños disfrutan de una vida cómoda, alegre y perfecta en la ciudad de Río de Janeiro, Brasil. Pero Perla tiene muy claro que sus hijos deben aprender a vivir como los pájaros libres y salvajes que son, y para ello está convencida de que lo mejor es trasladarse al Amazonas. Una vez allí, Blu tendrá que enfrentarse a sus nuevos vecinos y a la idea terrible de perder a Perla y a sus hijos porque decidan vivir en la naturaleza salvaje para siempre.",
+          "youtube_id": "kqz4MmLvqgw",
+          "trailer_url": "https://www.youtube.com/watch?v=kqz4MmLvqgw"
+        },
+        {
+          "title": "Tarot de la muerte",
+          "subtitle": "PELÍCULA • 2024 • 1h 32m",
           "media_type": "PELÍCULA",
           "year": "2024",
-          "extra_info": "1h 34m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/b6JX0fBne5yPFNBtdp4Imi3CpiE.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
-          "overview": "Gru, Lucy y las niñas -Margo, Edith y Agnes- dan la bienvenida a un nuevo miembro en la familia: Gru Junior, que parece llegar con el propósito de ser un suplicio para su padre. Gru tendrá que enfrentarse en esta ocasión a su nueva némesis Maxime Le Mal y su sofisticada y malévola novia Valentina, lo que obligará a la familia a tener que darse a la fuga. Cuarta entrega de 'Gru, mi villano favorito'.",
-          "youtube_id": "I0_qFoptZ4Y",
-          "trailer_url": "https://www.youtube.com/watch?v=I0_qFoptZ4Y"
+          "extra_info": "1h 32m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/mGuNJpSbaKcpsfDf05VAcN9h9vb.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/s6ilACCbOYhIrAuWTIDW84bC90Z.jpg",
+          "overview": "Un grupo de amigos de la universidad comienzan a morir de maneras relacionadas con su fortuna después de que les lean los horóscopos.",
+          "youtube_id": "tLttLNQLq6o",
+          "trailer_url": "https://www.youtube.com/watch?v=tLttLNQLq6o"
         },
         {
-          "title": "The Mosquito Bowl: Un partido en plena guerra",
-          "subtitle": "PELÍCULA • 2026 • 2h 9m",
+          "title": "Atrapada en las vacaciones",
+          "subtitle": "PELÍCULA • 2026 • 1h 47m",
           "media_type": "PELÍCULA",
           "year": "2026",
-          "extra_info": "2h 9m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-          "overview": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
-          "youtube_id": "-NrSorYhpl4",
-          "trailer_url": "https://www.youtube.com/watch?v=-NrSorYhpl4"
+          "extra_info": "1h 47m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/snenScnyZmElBoco92lOuITgl2I.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+          "overview": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+          "youtube_id": "c9Y5ImRN-ys",
+          "trailer_url": "https://www.youtube.com/watch?v=c9Y5ImRN-ys"
+        },
+        {
+          "title": "Gigantes de acero",
+          "subtitle": "PELÍCULA • 2011 • 2h 6m",
+          "media_type": "PELÍCULA",
+          "year": "2011",
+          "extra_info": "2h 6m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gqjKG4Z24pjYxcOfCd9p6WAnYlG.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/2t8uXcm5CuChOoX5gEKl918yv6I.jpg",
+          "overview": "En un futuro no muy lejano, el boxeo es robótico: en los combates ya no se enfrentan seres humanos, sino robots humanoides, sofisticadas máquinas diseñadas para luchar. Charlie Kenton, un antiguo púgil que casi llegó a alcanzar la gloria, está pasando una mala racha como promotor de combates. Un día, encuentra un viejo robot desechado y, al comprobar que es un gran boxeador, decide entrenarlo.",
+          "youtube_id": "fqB_PU1UwIs",
+          "trailer_url": "https://www.youtube.com/watch?v=fqB_PU1UwIs"
         },
         {
           "title": "Ángeles inesperados",
@@ -1308,40 +1320,28 @@
           "trailer_url": "https://www.youtube.com/watch?v=xIZUKocuvBE"
         },
         {
-          "title": "El niño",
-          "subtitle": "SERIE • 2002 • 3 Temporadas • 76 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2002",
-          "extra_info": "3 Temporadas • 76 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/hFOdbXGvx3xaVU2Jm7oQUNnNX0E.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/yvi2WGSFbFK0PKL8WsXpTSgryc8.jpg",
-          "overview": "La serie sigue las aventuras de Jimmy, su fiel perro Goddard y sus amigos y familia en Retroville, Texas. Para hacer su vida un poco más interesante, Jimmy se la pasa inventando aparatos y cosas increíbles, pero éstas suelen fallar a menudo; y debe salvar su ciudad de las consecuencias. No obstante, tiene también que enfrentar los problemas de un pre-adolescente común, como lidiar con abusones en la escuela y enamorarse.",
-          "youtube_id": "LFhQv8GitF8",
-          "trailer_url": "https://www.youtube.com/watch?v=LFhQv8GitF8"
-        },
-        {
-          "title": "Heartland",
-          "subtitle": "SERIE • 2007 • 20 Temporadas • 287 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2007",
-          "extra_info": "20 Temporadas • 287 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/osAYIqIGtnVpqz4FDdGjCezE11z.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg",
-          "overview": "Amy (Amber Marshall) y Lou (Michelle Morgan) son dos hermanas que se mudan desde Nueva York a Heartland (en Alberta, Canadá), el viejo rancho con caballos de su abuelo Jack (Shaun Johnston), después de la inesperada muerte de su madre.",
-          "youtube_id": "8vebvZ9Q7_o",
-          "trailer_url": "https://www.youtube.com/watch?v=8vebvZ9Q7_o"
-        },
-        {
-          "title": "Tarot de la muerte",
-          "subtitle": "PELÍCULA • 2024 • 1h 32m",
+          "title": "El único y gran Iván",
+          "subtitle": "PELÍCULA • 2020 • 1h 35m",
           "media_type": "PELÍCULA",
-          "year": "2024",
-          "extra_info": "1h 32m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/mGuNJpSbaKcpsfDf05VAcN9h9vb.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/s6ilACCbOYhIrAuWTIDW84bC90Z.jpg",
-          "overview": "Un grupo de amigos de la universidad comienzan a morir de maneras relacionadas con su fortuna después de que les lean los horóscopos.",
-          "youtube_id": "16TplZqkpSc",
-          "trailer_url": "https://www.youtube.com/watch?v=16TplZqkpSc"
+          "year": "2020",
+          "extra_info": "1h 35m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/a8DMtkQBCA44tDNxapqsF99M6K0.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/umRu7cN3wIf1kRbCdhQkx6cVGZN.jpg",
+          "overview": "Ivan es un gorila de espalda plateada de 400 libras que comparte un hábitat comunal en un centro comercial suburbano con Stella el elefante, Bob el perro y varios otros animales. Tiene pocos recuerdos de la jungla donde fue capturado, pero cuando llega una cría de elefante llamada Ruby, toca algo profundo dentro de él. Ruby se separó recientemente de su familia en la naturaleza, lo que le hace cuestionar su vida, de dónde viene y dónde quiere estar en última instancia.",
+          "youtube_id": "emRLKsuZPbA",
+          "trailer_url": "https://www.youtube.com/watch?v=emRLKsuZPbA"
+        },
+        {
+          "title": "Hermanastras",
+          "subtitle": "PELÍCULA • 2026 • 1h 47m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 47m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+          "overview": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
+          "youtube_id": "PrUmaqhAN-A",
+          "trailer_url": "https://www.youtube.com/watch?v=PrUmaqhAN-A"
         },
         {
           "title": "Gordon",
@@ -1356,64 +1356,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=BWs_qLVSNMo"
         },
         {
-          "title": "La ley de las bestias",
-          "subtitle": "SERIE • 2026 • Miniserie • 4 cap. • 45m",
+          "title": "Trinity",
+          "subtitle": "SERIE • 2026 • 1 Temporada • 7 cap. • 45m",
           "media_type": "SERIE",
           "year": "2026",
-          "extra_info": "Miniserie • 4 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/u7hQSvHz05x3Z6avbLDDhGuKgE8.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
-          "overview": "La historia comienza tras el brutal asesinato de cuatro niños en Polonia. El caso sitúa a la comandante e investigadora principal Anna Berz y a la psiquiatra Agnieszka Grabska ante la misión de evaluar la salud mental del principal sospechoso, Mariusz Trynkiewicz. Bajo presión, ambas toman una decisión profesional que marcará y fracturará su relación.",
-          "youtube_id": "b2RmfDv1TFw",
-          "trailer_url": "https://www.youtube.com/watch?v=b2RmfDv1TFw"
-        },
-        {
-          "title": "El cuerpo",
-          "subtitle": "SERIE • 2026 • 1 Temporada • 8 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2026",
-          "extra_info": "1 Temporada • 8 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-          "overview": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
-          "youtube_id": "UkCjsUlghoo",
-          "trailer_url": "https://www.youtube.com/watch?v=UkCjsUlghoo"
-        },
-        {
-          "title": "El crimen de Pazos",
-          "subtitle": "SERIE • 2026 • Miniserie • 3 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2026",
-          "extra_info": "Miniserie • 3 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
-          "overview": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
-          "youtube_id": "-Dru_aAhccI",
-          "trailer_url": "https://www.youtube.com/watch?v=-Dru_aAhccI"
-        },
-        {
-          "title": "Bienvenidos a El Bulli",
-          "subtitle": "SERIE • 2026 • Miniserie • 6 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2026",
-          "extra_info": "Miniserie • 6 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-          "overview": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
-          "youtube_id": "MlIV39of3mU",
-          "trailer_url": "https://www.youtube.com/watch?v=MlIV39of3mU"
-        },
-        {
-          "title": "Los juicios de Karen Read",
-          "subtitle": "SERIE • 2026 • Miniserie • 3 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2026",
-          "extra_info": "Miniserie • 3 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
-          "overview": "Una serie documental que examina la muerte del policía de Boston John O'Keefe y el controvertido juicio de su novia Karen Read por su asesinato. El caso terminó con un jurado indeciso en 2024: los fiscales solicitaron un nuevo juicio, mientras que la defensa de Read pretendía desestimar los cargos.",
-          "youtube_id": "PUkaI2q3IqY",
-          "trailer_url": "https://www.youtube.com/watch?v=PUkaI2q3IqY"
+          "extra_info": "1 Temporada • 7 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+          "overview": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
+          "youtube_id": "cfZvdzfIyJw",
+          "trailer_url": "https://www.youtube.com/watch?v=cfZvdzfIyJw"
         },
         {
           "title": "El secuestro de Toos van der Valk",
@@ -1428,6 +1380,30 @@
           "trailer_url": "https://www.youtube.com/watch?v=XWwGKye9aMw"
         },
         {
+          "title": "Orgullo y prejuicio",
+          "subtitle": "SERIE • 2026 • Miniserie • 6 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2026",
+          "extra_info": "Miniserie • 6 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+          "overview": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
+          "youtube_id": "JrZuEkH4dhE",
+          "trailer_url": "https://www.youtube.com/watch?v=JrZuEkH4dhE"
+        },
+        {
+          "title": "El cuerpo",
+          "subtitle": "SERIE • 2026 • 1 Temporada • 8 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2026",
+          "extra_info": "1 Temporada • 8 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
+          "overview": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
+          "youtube_id": "jU87uMpi8dI",
+          "trailer_url": "https://www.youtube.com/watch?v=jU87uMpi8dI"
+        },
+        {
           "title": "De guardia",
           "subtitle": "SERIE • 1999 • 6 Temporadas • 131 cap. • 44m",
           "media_type": "SERIE",
@@ -1440,28 +1416,40 @@
           "trailer_url": "https://www.youtube.com/watch?v=rWdQQPrWhdE"
         },
         {
-          "title": "La emperatriz",
-          "subtitle": "SERIE • 2026 • 1 Temporada • 10 cap. • 45m",
+          "title": "En diciembre llegaban las brisas",
+          "subtitle": "SERIE • 2026 • 1 Temporada • 8 cap. • 45m",
           "media_type": "SERIE",
           "year": "2026",
-          "extra_info": "1 Temporada • 10 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/7cS90VaWOqQhgmsT0FYXYmIMcRp.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-          "overview": "Navier, la querida emperatriz del Imperio Oriental, gobierna junto al emperador Sovieshu. Pero cuando Sovieshu se enamora de una esclava fugitiva y pide el divorcio, Navier accede con la condición de poder volver a casarse con su rival, el príncipe Heinrey del Reino Occidental.",
-          "youtube_id": "tNU3ToSfrHg",
-          "trailer_url": "https://www.youtube.com/watch?v=tNU3ToSfrHg"
+          "extra_info": "1 Temporada • 8 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+          "overview": "Cuatro chicas de la alta sociedad colombiana desafían las expectativas y descubren que desear es ser dueñas de su propio destino.",
+          "youtube_id": "phkCRm6Vtvs",
+          "trailer_url": "https://www.youtube.com/watch?v=phkCRm6Vtvs"
         },
         {
-          "title": "La ley de Alicia",
-          "subtitle": "SERIE • 2026 • 1 Temporada • 20 cap. • 45m",
+          "title": "Bienvenidos a El Bulli",
+          "subtitle": "SERIE • 2026 • Miniserie • 6 cap. • 45m",
           "media_type": "SERIE",
           "year": "2026",
-          "extra_info": "1 Temporada • 20 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/yb58l4VGT687EbQAYjc6ecPRjmg.jpg",
-          "overview": "Alicia retoma la abogacía tras ver que su vida se desmorona, y entonces comprende que, mientras rehace su carrera, se redefine a sí misma.",
-          "youtube_id": "nkodVSNUF9c",
-          "trailer_url": "https://www.youtube.com/watch?v=nkodVSNUF9c"
+          "extra_info": "Miniserie • 6 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+          "overview": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+          "youtube_id": "MlIV39of3mU",
+          "trailer_url": "https://www.youtube.com/watch?v=MlIV39of3mU"
+        },
+        {
+          "title": "The Hunting Wives",
+          "subtitle": "SERIE • 2025 • 2 Temporadas • 16 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2025",
+          "extra_info": "2 Temporadas • 16 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+          "overview": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
+          "youtube_id": "oI7vL0vXZIw",
+          "trailer_url": "https://www.youtube.com/watch?v=oI7vL0vXZIw"
         }
       ]
     },
@@ -1469,28 +1457,28 @@
       "category": "Top 10 Prime Video",
       "items": [
         {
-          "title": "Blade Runner 2099",
-          "subtitle": "SERIE • 2026 • Miniserie • 8 cap. • 45m",
-          "media_type": "SERIE",
+          "title": "La Invitacion",
+          "subtitle": "PELÍCULA • 2026 • 1h 47m",
+          "media_type": "PELÍCULA",
           "year": "2026",
-          "extra_info": "Miniserie • 8 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-          "overview": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-          "youtube_id": "Y0jt5Db4O9s",
-          "trailer_url": "https://www.youtube.com/watch?v=Y0jt5Db4O9s"
+          "extra_info": "1h 47m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
+          "overview": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+          "youtube_id": "zeljHwqM0nw",
+          "trailer_url": "https://www.youtube.com/watch?v=zeljHwqM0nw"
         },
         {
-          "title": "El Señor de los Anillos: Los Anillos de Poder",
-          "subtitle": "SERIE • 2022 • 3 Temporadas • 24 cap. • 45m",
+          "title": "Maxton Hall: Un mundo entre nosotros",
+          "subtitle": "SERIE • 2024 • 3 Temporadas • 18 cap. • 45m",
           "media_type": "SERIE",
-          "year": "2022",
-          "extra_info": "3 Temporadas • 24 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-          "overview": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
-          "youtube_id": "PeNtZczt2u8",
-          "trailer_url": "https://www.youtube.com/watch?v=PeNtZczt2u8"
+          "year": "2024",
+          "extra_info": "3 Temporadas • 18 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+          "overview": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+          "youtube_id": "9UZB1-FPhBc",
+          "trailer_url": "https://www.youtube.com/watch?v=9UZB1-FPhBc"
         },
         {
           "title": "The Chosen (Los elegidos)",
@@ -1501,8 +1489,20 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
           "overview": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
-          "youtube_id": "RDXsTL9zDGw",
-          "trailer_url": "https://www.youtube.com/watch?v=RDXsTL9zDGw"
+          "youtube_id": "9hTDOnhee7Q",
+          "trailer_url": "https://www.youtube.com/watch?v=9hTDOnhee7Q"
+        },
+        {
+          "title": "Blade Runner 2099",
+          "subtitle": "SERIE • 2026 • Miniserie • 8 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2026",
+          "extra_info": "Miniserie • 8 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+          "overview": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
+          "youtube_id": "sk08X0jlog8",
+          "trailer_url": "https://www.youtube.com/watch?v=sk08X0jlog8"
         },
         {
           "title": "Proyecto Salvación",
@@ -1517,6 +1517,30 @@
           "trailer_url": "https://www.youtube.com/watch?v=jz6JB0LCNRs"
         },
         {
+          "title": "El Señor de los Anillos: Los Anillos de Poder",
+          "subtitle": "SERIE • 2022 • 3 Temporadas • 24 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2022",
+          "extra_info": "3 Temporadas • 24 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+          "overview": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
+          "youtube_id": "PeNtZczt2u8",
+          "trailer_url": "https://www.youtube.com/watch?v=PeNtZczt2u8"
+        },
+        {
+          "title": "Love Actually",
+          "subtitle": "PELÍCULA • 2003 • 2h 15m",
+          "media_type": "PELÍCULA",
+          "year": "2003",
+          "extra_info": "2h 15m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+          "overview": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+          "youtube_id": "Q9kKLD3TaEM",
+          "trailer_url": "https://www.youtube.com/watch?v=Q9kKLD3TaEM"
+        },
+        {
           "title": "Los Juegos del Hambre: En llamas",
           "subtitle": "PELÍCULA • 2013 • 2h 26m",
           "media_type": "PELÍCULA",
@@ -1527,119 +1551,6 @@
           "overview": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
           "youtube_id": "wTwabD43r2w",
           "trailer_url": "https://www.youtube.com/watch?v=wTwabD43r2w"
-        },
-        {
-          "title": "Los Juegos del Hambre: Sinsajo - Parte 1",
-          "subtitle": "PELÍCULA • 2014 • 2h 3m",
-          "media_type": "PELÍCULA",
-          "year": "2014",
-          "extra_info": "2h 3m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/lV1P1Q5gLDXVG1ZYCxZHStkcQC3.jpg",
-          "overview": "Katniss Everdeen se encuentra en el Distrito 13 después de destrozar los Juegos para siempre. Bajo el liderazgo de la comandante Coin y el consejo de sus amigos más leales, Katniss extiende sus alas mientras lucha por salvar a Peeta Mellark y a una nación alentada por su valentía...",
-          "youtube_id": "3AuMlTD46tg",
-          "trailer_url": "https://www.youtube.com/watch?v=3AuMlTD46tg"
-        },
-        {
-          "title": "En busca del saco mágico",
-          "subtitle": "PELÍCULA • 2026 • 1h 54m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 54m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-          "overview": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
-          "youtube_id": "B6EfnnprjxE",
-          "trailer_url": "https://www.youtube.com/watch?v=B6EfnnprjxE"
-        },
-        {
-          "title": "Érase una vez en… Hollywood",
-          "subtitle": "PELÍCULA • 2019 • 2h 42m",
-          "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "2h 42m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
-          "overview": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
-          "youtube_id": "J0rFGJV3cYw",
-          "trailer_url": "https://www.youtube.com/watch?v=J0rFGJV3cYw"
-        },
-        {
-          "title": "El drama",
-          "subtitle": "PELÍCULA • 2026 • 1h 45m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
-          "overview": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
-          "youtube_id": "pn8-dhxHVX8",
-          "trailer_url": "https://www.youtube.com/watch?v=pn8-dhxHVX8"
-        },
-        {
-          "title": "Doce hombres sin piedad",
-          "subtitle": "PELÍCULA • 1957 • 1h 32m",
-          "media_type": "PELÍCULA",
-          "year": "1957",
-          "extra_info": "1h 32m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/t88XfoxO5cX3f0qaSxWsBS0Lc3.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
-          "overview": "Tras escuchar todos los testimonios y valorar las pruebas presentadas, un jurado popular compuesto por doce hombres tiene que decidir, por unanimidad, si absuelve o condena a muerte a un joven acusado de haber matado a su padre. Al principio, once están completamente convencidos de su culpabilidad y se inclinan por la condena, pero el que discrepa empieza a plantear dudas razonables que, poco a poco, van resquebrajando la inicial seguridad de los demás.",
-          "youtube_id": "p6t4lpon3_A",
-          "trailer_url": "https://www.youtube.com/watch?v=p6t4lpon3_A"
-        }
-      ]
-    },
-    {
-      "category": "Top 10 Max",
-      "items": [
-        {
-          "title": "Spider-Man: Un nuevo día",
-          "subtitle": "PELÍCULA • 2026 • 2h 25m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "2h 25m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-          "overview": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-          "youtube_id": "Pw1X-57Ms-8",
-          "trailer_url": "https://www.youtube.com/watch?v=Pw1X-57Ms-8"
-        },
-        {
-          "title": "El final de Oak Street",
-          "subtitle": "PELÍCULA • 2026 • 1h 40m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 40m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-          "overview": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
-          "youtube_id": "kdrry0xfHzA",
-          "trailer_url": "https://www.youtube.com/watch?v=kdrry0xfHzA"
-        },
-        {
-          "title": "Los ensayos",
-          "subtitle": "SERIE • 2022 • 2 Temporadas • 12 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2022",
-          "extra_info": "2 Temporadas • 12 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/atOSF8y9MNn50gu3NYdTM8AumRJ.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/tMG8CERbBIGmDAGm5IetMy5m8hF.jpg",
-          "overview": "Nathan Fielder regresa a la televisión en una nueva serie que explora hasta dónde llegará un hombre para reducir las incertidumbres de la vida cotidiana. Con un equipo de construcción, una legión de actores y recursos aparentemente ilimitados, Fielder permite que la gente común se prepare para los momentos más importantes de la vida \"ensayándolos\" en simulaciones cuidadosamente diseñadas por él mismo. Cuando un solo paso en falso podría destrozar todo tu mundo, ¿por qué dejar la vida al azar?",
-          "youtube_id": "zJYxfWRfrmg",
-          "trailer_url": "https://www.youtube.com/watch?v=zJYxfWRfrmg"
-        },
-        {
-          "title": "De puntillas",
-          "subtitle": "SERIE • 2026 • Miniserie • 5 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2026",
-          "extra_info": "Miniserie • 5 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/8oPvHyKO9wjs8ZDyDlq270r3OKu.jpg",
-          "overview": "Leo, propietario de un bar en Canal Street, y su vecino Clive, electricista con hijos adolescentes, ven cómo sus vidas se desmoronan en su barrio de Mánchester, donde desacuerdos menores se tornan peligrosos.",
-          "youtube_id": "pwvpMfXCTHc",
-          "trailer_url": "https://www.youtube.com/watch?v=pwvpMfXCTHc"
         },
         {
           "title": "El mentalista",
@@ -1654,82 +1565,147 @@
           "trailer_url": "https://www.youtube.com/watch?v=fJl0QBspvJg"
         },
         {
-          "title": "Blade Runner 2049",
-          "subtitle": "PELÍCULA • 2017 • 2h 44m",
+          "title": "Los Juegos del Hambre: Sinsajo - Parte 1",
+          "subtitle": "PELÍCULA • 2014 • 2h 3m",
           "media_type": "PELÍCULA",
-          "year": "2017",
-          "extra_info": "2h 44m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
-          "overview": "Han pasado 30 años desde los acontecimientos ocurridos en Blade Runner (1982). El oficial K, un blade runner caza-replicantes del Departamento de Policía de Los Ángeles, descubre un secreto que ha estado enterrado durante mucho tiempo y que tiene el potencial de llevar a la sociedad al caos. Su investigación le conducirá a la búsqueda del legendario Rick Deckard, un antiguo blade runner en paradero desconocido, que lleva desaparecido 30 años.",
-          "youtube_id": "PkqHVGFAhbU",
-          "trailer_url": "https://www.youtube.com/watch?v=PkqHVGFAhbU"
-        },
+          "year": "2014",
+          "extra_info": "2h 3m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/lV1P1Q5gLDXVG1ZYCxZHStkcQC3.jpg",
+          "overview": "Katniss Everdeen se encuentra en el Distrito 13 después de destrozar los Juegos para siempre. Bajo el liderazgo de la comandante Coin y el consejo de sus amigos más leales, Katniss extiende sus alas mientras lucha por salvar a Peeta Mellark y a una nación alentada por su valentía...",
+          "youtube_id": "3AuMlTD46tg",
+          "trailer_url": "https://www.youtube.com/watch?v=3AuMlTD46tg"
+        }
+      ]
+    },
+    {
+      "category": "Top 10 Max",
+      "items": [
         {
-          "title": "Super Mario Galaxy la película",
-          "subtitle": "PELÍCULA • 2026 • 1h 38m",
+          "title": "Spider-Man: Un nuevo día",
+          "subtitle": "PELÍCULA • 2026 • 2h 25m",
           "media_type": "PELÍCULA",
           "year": "2026",
-          "extra_info": "1h 38m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-          "overview": "Secuela de 'Super Mario Bros: La película', basada en la saga 'Mario Galaxy'. Los hermanos Mario y Luigi y la princesa Peach emprenden una aventura hasta los confines del espacio y a través de la galaxia.",
-          "youtube_id": "iTzCWDQSwvk",
-          "trailer_url": "https://www.youtube.com/watch?v=iTzCWDQSwvk"
+          "extra_info": "2h 25m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+          "overview": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+          "youtube_id": "sZTuoiV9jUs",
+          "trailer_url": "https://www.youtube.com/watch?v=sZTuoiV9jUs"
         },
         {
-          "title": "Guerra",
-          "subtitle": "PELÍCULA • 2025 • 1h 30m",
+          "title": "Dune",
+          "subtitle": "PELÍCULA • 2026 • 2h 30m",
           "media_type": "PELÍCULA",
-          "year": "2025",
-          "extra_info": "1h 30m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/fjgSlNGECNgVeMJaOdDAXmGh7ZM.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
-          "overview": "Will Radford, un destacado analista de ciberseguridad, pasa sus días rastreando posibles amenazas a la seguridad nacional a través de un programa de vigilancia masiva. Un ataque de una entidad desconocida le lleva a cuestionarse si el gobierno le está ocultando algo a él... y al resto del mundo.",
-          "youtube_id": "WJl4M6seA6Y",
-          "trailer_url": "https://www.youtube.com/watch?v=WJl4M6seA6Y"
+          "year": "2026",
+          "extra_info": "2h 30m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+          "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+          "youtube_id": "TTgk_iT8Uts",
+          "trailer_url": "https://www.youtube.com/watch?v=TTgk_iT8Uts"
         },
         {
-          "title": "Blade Runner",
-          "subtitle": "SERIE • 2026 • Miniserie • 8 cap. • 45m",
+          "title": "Criadero",
+          "subtitle": "PELÍCULA • 2026 • 1h 37m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 37m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4JN1XcOzYv4wDLRycUrZluLozz0.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+          "overview": "Un estudiante desesperado por financiar su investigación recurre a una adinerada ex criadora de perros. Pero su oferta oculta una retorcida condición.",
+          "youtube_id": "unbInIcEv9w",
+          "trailer_url": "https://www.youtube.com/watch?v=unbInIcEv9w"
+        },
+        {
+          "title": "El final de Oak Street",
+          "subtitle": "PELÍCULA • 2026 • 1h 40m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 40m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+          "overview": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
+          "youtube_id": "kdrry0xfHzA",
+          "trailer_url": "https://www.youtube.com/watch?v=kdrry0xfHzA"
+        },
+        {
+          "title": "De puntillas",
+          "subtitle": "SERIE • 2026 • Miniserie • 5 cap. • 45m",
           "media_type": "SERIE",
           "year": "2026",
-          "extra_info": "Miniserie • 8 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-          "overview": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-          "youtube_id": "OL5dD-EwcaU",
-          "trailer_url": "https://www.youtube.com/watch?v=OL5dD-EwcaU"
+          "extra_info": "Miniserie • 5 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/8oPvHyKO9wjs8ZDyDlq270r3OKu.jpg",
+          "overview": "Leo, propietario de un bar en Canal Street, y su vecino Clive, electricista con hijos adolescentes, ven cómo sus vidas se desmoronan en su barrio de Mánchester, donde desacuerdos menores se tornan peligrosos.",
+          "youtube_id": "c853ooyGY3g",
+          "trailer_url": "https://www.youtube.com/watch?v=c853ooyGY3g"
         },
         {
-          "title": "Insidious: Fuera del más allá",
-          "subtitle": "PELÍCULA • 2026 • 1h 46m",
+          "title": "Prácticamente magia 2",
+          "subtitle": "PELÍCULA • 2026 • 2h 10m",
           "media_type": "PELÍCULA",
           "year": "2026",
-          "extra_info": "1h 46m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uIMddTcnM9P6PrJiDjsXIeYp902.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg",
-          "overview": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
-          "youtube_id": "qAv9sb9DmJQ",
-          "trailer_url": "https://www.youtube.com/watch?v=qAv9sb9DmJQ"
+          "extra_info": "2h 10m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xCXznyg1BOAKISMuduRJLtcAgCR.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
+          "overview": "Las hermanas Owens deben enfrentarse a la oscura maldición que amenaza con desintegrar a su familia de una vez por todas.",
+          "youtube_id": "M4EjC8jiH9Q",
+          "trailer_url": "https://www.youtube.com/watch?v=M4EjC8jiH9Q"
+        },
+        {
+          "title": "Los ensayos",
+          "subtitle": "SERIE • 2022 • 2 Temporadas • 12 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2022",
+          "extra_info": "2 Temporadas • 12 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/atOSF8y9MNn50gu3NYdTM8AumRJ.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/tMG8CERbBIGmDAGm5IetMy5m8hF.jpg",
+          "overview": "Nathan Fielder regresa a la televisión en una nueva serie que explora hasta dónde llegará un hombre para reducir las incertidumbres de la vida cotidiana. Con un equipo de construcción, una legión de actores y recursos aparentemente ilimitados, Fielder permite que la gente común se prepare para los momentos más importantes de la vida \"ensayándolos\" en simulaciones cuidadosamente diseñadas por él mismo. Cuando un solo paso en falso podría destrozar todo tu mundo, ¿por qué dejar la vida al azar?",
+          "youtube_id": "zJYxfWRfrmg",
+          "trailer_url": "https://www.youtube.com/watch?v=zJYxfWRfrmg"
+        },
+        {
+          "title": "Batman: Knightfall - Part 1: Knightfall",
+          "subtitle": "PELÍCULA • 2026 • 1h 19m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 19m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fXvnylD29aoKx4ai3wBlHRXMSVp.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+          "overview": "Cuando el misterioso gigante conocido únicamente como Bane libera a toda la galería de villanos de Batman del Manicomio de Arkham, el Cruzado Encapuchado se ve llevado al límite de su resistencia física y mental.",
+          "youtube_id": "jw4a7N2TSbI",
+          "trailer_url": "https://www.youtube.com/watch?v=jw4a7N2TSbI"
+        },
+        {
+          "title": "El mentalista",
+          "subtitle": "SERIE • 2008 • 7 Temporadas • 151 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2008",
+          "extra_info": "7 Temporadas • 151 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+          "overview": "El mentalista es una serie policiaca americana sobre Patrick Jane, ex médium, que trabaja de asesor para la Oficina de Investigación de California (California Bureau of Investigation), usando su altamente desarrollada capacidad de observación, que anteriormente usaba para \"leer\" mentes.",
+          "youtube_id": "fJl0QBspvJg",
+          "trailer_url": "https://www.youtube.com/watch?v=fJl0QBspvJg"
+        },
+        {
+          "title": "Dune: Parte dos",
+          "subtitle": "PELÍCULA • 2024 • 2h 47m",
+          "media_type": "PELÍCULA",
+          "year": "2024",
+          "extra_info": "2h 47m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+          "overview": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+          "youtube_id": "ni55SHApxhA",
+          "trailer_url": "https://www.youtube.com/watch?v=ni55SHApxhA"
         }
       ]
     },
     {
       "category": "Top 10 Apple TV+",
       "items": [
-        {
-          "title": "El camino del pequeño guerrero",
-          "subtitle": "PELÍCULA • 2026 • 1h 47m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 47m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-          "overview": "Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empieza el instituto.",
-          "youtube_id": "1jCOJNiFlmg",
-          "trailer_url": "https://www.youtube.com/watch?v=1jCOJNiFlmg"
-        },
         {
           "title": "Nocturno",
           "subtitle": "SERIE • 2026 • 1 Temporada • 10 cap. • 45m",
@@ -1755,16 +1731,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=lBE9aXCZY50"
         },
         {
-          "title": "Minority Report: Sentencia previa",
-          "subtitle": "PELÍCULA • 2002 • 2h 25m",
+          "title": "El camino del pequeño guerrero",
+          "subtitle": "PELÍCULA • 2026 • 1h 47m",
           "media_type": "PELÍCULA",
-          "year": "2002",
-          "extra_info": "2h 25m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/q5qipy536mgsejg6AWPP9lmkGkG.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
-          "overview": "Washington DC, año 2054. La policía utiliza tecnología psíquica para arrestar y enjuiciar a los asesinos antes de que cometan un crimen. El futuro se puede predecir y los culpables son detenidos por la unidad de élite Precrime antes de que puedan delinquir. Las pruebas se basan en los \"precogs\", tres seres psíquicos cuyas visiones sobre los asesinatos nunca han fallado.",
-          "youtube_id": "w-8QdHA5E0Y",
-          "trailer_url": "https://www.youtube.com/watch?v=w-8QdHA5E0Y"
+          "year": "2026",
+          "extra_info": "1h 47m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/hKw8dqVdqNRIuBJUAjUkyaWEnvs.jpg",
+          "overview": "Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empieza el instituto.",
+          "youtube_id": "1jCOJNiFlmg",
+          "trailer_url": "https://www.youtube.com/watch?v=1jCOJNiFlmg"
         },
         {
           "title": "12 12 12",
@@ -1775,20 +1751,20 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/jXlPZz943xMbqfp2Ne1OvOWaPo.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/dM6fTSA55edFYGPTc7VOaaz9NdK.jpg",
           "overview": "Serie de TV (1968-1975). Dos agentes de la policía patrullan la ciudad de Los Angeles: el veterano oficial Pete Malloy y su compañero novato Jim Reed.",
-          "youtube_id": "c8qBsh-vP-4",
-          "trailer_url": "https://www.youtube.com/watch?v=c8qBsh-vP-4"
+          "youtube_id": "ZzHrhhDNTN0",
+          "trailer_url": "https://www.youtube.com/watch?v=ZzHrhhDNTN0"
         },
         {
-          "title": "F1 la película",
-          "subtitle": "PELÍCULA • 2025 • 2h 35m",
-          "media_type": "PELÍCULA",
-          "year": "2025",
-          "extra_info": "2h 35m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-          "overview": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
-          "youtube_id": "aw8YyC4B1EA",
-          "trailer_url": "https://www.youtube.com/watch?v=aw8YyC4B1EA"
+          "title": "Silo",
+          "subtitle": "SERIE • 2023 • 4 Temporadas • 31 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2023",
+          "extra_info": "4 Temporadas • 31 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/s4yRu8IRcMLbfoUsO4q9Yuci4F0.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
+          "overview": "En un futuro ruinoso y tóxico, existe una comunidad en un gigantesco silo subterráneo que alcanza cientos de pisos de profundidad. Allí, las personas viven en una sociedad llena de normas que creen que están destinadas a protegerlas.",
+          "youtube_id": "X-mKRbAeAd0",
+          "trailer_url": "https://www.youtube.com/watch?v=X-mKRbAeAd0"
         },
         {
           "title": "La maldición de Widow's Bay",
@@ -1803,6 +1779,30 @@
           "trailer_url": "https://www.youtube.com/watch?v=Eccgq9wiNyQ"
         },
         {
+          "title": "Materia oscura",
+          "subtitle": "SERIE • 2024 • 2 Temporadas • 19 cap. • 45m",
+          "media_type": "SERIE",
+          "year": "2024",
+          "extra_info": "2 Temporadas • 19 cap. • 45m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/2JWIUUGf8AfEYNtCjxwMS79JUqw.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg",
+          "overview": "Jason Dessen acaba en una versión alternativa de su vida. Para volver con su auténtica familia, se embarca en un tortuoso viaje para salvarla del enemigo más aterrador: él mismo.",
+          "youtube_id": "dnO1Pkw0YgA",
+          "trailer_url": "https://www.youtube.com/watch?v=dnO1Pkw0YgA"
+        },
+        {
+          "title": "Eternidad",
+          "subtitle": "PELÍCULA • 2025 • 1h 54m",
+          "media_type": "PELÍCULA",
+          "year": "2025",
+          "extra_info": "1h 54m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eCXvwJccgeeb5S0NfEk4FAqKPxd.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/fuacZLpnohQtLD0AhtCErcPVL98.jpg",
+          "overview": "En un más allá donde las almas tienen una semana para decidir dónde pasarán la eternidad, Joan (Elizabeth Olsen) se enfrenta a la diabólica disyuntiva de elegir entre el hombre con el que ha compartido su vida (Miles Teller) y su primer amor (Callum Turner), que murió joven y ha estado décadas esperando a que ella llegara.",
+          "youtube_id": "XS5cHOh2EQ8",
+          "trailer_url": "https://www.youtube.com/watch?v=XS5cHOh2EQ8"
+        },
+        {
           "title": "Separación",
           "subtitle": "SERIE • 2022 • 3 Temporadas • 19 cap. • 45m",
           "media_type": "SERIE",
@@ -1815,28 +1815,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=69p1h2en2OI"
         },
         {
-          "title": "El canto del cisne",
-          "subtitle": "PELÍCULA • 2021 • 1h 52m",
+          "title": "F1 la película",
+          "subtitle": "PELÍCULA • 2025 • 2h 35m",
           "media_type": "PELÍCULA",
-          "year": "2021",
-          "extra_info": "1h 52m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/k8grTFIqokqAbQgvZSCIYdzub3p.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/4iMURVQCxjyMH8Vr1Wd3GCsxE06.jpg",
-          "overview": "En un futuro cercano, Cameron Turner es diagnosticado con una enfermedad terminal y para ahorrarle el dolor a su familia decide optar por una solución experimental que cambiará su destino. Una reflexiva historia de amor, pérdida y sacrificio.",
-          "youtube_id": "sP4-gs9v4No",
-          "trailer_url": "https://www.youtube.com/watch?v=sP4-gs9v4No"
-        },
-        {
-          "title": "Materia oscura",
-          "subtitle": "SERIE • 2024 • 2 Temporadas • 19 cap. • 45m",
-          "media_type": "SERIE",
-          "year": "2024",
-          "extra_info": "2 Temporadas • 19 cap. • 45m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/2JWIUUGf8AfEYNtCjxwMS79JUqw.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg",
-          "overview": "Jason Dessen acaba en una versión alternativa de su vida. Para volver con su auténtica familia, se embarca en un tortuoso viaje para salvarla del enemigo más aterrador: él mismo.",
-          "youtube_id": "KClwzBXl3Bc",
-          "trailer_url": "https://www.youtube.com/watch?v=KClwzBXl3Bc"
+          "year": "2025",
+          "extra_info": "2h 35m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
+          "overview": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
+          "youtube_id": "aw8YyC4B1EA",
+          "trailer_url": "https://www.youtube.com/watch?v=aw8YyC4B1EA"
         }
       ]
     }
