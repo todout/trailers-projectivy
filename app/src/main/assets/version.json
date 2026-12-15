@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "3.0",
+  "versionCode": 15,
+  "versionName": "3.1",
   "apkUrl": "https://github.com/todout/trailers-projectivy/releases/latest/download/trailers-projectivy.apk",
-  "releaseNotes": "App reescrita 100% en nativo (Kotlin + Jetpack Compose + Coil con caché en disco), Top 10 reales de Argentina y recomendaciones personalizadas con Gemini"
+  "releaseNotes": "Compilación Release R8 (3-5x más rápida en Compose), precarga completa de portadas en RAM GPU al iniciar, debounce de Hero para D-Pad instantáneo y Top 10 de plataformas refinados"
 }

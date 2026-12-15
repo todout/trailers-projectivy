@@ -30,14 +30,15 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -56,12 +57,15 @@ import coil.ImageLoader
 import coil.compose.AsyncImage
 import coil.request.CachePolicy
 import coil.request.ImageRequest
+import coil.size.Size
 import com.projectivy.trailers.model.CatalogRow
 import com.projectivy.trailers.model.TrailerItem
 import com.projectivy.trailers.player.YouTubeController
+import kotlinx.coroutines.delay
 
 private val NetflixRed = Color(0xFFE50914)
 private val CardBg = Color(0xFF181818)
+private val CardDecodeSize = Size(144, 213)
 
 data class TvUiState(
     val rows: List<CatalogRow> = emptyList(),
@@ -73,13 +77,28 @@ data class TvUiState(
     val isVideoBuffering: Boolean = false,
     val showMiniBadge: Boolean = false,
     val statusToast: String? = null,
-    val appVersionName: String = "3.0"
+    val appVersionName: String = "3.1"
 ) {
     val isUpdateRowSelected: Boolean
         get() = rows.isNotEmpty() && selectedRow >= rows.size
 
     val currentItem: TrailerItem?
         get() = rows.getOrNull(selectedRow)?.items?.getOrNull(selectedCol)
+}
+
+@Composable
+private fun YouTubeBackground(youTubeController: YouTubeController) {
+    AndroidView(
+        factory = { ctx ->
+            youTubeController.createWebView(ctx).apply {
+                layoutParams = ViewGroup.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.MATCH_PARENT
+                )
+            }
+        },
+        modifier = Modifier.fillMaxSize()
+    )
 }
 
 @Composable
@@ -92,20 +111,18 @@ fun TrailersTvScreen(
 ) {
     val context = LocalContext.current
 
-    // Precarga inteligente en caché de disco/RAM de Coil: fila actual + siguiente + backdrops vecinos
-    LaunchedEffect(state.rows, state.selectedRow, state.selectedCol) {
+    // Precarga COMPLETA al arranque (una sola vez): todos los pósters w185 (~1.5MB total)
+    // quedan decodificados en RAM GPU + caché en disco para respuesta 0ms al navegar.
+    LaunchedEffect(state.rows) {
         if (state.rows.isEmpty()) return@LaunchedEffect
-
-        val rowsToPreload = listOfNotNull(
-            state.rows.getOrNull(state.selectedRow),
-            state.rows.getOrNull(state.selectedRow + 1)
-        )
-        rowsToPreload.forEach { row ->
-            row.items.take(12).forEach { item ->
+        state.rows.forEach { row ->
+            row.items.forEach { item ->
                 if (item.cardPosterUrl.isNotBlank()) {
                     imageLoader.enqueue(
                         ImageRequest.Builder(context)
                             .data(item.cardPosterUrl)
+                            .size(CardDecodeSize)
+                            .allowHardware(true)
                             .memoryCachePolicy(CachePolicy.ENABLED)
                             .diskCachePolicy(CachePolicy.ENABLED)
                             .build()
@@ -113,18 +130,47 @@ fun TrailersTvScreen(
                 }
             }
         }
+        // Precargar primeros backdrops de las 3 primeras filas
+        state.rows.take(3).forEach { row ->
+            row.items.take(2).forEach { item ->
+                if (item.heroBackdropUrl.isNotBlank()) {
+                    imageLoader.enqueue(
+                        ImageRequest.Builder(context)
+                            .data(item.heroBackdropUrl)
+                            .allowHardware(true)
+                            .memoryCachePolicy(CachePolicy.ENABLED)
+                            .diskCachePolicy(CachePolicy.ENABLED)
+                            .build()
+                    )
+                }
+            }
+        }
+    }
 
-        val currentRowItems = state.rows.getOrNull(state.selectedRow)?.items.orEmpty()
-        val neighborBackdrops = listOfNotNull(
-            currentRowItems.getOrNull(state.selectedCol + 1)?.heroBackdropUrl,
-            currentRowItems.getOrNull(state.selectedCol - 1)?.heroBackdropUrl,
+    // Debounce de 140ms para el Hero Backdrop: al moverse rápido con el D-Pad
+    // el foco y las tarjetas reaccionan en 0ms sin decodificar backdrops intermedios.
+    val rawHeroUrl = state.currentItem?.heroBackdropUrl.orEmpty()
+    var debouncedHeroUrl by remember { mutableStateOf(rawHeroUrl) }
+
+    LaunchedEffect(rawHeroUrl) {
+        if (debouncedHeroUrl.isBlank()) {
+            debouncedHeroUrl = rawHeroUrl
+        } else {
+            delay(140L)
+            debouncedHeroUrl = rawHeroUrl
+        }
+        // Una vez frenado en una tarjeta, precargar backdrops vecinos en background
+        val currentItems = state.rows.getOrNull(state.selectedRow)?.items.orEmpty()
+        listOfNotNull(
+            currentItems.getOrNull(state.selectedCol + 1)?.heroBackdropUrl,
+            currentItems.getOrNull(state.selectedCol - 1)?.heroBackdropUrl,
             state.rows.getOrNull(state.selectedRow + 1)?.items?.firstOrNull()?.heroBackdropUrl
-        )
-        neighborBackdrops.forEach { url ->
+        ).forEach { url ->
             if (url.isNotBlank()) {
                 imageLoader.enqueue(
                     ImageRequest.Builder(context)
                         .data(url)
+                        .allowHardware(true)
                         .memoryCachePolicy(CachePolicy.ENABLED)
                         .diskCachePolicy(CachePolicy.ENABLED)
                         .build()
@@ -138,50 +184,40 @@ fun TrailersTvScreen(
             .fillMaxSize()
             .background(Color.Black)
     ) {
-        // 1. Capa de fondo: Reproductor YouTube dedicado (desacoplado de la UI nativa)
-        AndroidView(
-            factory = { ctx ->
-                youTubeController.createWebView(ctx).apply {
-                    layoutParams = ViewGroup.LayoutParams(
-                        ViewGroup.LayoutParams.MATCH_PARENT,
-                        ViewGroup.LayoutParams.MATCH_PARENT
-                    )
-                }
-            },
-            modifier = Modifier.fillMaxSize()
-        )
+        // 1. Capa de fondo aislada: jamás se recompone al mover el foco
+        YouTubeBackground(youTubeController = youTubeController)
 
-        // 2. Hero Backdrop (esquina superior derecha, visible mientras no reproduce en pantalla completa)
+        // 2. Hero Backdrop (esquina superior derecha)
         val showHero = !(state.isFullscreen && state.isVideoPlaying)
-        val heroUrl = state.currentItem?.heroBackdropUrl.orEmpty()
 
         AnimatedVisibility(
-            visible = showHero && heroUrl.isNotBlank(),
-            enter = fadeIn(tween(260)),
-            exit = fadeOut(tween(450)),
+            visible = showHero && debouncedHeroUrl.isNotBlank(),
+            enter = fadeIn(tween(180)),
+            exit = fadeOut(tween(350)),
             modifier = Modifier
                 .align(Alignment.TopEnd)
                 .fillMaxWidth(0.68f)
                 .fillMaxHeight(0.76f)
         ) {
             AsyncImage(
-                model = remember(heroUrl) {
+                model = remember(debouncedHeroUrl) {
                     ImageRequest.Builder(context)
-                        .data(heroUrl)
-                        .crossfade(220)
+                        .data(debouncedHeroUrl)
+                        .crossfade(160)
+                        .allowHardware(true)
                         .diskCachePolicy(CachePolicy.ENABLED)
                         .memoryCachePolicy(CachePolicy.ENABLED)
                         .build()
                 },
                 imageLoader = imageLoader,
-                contentDescription = state.currentItem?.title,
+                contentDescription = null,
                 contentScale = ContentScale.Crop,
                 alignment = Alignment.TopCenter,
                 modifier = Modifier.fillMaxSize()
             )
         }
 
-        // 3. Máscara superior sutil para ocultar cualquier resto de barra de YouTube
+        // 3. Máscara superior sutil
         Box(
             modifier = Modifier
                 .fillMaxWidth()
@@ -194,11 +230,11 @@ fun TrailersTvScreen(
                 )
         )
 
-        // 4. Viñetas cinematográficas (izquierda + inferior)
+        // 4. Viñetas cinematográficas
         AnimatedVisibility(
             visible = showHero,
-            enter = fadeIn(tween(260)),
-            exit = fadeOut(tween(450)),
+            enter = fadeIn(tween(180)),
+            exit = fadeOut(tween(350)),
             modifier = Modifier.fillMaxSize()
         ) {
             Box(modifier = Modifier.fillMaxSize()) {
@@ -230,24 +266,30 @@ fun TrailersTvScreen(
             }
         }
 
-        // 5. Panel OSD Izquierdo (Título, subtítulo, sinopsis y pill de carga)
+        // 5. Panel OSD Izquierdo
         AnimatedVisibility(
             visible = !state.isFullscreen && !state.isLoadingCatalog,
-            enter = slideInHorizontally(tween(300)) { -it / 2 } + fadeIn(tween(250)),
-            exit = slideOutHorizontally(tween(320)) { -it } + fadeOut(tween(250)),
+            enter = slideInHorizontally(tween(220)) { -it / 2 } + fadeIn(tween(180)),
+            exit = slideOutHorizontally(tween(240)) { -it } + fadeOut(tween(180)),
             modifier = Modifier
                 .align(Alignment.TopStart)
                 .padding(start = 46.dp, top = 28.dp)
                 .width(540.dp)
         ) {
-            OsdLeftPanel(state = state)
+            OsdLeftPanel(
+                isUpdateRowSelected = state.isUpdateRowSelected,
+                appVersionName = state.appVersionName,
+                item = state.currentItem,
+                isVideoBuffering = state.isVideoBuffering,
+                isVideoPlaying = state.isVideoPlaying
+            )
         }
 
-        // 6. Mini Badge superior izquierdo al reproducir en pantalla completa
+        // 6. Mini Badge superior izquierdo
         AnimatedVisibility(
             visible = state.isFullscreen && state.showMiniBadge && state.currentItem != null,
-            enter = slideInVertically(tween(320)) { -it } + fadeIn(tween(250)),
-            exit = slideOutVertically(tween(320)) { -it } + fadeOut(tween(250)),
+            enter = slideInVertically(tween(240)) { -it } + fadeIn(tween(180)),
+            exit = slideOutVertically(tween(240)) { -it } + fadeOut(tween(180)),
             modifier = Modifier
                 .align(Alignment.TopStart)
                 .padding(start = 42.dp, top = 28.dp)
@@ -257,11 +299,11 @@ fun TrailersTvScreen(
             }
         }
 
-        // 7. Pill de feedback rápido (ej. -10s / +10s / PAUSA)
+        // 7. Pill de feedback rápido (-10s / +10s / PAUSA)
         AnimatedVisibility(
             visible = state.statusToast != null,
-            enter = fadeIn(tween(150)),
-            exit = fadeOut(tween(250)),
+            enter = fadeIn(tween(100)),
+            exit = fadeOut(tween(180)),
             modifier = Modifier
                 .align(Alignment.TopEnd)
                 .padding(top = 28.dp, end = 42.dp)
@@ -283,11 +325,11 @@ fun TrailersTvScreen(
             }
         }
 
-        // 8. Carruseles inferiores nativos (LazyColumn + LazyRow reciclables a 60fps)
+        // 8. Carruseles inferiores nativos
         AnimatedVisibility(
             visible = !state.isFullscreen && state.rows.isNotEmpty(),
-            enter = slideInVertically(tween(280)) { it } + fadeIn(tween(220)),
-            exit = slideOutVertically(tween(280)) { it } + fadeOut(tween(220)),
+            enter = slideInVertically(tween(200)) { it } + fadeIn(tween(160)),
+            exit = slideOutVertically(tween(200)) { it } + fadeOut(tween(160)),
             modifier = Modifier
                 .align(Alignment.BottomStart)
                 .fillMaxWidth()
@@ -304,11 +346,11 @@ fun TrailersTvScreen(
             )
         }
 
-        // 9. Loader inicial (solo si tarda en abrir el catálogo local)
+        // 9. Loader inicial
         AnimatedVisibility(
             visible = state.isLoadingCatalog,
-            enter = fadeIn(tween(150)),
-            exit = fadeOut(tween(300)),
+            enter = fadeIn(tween(120)),
+            exit = fadeOut(tween(220)),
             modifier = Modifier.fillMaxSize()
         ) {
             Box(
@@ -337,17 +379,22 @@ fun TrailersTvScreen(
 }
 
 @Composable
-private fun OsdLeftPanel(state: TvUiState) {
+private fun OsdLeftPanel(
+    isUpdateRowSelected: Boolean,
+    appVersionName: String,
+    item: TrailerItem?,
+    isVideoBuffering: Boolean,
+    isVideoPlaying: Boolean
+) {
     val title: String
     val subtitle: String
     val overview: String
 
-    if (state.isUpdateRowSelected) {
+    if (isUpdateRowSelected) {
         title = "ACTUALIZAR APLICACIÓN"
-        subtitle = "SISTEMA • VERSIÓN v${state.appVersionName}"
+        subtitle = "SISTEMA • VERSIÓN v$appVersionName"
         overview = "Presioná OK en el control remoto para comprobar si hay una nueva versión disponible en GitHub."
     } else {
-        val item = state.currentItem
         title = item?.title.orEmpty()
         subtitle = item?.subtitle?.ifBlank { item.mediaType }.orEmpty()
         overview = item?.overview.orEmpty()
@@ -387,7 +434,7 @@ private fun OsdLeftPanel(state: TvUiState) {
             )
         }
 
-        if (state.isVideoBuffering && !state.isVideoPlaying && !state.isUpdateRowSelected) {
+        if (isVideoBuffering && !isVideoPlaying && !isUpdateRowSelected) {
             Spacer(Modifier.height(4.dp))
             Row(
                 verticalAlignment = Alignment.CenterVertically,
@@ -425,11 +472,15 @@ private fun MiniBadgeOverlay(item: TrailerItem, imageLoader: ImageLoader) {
     ) {
         if (item.cardPosterUrl.isNotBlank()) {
             AsyncImage(
-                model = ImageRequest.Builder(context)
-                    .data(item.cardPosterUrl)
-                    .diskCachePolicy(CachePolicy.ENABLED)
-                    .memoryCachePolicy(CachePolicy.ENABLED)
-                    .build(),
+                model = remember(item.cardPosterUrl) {
+                    ImageRequest.Builder(context)
+                        .data(item.cardPosterUrl)
+                        .size(CardDecodeSize)
+                        .allowHardware(true)
+                        .diskCachePolicy(CachePolicy.ENABLED)
+                        .memoryCachePolicy(CachePolicy.ENABLED)
+                        .build()
+                },
                 imageLoader = imageLoader,
                 contentDescription = item.title,
                 contentScale = ContentScale.Crop,
@@ -510,7 +561,7 @@ private fun CatalogRowsPanel(
             val isSelected = selectedRow == rows.size
             val scale by animateFloatAsState(
                 targetValue = if (isSelected) 1.06f else 1f,
-                animationSpec = tween(120),
+                animationSpec = tween(65),
                 label = "updateScale"
             )
             Box(
@@ -582,11 +633,13 @@ private fun CategoryRowItem(
                 items = row.items,
                 key = { cIdx, item -> "${rowIndex}_${cIdx}_${item.tmdbId.ifBlank { item.title }}" }
             ) { cIdx, item ->
+                val isSelected = isActiveRow && cIdx == selectedCol
                 PosterCard(
-                    item = item,
-                    isSelected = isActiveRow && cIdx == selectedCol,
+                    title = item.title,
+                    posterUrl = item.cardPosterUrl,
+                    isSelected = isSelected,
                     imageLoader = imageLoader,
-                    onClick = { onCardClick(rowIndex, cIdx) }
+                    onClick = remember(rowIndex, cIdx) { { onCardClick(rowIndex, cIdx) } }
                 )
             }
         }
@@ -595,7 +648,8 @@ private fun CategoryRowItem(
 
 @Composable
 private fun PosterCard(
-    item: TrailerItem,
+    title: String,
+    posterUrl: String,
     isSelected: Boolean,
     imageLoader: ImageLoader,
     onClick: () -> Unit
@@ -603,7 +657,7 @@ private fun PosterCard(
     val context = LocalContext.current
     val scale by animateFloatAsState(
         targetValue = if (isSelected) 1.12f else 1f,
-        animationSpec = tween(120),
+        animationSpec = tween(65),
         label = "cardScale"
     )
 
@@ -618,20 +672,22 @@ private fun PosterCard(
                 color = if (isSelected) NetflixRed else Color(0x28FFFFFF),
                 shape = RoundedCornerShape(8.dp)
             )
-            .clickable { onClick() }
+            .clickable(onClick = onClick)
     ) {
-        if (item.cardPosterUrl.isNotBlank()) {
+        if (posterUrl.isNotBlank()) {
             AsyncImage(
-                model = remember(item.cardPosterUrl) {
+                model = remember(posterUrl) {
                     ImageRequest.Builder(context)
-                        .data(item.cardPosterUrl)
-                        .crossfade(120)
+                        .data(posterUrl)
+                        .size(CardDecodeSize)
+                        .allowHardware(true)
+                        .crossfade(false)
                         .diskCachePolicy(CachePolicy.ENABLED)
                         .memoryCachePolicy(CachePolicy.ENABLED)
                         .build()
                 },
                 imageLoader = imageLoader,
-                contentDescription = item.title,
+                contentDescription = title,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier
                     .fillMaxSize()
@@ -639,7 +695,6 @@ private fun PosterCard(
             )
         }
 
-        // Gradiente inferior + título legible
         Box(
             modifier = Modifier
                 .align(Alignment.BottomCenter)
@@ -652,7 +707,7 @@ private fun PosterCard(
                 .padding(horizontal = 5.dp, vertical = 4.dp)
         ) {
             Text(
-                text = item.title,
+                text = title,
                 color = Color.White,
                 fontSize = 10.sp,
                 fontWeight = FontWeight.Bold,

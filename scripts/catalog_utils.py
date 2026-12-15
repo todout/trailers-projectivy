@@ -446,7 +446,8 @@ JUSTWATCH_PROVIDERS = {
 
 
 def fetch_justwatch_ar_trending(category_name, package_code):
-    print(f"  [JustWatch GraphQL AR TRENDING (FLATRATE) para '{category_name}' ({package_code})...]")
+    """Consulta la API GraphQL de JustWatch Argentina (POPULAR + FLATRATE) en orden real de popularidad."""
+    print(f"  [JustWatch GraphQL AR POPULAR (FLATRATE) para '{category_name}' ({package_code})...]")
     url = "https://apis.justwatch.com/graphql"
     headers = {
         "Content-Type": "application/json",
@@ -472,17 +473,15 @@ def fetch_justwatch_ar_trending(category_name, package_code):
       }
     }
     """
-
-    def _query_type(obj_type, count):
+    try:
         variables = {
             "country": "AR",
             "language": "es",
-            "first": count,
-            "sortBy": "TRENDING",
+            "first": 16,
+            "sortBy": "POPULAR",
             "filter": {
                 "packages": [package_code],
                 "monetizationTypes": ["FLATRATE"],
-                "objectTypes": [obj_type],
             },
         }
         req = urllib.request.Request(
@@ -493,6 +492,7 @@ def fetch_justwatch_ar_trending(category_name, package_code):
         res = json.loads(urllib.request.urlopen(req, timeout=12).read().decode('utf-8'))
         edges = (res.get("data") or {}).get("popularTitles", {}).get("edges", [])
         out = []
+        seen_ids = set()
         cur_yr = date.today().year
         for e in edges:
             node = e.get("node") or {}
@@ -502,6 +502,10 @@ def fetch_justwatch_ar_trending(category_name, package_code):
                 continue
             ext = c.get("externalIds") or {}
             mt = "movie" if node.get("objectType") == "MOVIE" else "tv"
+            key = f"{mt}:{ext.get('tmdbId') or (c.get('title') or '').lower()}"
+            if key in seen_ids:
+                continue
+            seen_ids.add(key)
             out.append({
                 "title": (c.get("title") or "").strip(),
                 "media_type": mt,
@@ -509,26 +513,6 @@ def fetch_justwatch_ar_trending(category_name, package_code):
                 "tmdb_id": ext.get("tmdbId"),
             })
         return out
-
-    try:
-        movies = _query_type("MOVIE", 8)
-        shows = _query_type("SHOW", 8)
-        combined = []
-        seen_ids = set()
-        for pair in zip(movies[:5], shows[:5]):
-            for it in pair:
-                key = f"{it['media_type']}:{it.get('tmdb_id') or it['title'].lower()}"
-                if key not in seen_ids:
-                    seen_ids.add(key)
-                    combined.append(it)
-        for it in movies[5:] + shows[5:]:
-            if len(combined) >= 12:
-                break
-            key = f"{it['media_type']}:{it.get('tmdb_id') or it['title'].lower()}"
-            if key not in seen_ids:
-                seen_ids.add(key)
-                combined.append(it)
-        return combined
     except Exception as e:
         print(f"  [JustWatch GraphQL Error para {package_code}]: {e}")
         return []
