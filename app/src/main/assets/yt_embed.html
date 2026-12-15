@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body {
+            width: 100vw;
+            height: 100vh;
+            background: #000;
+            overflow: hidden;
+            position: fixed;
+            inset: 0;
+        }
+        #player-wrap {
+            position: fixed;
+            top: -65px;
+            left: 0;
+            width: 100vw;
+            height: calc(100vh + 130px);
+            background: #000;
+            overflow: hidden;
+        }
+        iframe#yt-player {
+            width: 100vw;
+            height: calc(100vh + 130px);
+            border: none;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="player-wrap"><div id="yt-player"></div></div>
+    <script>
+        let player = null;
+        let isReady = false;
+        let pendingVideoId = null;
+
+        const tag = document.createElement('script');
+        tag.src = 'https://www.youtube.com/iframe_api';
+        document.head.appendChild(tag);
+
+        function onYouTubeIframeAPIReady() {
+            player = new YT.Player('yt-player', {
+                height: '100%',
+                width: '100%',
+                host: 'https://www.youtube-nocookie.com',
+                playerVars: {
+                    autoplay: 0,
+                    controls: 0,
+                    disablekb: 1,
+                    fs: 0,
+                    iv_load_policy: 3,
+                    modestbranding: 1,
+                    rel: 0,
+                    showinfo: 0,
+                    playsinline: 1,
+                    hl: 'es',
+                    cc_load_policy: 0,
+                    origin: window.location.origin
+                },
+                events: {
+                    onReady: function() {
+                        isReady = true;
+                        if (window.NativePlayer) window.NativePlayer.onReady();
+                        if (pendingVideoId) {
+                            const id = pendingVideoId;
+                            pendingVideoId = null;
+                            loadVideo(id);
+                        }
+                    },
+                    onStateChange: function(e) {
+                        if (!window.NativePlayer) return;
+                        window.NativePlayer.onStateChanged(e.data);
+                    },
+                    onError: function(e) {
+                        if (!window.NativePlayer) return;
+                        window.NativePlayer.onError(e.data);
+                    }
+                }
+            });
+        }
+
+        function loadVideo(videoId) {
+            if (!videoId) return;
+            if (!isReady || !player) {
+                pendingVideoId = videoId;
+                return;
+            }
+            try {
+                player.loadVideoById({ videoId: videoId, startSeconds: 0 });
+            } catch (e) {}
+        }
+
+        function playVideo() {
+            if (isReady && player) {
+                try { player.playVideo(); } catch (e) {}
+            }
+        }
+
+        function pauseVideo() {
+            if (isReady && player) {
+                try { player.pauseVideo(); } catch (e) {}
+            }
+        }
+
+        function stopVideo() {
+            pendingVideoId = null;
+            if (isReady && player) {
+                try { player.stopVideo(); } catch (e) {}
+            }
+        }
+
+        function seekBy(seconds) {
+            if (isReady && player) {
+                try {
+                    const curr = player.getCurrentTime() || 0;
+                    player.seekTo(Math.max(0, curr + seconds), true);
+                } catch (e) {}
+            }
+        }
+    </script>
+</body>
+</html>

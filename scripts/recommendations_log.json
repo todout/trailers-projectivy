@@ -547,19 +547,21 @@
       }
     },
     "la comunidad": {
-      "count": 3,
-      "last_recommended": "2026-08-15",
+      "count": 4,
+      "last_recommended": "2026-12-15",
       "item": {
+        "tmdb_id": "movie:11477",
         "title": "La comunidad",
-        "subtitle": "PELÍCULA • 2000 • 1h 45m",
+        "subtitle": "PELÍCULA • 2000 • 1h 47m",
         "media_type": "PELÍCULA",
         "year": "2000",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/lTjyjtr1NLNfeglWKzLS3gPW94v.jpg",
-        "overview": "En un viejo edificio del centro de Madrid, Julia, una avispada vendedora de pisos, encuentra 300 millones de pesetas bajo una baldosa en la casa de un vecino fallecido. Sin embargo a Julia no le quedará más remedio que sortear la ira de toda una comunidad de vecinos dispuestos a repartirse el codiciado botín.",
-        "youtube_id": "5FFVXpLJBcQ",
-        "trailer_url": "https://www.youtube.com/watch?v=5FFVXpLJBcQ"
+        "extra_info": "1h 47m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/lTjyjtr1NLNfeglWKzLS3gPW94v.jpg",
+        "overview": "Julia (Carmen Maura), una mujer madura que trabaja en una agencia inmobiliaria, encuentra 300 millones escondidos en un piso. A continuación se traslada al apartamento de arriba y esconde el dinero, pero tiene que enfrentarse a la desquiciada comunidad de vecinos, encabezada por un administrador sin escrúpulos (Emilio Gutiérrez Caba), que hará todo lo posible para retenerla y quedarse con la fortuna.",
+        "youtube_id": "JQSebWc8bTc",
+        "trailer_url": "https://www.youtube.com/watch?v=JQSebWc8bTc",
+        "provider": "Recomendado para Ti"
       }
     },
     "puñales por la espalda": {
@@ -627,19 +629,21 @@
       }
     },
     "fargo": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-15",
       "item": {
+        "tmdb_id": "tv:60622",
         "title": "Fargo",
-        "subtitle": "SERIE • 2014 • 12 cap. • 19m",
+        "subtitle": "SERIE • 2014 • 5 Temporadas • 51 cap. • 45m",
         "media_type": "SERIE",
         "year": "2014",
-        "extra_info": "12 cap. • 19m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/4jrSbRpLqpvYJtLKncaxZVC47EW.jpg",
-        "overview": "Un vendedor ve cómo su mundo cambia por completo con la llegada de un misterioso y salvaje desconocido. Serie basada en la película del mismo título de los hermanos Coen, que sin embargo presenta personajes diferentes y se ambienta en 2006.",
-        "youtube_id": "-vFPtCfVBOo",
-        "trailer_url": "https://www.youtube.com/watch?v=-vFPtCfVBOo"
+        "extra_info": "5 Temporadas • 51 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/e5HUXN7l8WUApAcnhGg80Nc5JKa.jpg",
+        "overview": "Lorne Malvo es un hombre manipulador que conoce al vendedor de seguros Lester Nygaard y cambia su vida por siempre, convenciéndolo que lo ayude en la búsqueda de un asesino.",
+        "youtube_id": "aFtPmxb01OA",
+        "trailer_url": "https://www.youtube.com/watch?v=aFtPmxb01OA",
+        "provider": "Recomendado para Ti"
       }
     },
     "cien años de perdón": {
@@ -675,19 +679,21 @@
       }
     },
     "puan": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-15",
       "item": {
+        "tmdb_id": "movie:764442",
         "title": "Puan",
-        "subtitle": "PELÍCULA • 2023 • 1h 45m",
+        "subtitle": "PELÍCULA • 2023 • 1h 47m",
         "media_type": "PELÍCULA",
         "year": "2023",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/z0jLa2Ke2JASn21C2idntTnMmfF.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/1TJgdDUWfeeyHqagLY77A88Y3Cq.jpg",
+        "extra_info": "1h 47m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/z0jLa2Ke2JASn21C2idntTnMmfF.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/1TJgdDUWfeeyHqagLY77A88Y3Cq.jpg",
         "overview": "Marcelo Peña es desde hace años profesor asistente de filosofía política en la Facultad de la UBA de la calle Puan. Tras la muerte de su mentor, el venerable profesor Caselli, se ha abierto una brutal e inesperada rivalidad por la cátedra con Rafael Sujarchuk, un antiguo discípulo de Caselli que vuelve de Alemania.",
         "youtube_id": "8i0om7ezuxI",
-        "trailer_url": "https://www.youtube.com/watch?v=8i0om7ezuxI"
+        "trailer_url": "https://www.youtube.com/watch?v=8i0om7ezuxI",
+        "provider": "Recomendado para Ti"
       }
     },
     "reina roja": {
@@ -723,19 +729,21 @@
       }
     },
     "iosi, el espía arrepentido": {
-      "count": 2,
-      "last_recommended": "2026-08-15",
+      "count": 3,
+      "last_recommended": "2026-12-15",
       "item": {
+        "tmdb_id": "tv:155646",
         "title": "Iosi, el espía arrepentido",
-        "subtitle": "SERIE • 2022 • 16 cap. • 19m",
+        "subtitle": "SERIE • 2022 • 2 Temporadas • 16 cap. • 60m",
         "media_type": "SERIE",
         "year": "2022",
-        "extra_info": "16 cap. • 19m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/qGXHDNhbPel7oq0maxTrO06UXB9.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/mLVlVbFiTbPkrIhdYRIjd8bS0T9.jpg",
-        "overview": "Basado en hechos reales. Un agente de inteligencia argentino se infiltra en la comunidad judía de Buenos Aires en la década de los 80 bajo el nombre en clave de Iosi. Sin que él lo supiera, estaba allanando el camino para dos de los peores atentados terroristas de la historia de América Latina, los atentados con bomba contra la embajada de Israel en 1992 y contra el edificio de la AMIA en 1994. Años después, carcomido por la culpa, intenta llevar ante la justicia a los verdaderos autores intelectuales.",
+        "extra_info": "2 Temporadas • 16 cap. • 60m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/qGXHDNhbPel7oq0maxTrO06UXB9.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/mLVlVbFiTbPkrIhdYRIjd8bS0T9.jpg",
+        "overview": "Un oficial de inteligencia argentino, cuya infiltración en la comunidad judía podría haber sido utilizada para cometer dos de los mayores atentados terroristas de su país, busca justicia antes de que él y su familia sean asesinados.",
         "youtube_id": "Q0V4xtpozY4",
-        "trailer_url": "https://www.youtube.com/watch?v=Q0V4xtpozY4"
+        "trailer_url": "https://www.youtube.com/watch?v=Q0V4xtpozY4",
+        "provider": "Recomendado para Ti"
       }
     },
     "el amor después del amor": {
@@ -803,35 +811,39 @@
       }
     },
     "el método": {
-      "count": 2,
-      "last_recommended": "2026-08-15",
+      "count": 3,
+      "last_recommended": "2026-12-15",
       "item": {
-        "title": "El método",
-        "subtitle": "SERIE • 2026 • 3 cap. • 19m",
-        "media_type": "SERIE",
-        "year": "2026",
-        "extra_info": "3 cap. • 19m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/wQ3i7GOo5KCisTKPvTUyomJLjRB.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/g2AmeS4mZC8OfnVctcCUnpHZ17J.jpg",
-        "overview": "Explora en tres episodios las claves del liderazgo y la reconstrucción de la identidad de la selección campeona del mundo, con testimonios inéditos y una mirada humana del cuerpo técnico.",
-        "youtube_id": "34cBb3UXLGE",
-        "trailer_url": "https://www.youtube.com/watch?v=34cBb3UXLGE"
+        "tmdb_id": "movie:21043",
+        "title": "El Método",
+        "subtitle": "PELÍCULA • 2005 • 1h 57m",
+        "media_type": "PELÍCULA",
+        "year": "2005",
+        "extra_info": "1h 57m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/8ZZRnXToWcPXlyKG0JND3RAfpmn.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/pynLOTijUVbAiJ727LWShTV6JCd.jpg",
+        "overview": "En Madrid, siete candidatos se presentan a una entrevista de trabajo que usa \"el método Grönholm\" de selección mientras varios manifestantes se levantan en protestas públicas en la calle sobre la Cumbre del FMI y el Banco Mundial que intentan la globalización de los sindicatos de trabajadores.",
+        "youtube_id": "Ufmo2yfDLC0",
+        "trailer_url": "https://www.youtube.com/watch?v=Ufmo2yfDLC0",
+        "provider": "Recomendado para Ti"
       }
     },
     "hermanos y detectives": {
-      "count": 2,
-      "last_recommended": "2026-08-15",
+      "count": 3,
+      "last_recommended": "2026-12-15",
       "item": {
+        "tmdb_id": "tv:78584",
         "title": "Hermanos y detectives",
-        "subtitle": "SERIE • 2006 • 16 cap. • 19m",
+        "subtitle": "SERIE • 2006 • Miniserie • 10 cap. • 60m",
         "media_type": "SERIE",
         "year": "2006",
-        "extra_info": "16 cap. • 19m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/yJDtZNF52GzSXeX87rMUmMZDNKJ.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/mYIOFupry8mDjhSacNBFOEr5nr9.jpg",
+        "extra_info": "Miniserie • 10 cap. • 60m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/yJDtZNF52GzSXeX87rMUmMZDNKJ.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/mYIOFupry8mDjhSacNBFOEr5nr9.jpg",
         "overview": "Un policía administrativo, Franco Montero, recibe como herencia el cuidado de un medio hermano que él no conocía. Lorenzo Montero, un niño prodigio con un coeficiente intelectual de 200 que cambia su modo de vivir y su trabajo. La inteligencia del pequeño de once años hacen que Franco y su asistente Gustavo Mansilla queden a cargo de la división de homicidios. Deduciendo y explorando los tres resuelven los casos más llamativos.",
-        "youtube_id": "fRYoeQ2uT9k",
-        "trailer_url": "https://www.youtube.com/watch?v=fRYoeQ2uT9k"
+        "youtube_id": "4aizq4eklus",
+        "trailer_url": "https://www.youtube.com/watch?v=4aizq4eklus",
+        "provider": "Recomendado para Ti"
       }
     },
     "el clan": {
@@ -867,35 +879,39 @@
       }
     },
     "descansar en paz": {
-      "count": 1,
-      "last_recommended": "2026-08-15",
+      "count": 2,
+      "last_recommended": "2026-12-15",
       "item": {
+        "tmdb_id": "movie:1106049",
         "title": "Descansar en paz",
-        "subtitle": "PELÍCULA • 2024 • 1h 48m",
+        "subtitle": "PELÍCULA • 2024 • 1h 45m",
         "media_type": "PELÍCULA",
         "year": "2024",
-        "extra_info": "1h 48m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/hdqOqkFlig9uUTdxQKZLVQJg5Mr.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/kPDhJ0abEc8OCulKgE1PNLzRj68.jpg",
-        "overview": "Un hombre de familia, acorralado por las deudas, decide aprovechar una circunstancia única e imprevisible para desaparecer. Después de muchos años de vivir alejado de su país bajo una identidad falsa, un hallazgo fortuito pone a prueba la tentación irresistible de querer saber cómo ha continuado la vida de los suyos en su ausencia. La pregunta se vuelve obsesión: ¿Se puede desaparecer y olvidar toda una vida? ¿Se puede empezar de cero y nunca más mirar atrás?",
+        "extra_info": "1h 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/hdqOqkFlig9uUTdxQKZLVQJg5Mr.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/kPDhJ0abEc8OCulKgE1PNLzRj68.jpg",
+        "overview": "Un hombre de familia, agobiado por las deudas, aprovecha una situación única e impredecible para desaparecer y vivir apartado de su país bajo una identidad falsa, pero algo fortuito sucede y la tentación de querer saber de los suyos sale a flote.",
         "youtube_id": "mTc3ItAnfzU",
-        "trailer_url": "https://www.youtube.com/watch?v=mTc3ItAnfzU"
+        "trailer_url": "https://www.youtube.com/watch?v=mTc3ItAnfzU",
+        "provider": "Recomendado para Ti"
       }
     },
     "as bestas": {
-      "count": 1,
-      "last_recommended": "2026-08-15",
+      "count": 2,
+      "last_recommended": "2026-12-15",
       "item": {
-        "title": "As bestas",
-        "subtitle": "PELÍCULA • 2022 • 1h 45m",
+        "tmdb_id": "movie:848685",
+        "title": "Las bestias",
+        "subtitle": "PELÍCULA • 2022 • 2h 18m",
         "media_type": "PELÍCULA",
         "year": "2022",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/d5Vv89re9tBtukMUnktyseam0g7.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/vlhzpgLDoiiMCNa3Jxj2VcuRAoD.jpg",
-        "overview": "Una pareja francesa de mediana edad, Antoine y Olga, llega a vivir a un pueblo gallego en busca de una mayor cercanía con la naturaleza. Su presencia, sin embargo, enciende a dos lugareños, los hermanos Xan y Lorenzo, hasta el punto de una abierta hostilidad y luego una violencia impactante.",
-        "youtube_id": "8FfTwEbN9YA",
-        "trailer_url": "https://www.youtube.com/watch?v=8FfTwEbN9YA"
+        "extra_info": "2h 18m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/d5Vv89re9tBtukMUnktyseam0g7.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/vlhzpgLDoiiMCNa3Jxj2VcuRAoD.jpg",
+        "overview": "Antoine y Olga son una pareja francesa que se instaló hace tiempo en una aldea del interior de Galicia. Allí llevan una vida tranquila, aunque su convivencia con los lugareños no es tan idílica como desearían. Un conflicto con sus vecinos, los hermanos Anta, hará que la tensión crezca en la aldea hasta alcanzar un punto de no retorno.",
+        "youtube_id": "uHY0gNwpzYk",
+        "trailer_url": "https://www.youtube.com/watch?v=uHY0gNwpzYk",
+        "provider": "Recomendado para Ti"
       }
     },
     "carancho": {
@@ -928,6 +944,222 @@
         "overview": "Rafael (Willy Toledo) es un tipo seductor y ambicioso al que le gustan las mujeres guapas, la ropa elegante y el ambiente selecto. Trabaja en unos grandes almacenes y quiere convertirse en el nuevo Jefe de planta. Su único rival es don Antonio, al cual mata en una acalorada discusión. La única testigo es Lourdes (Mónica Cervera), quién decide chantajearle para convertirle en su amante primero y en su marido después.",
         "youtube_id": "yAA3kBfdO7o",
         "trailer_url": "https://www.youtube.com/watch?v=yAA3kBfdO7o"
+      }
+    },
+    "la extorsión": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "movie:931935",
+        "title": "La extorsión",
+        "subtitle": "PELÍCULA • 2023 • 1h 45m",
+        "media_type": "PELÍCULA",
+        "year": "2023",
+        "extra_info": "1h 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/9LZrDfLoxG4sCRoAMonWlE6Uoxy.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/w63V2pwH793FPSnfV05cp1ysgPF.jpg",
+        "overview": "Alejandro, un piloto a punto de jubilarse es extorsionado y forzado a transportar una misteriosa carga de Buenos Aires a Madrid.",
+        "youtube_id": "tODZ2a4BEKQ",
+        "trailer_url": "https://www.youtube.com/watch?v=tODZ2a4BEKQ",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "santa evita": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "tv:122048",
+        "title": "Santa Evita",
+        "subtitle": "SERIE • 2022 • Miniserie • 7 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2022",
+        "extra_info": "Miniserie • 7 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/jc9rB1qmw2aCsekYrCpsq31opko.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/ps1tvhGGSIZnl2YVNS0WuqAWbNW.jpg",
+        "overview": "Esta es la historia de Eva Perón después de morir, cuyo cuerpo embalsamado viajó por más de dos décadas de forma tan accidentada como sus 33 años de vida. Evita muere en 1952, pero en 1955 los militares derrocan al presidente Perón y ocultan el cuerpo durante varios años por motivos políticos. Esta historia es la de ese cadáver errante y su leyenda.",
+        "youtube_id": "ZSZVPd8s7Fs",
+        "trailer_url": "https://www.youtube.com/watch?v=ZSZVPd8s7Fs",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "mano de hierro": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "tv:242875",
+        "title": "Mano de hierro",
+        "subtitle": "SERIE • 2024 • Miniserie • 8 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "Miniserie • 8 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/zaU1gsFnhyWnzUXFLPfDKngC2AE.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/4diQCWNckcvrjGhgSYdCBOpu1BP.jpg",
+        "overview": "Joaquín Manchado dirige su imperio narco desde el puerto de Barcelona con mano de hierro..., hasta que un nuevo cargamento amenaza su negocio y su vida.",
+        "youtube_id": "OtmxLvHtb_o",
+        "trailer_url": "https://www.youtube.com/watch?v=OtmxLvHtb_o",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "coppola, el representante": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "tv:128330",
+        "title": "Coppola, el representante",
+        "subtitle": "SERIE • 2024 • 2 Temporadas • 12 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "2 Temporadas • 12 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/1YjZ2U8m5hphz7RmEYmegQB0oTt.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/mE9t0xryrKlTdbbhmM06rJPy2M4.jpg",
+        "overview": "La vida y las anécdotas de Guillermo Coppola, célebre \"bon vivant\", y su lucha por conciliar su agitada vida privada con las insólitas consecuencias de ser el mánager de Diego Armando Maradona, el jugador de fútbol más famoso del mundo.",
+        "youtube_id": "Z4PEQb1sFts",
+        "trailer_url": "https://www.youtube.com/watch?v=Z4PEQb1sFts",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "un asunto privado": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "tv:112321",
+        "title": "Un Asunto Privado",
+        "subtitle": "SERIE • 2022 • 1 Temporada • 8 cap. • 50m",
+        "media_type": "SERIE",
+        "year": "2022",
+        "extra_info": "1 Temporada • 8 cap. • 50m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/8MTaEQ0HoJHiF0TkSMhVZcA5X9c.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/s42RBJH1I9yyRRSdxlUzYmAPgGH.jpg",
+        "overview": "Años 40, Galicia. Marina Quiroga, una atrevida chica de clase alta con alma de detective, se dispone a atrapar al asesino que ha estado aterrorizando a su ciudad con la ayuda de Héctor, su fiel mayordomo.",
+        "youtube_id": "qsSauKdR0kQ",
+        "trailer_url": "https://www.youtube.com/watch?v=qsSauKdR0kQ",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "blondi": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "movie:982502",
+        "title": "Blondi",
+        "subtitle": "PELÍCULA • 2023 • 1h 27m",
+        "media_type": "PELÍCULA",
+        "year": "2023",
+        "extra_info": "1h 27m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/dF00oU1WMCESvZABnO2X3XvIt7G.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/91aka8N8LQL0tAkaiStbTtciejP.jpg",
+        "overview": "Blondi y Mirko, a simple vista, parecen una pareja ideal. Les encanta vivir juntos, escuchan la misma música, ven las mismas películas, les gusta fumar porros, ir a conciertos, tener los mismos amigos, todo es perfecto entre ellos… pero, aunque parecen casi de la misma edad, Blondi es la mamá de Mirko.",
+        "youtube_id": "294xzotg9fI",
+        "trailer_url": "https://www.youtube.com/watch?v=294xzotg9fI",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "esperando la carroza": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "movie:13651",
+        "title": "Esperando la carroza",
+        "subtitle": "PELÍCULA • 1985 • 1h 27m",
+        "media_type": "PELÍCULA",
+        "year": "1985",
+        "extra_info": "1h 27m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/qkSThbNiC6kimvLlWrgeTNYLCeq.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/3c9csN2cguE6KwIEcJJ06pQVl5s.jpg",
+        "overview": "Mamá Cora, muy cerca ya de los ochenta años, tiene tres hijos y una hija. Vive con uno de ellos, que pasa serios apuros económicos. La familia se reúne un día para celebrar una comida de aniversario, y es entonces cuando se plantea el problema: ¿quién se hará cargo de ella llevándosela a casa?",
+        "youtube_id": "KIgOuEPQZsU",
+        "trailer_url": "https://www.youtube.com/watch?v=KIgOuEPQZsU",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "celda 211": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "movie:33273",
+        "title": "Celda 211",
+        "subtitle": "PELÍCULA • 2009 • 1h 53m",
+        "media_type": "PELÍCULA",
+        "year": "2009",
+        "extra_info": "1h 53m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/rhfhCRt5R71ujjRjuwuTzODKUya.jpg",
+        "overview": "El día previo a la incorporación oficial en su nuevo destino como funcionario de prisiones, Juan se ve atrapado en un motín carcelario. Haciéndose pasar por un preso más, luchará por salvar su vida al tiempo que trata de poner fin a la revuelta. Tendrá que jugársela a base de astucia, engaños y riesgo. Pero aún no sabe qué otra encerrona le depara el destino…",
+        "youtube_id": "WtgD6MYBmdM",
+        "trailer_url": "https://www.youtube.com/watch?v=WtgD6MYBmdM",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "los sospechosos de siempre": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "movie:629",
+        "title": "Los sospechosos de siempre",
+        "subtitle": "PELÍCULA • 1995 • 1h 45m",
+        "media_type": "PELÍCULA",
+        "year": "1995",
+        "extra_info": "1h 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/6EwKfCzUVDSNwfTz3uOQ77ANawi.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/hy0Hx9fMPk2fmw26Li60z1S2giU.jpg",
+        "overview": "Retenidos en una sala de interrogatorios de Los Ángeles, Verbal Kint intenta convencer a los federales de que un señor del crimen mítico, Keyser Soze, no solo existe, sino que también fue responsable de atraer a él y a sus cuatro socios a un robo de varios millones de dólares que terminó con una explosión en el puerto de San Pedro - dejando pocos sobrevivientes. Verbal reúne a sus interrogadores con una historia increíble de la destreza casi sobrenatural del señor del crimen.",
+        "youtube_id": "fVG7U5l9Pc0",
+        "trailer_url": "https://www.youtube.com/watch?v=fVG7U5l9Pc0",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el robo del siglo": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "movie:609242",
+        "title": "El robo del siglo",
+        "subtitle": "PELÍCULA • 2020 • 1h 54m",
+        "media_type": "PELÍCULA",
+        "year": "2020",
+        "extra_info": "1h 54m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/Aheh2vCDgiJ3qJb7BMszaChi6i2.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/wEVSupeNO7EjjCFieEv2zt4oJei.jpg",
+        "overview": "Llueve copiosamente y en la calle no hay un alma. Araujo está refugiado bajo el alero de un local cerrado. Delante está la fachada del Banco Río. Es viernes 13 de enero de 2006. Los francotiradores del Grupo Halcón están a la espera de una orden. Más de tres centenares de policías diseminados por el lugar aguardan la voz de su jefe. Miguel Sileo, el negociador, deja diluir las esperanzas de que Vitette, uno de los líderes de la banda de ladrones que entró a la sucursal del Banco Río de Acassuso de señales de vida. Las pizzas que había pedido como condición se habían enfriado. El grupo Halcón recibe la orden y entra: se encuentran con lo inesperado. Armas de juguete y una veintena de rehenes asustados los esperan dentro; no hay señales del grupo de ladrones.",
+        "youtube_id": "8m6aAhgi7Xg",
+        "trailer_url": "https://www.youtube.com/watch?v=8m6aAhgi7Xg",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "betibú": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "movie:262492",
+        "title": "Betibú",
+        "subtitle": "PELÍCULA • 2014 • 1h 40m",
+        "media_type": "PELÍCULA",
+        "year": "2014",
+        "extra_info": "1h 40m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/zN6y7JKRHUBTtva3hyeesMiYH4P.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/icEDMPdd33px6eOBjrbaVKRAiMN.jpg",
+        "overview": "Un popular periódico le encarga a una famosa novelista noir investigar la misteriosa muerte de un poderoso empresario considerado como sospechoso en la extraña muerte de su esposa. A pesar de haber sido absuelto del crimen en un juicio muy publicitado, sigue siendo sospechoso a los ojos de la opinión pública. ¿Están relacionadas las muertes? Instalada en el barrio del empresario fallecido y al escribir la historia del año, la inquisitiva escritora se percata de que el asesinato quizá sea uno entre muchos otros vinculados al oscuro pasado de hombres poderosos.",
+        "youtube_id": "4260IkB9oZM",
+        "trailer_url": "https://www.youtube.com/watch?v=4260IkB9oZM",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "tarde para la ira": {
+      "count": 1,
+      "last_recommended": "2026-12-15",
+      "item": {
+        "tmdb_id": "movie:411638",
+        "title": "Tarde para la ira",
+        "subtitle": "PELÍCULA • 2016 • 1h 32m",
+        "media_type": "PELÍCULA",
+        "year": "2016",
+        "extra_info": "1h 32m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/eVgEBhfjzlWZXbZQLhdxLbWlez.jpg",
+        "overview": "Después de que su amante muere en el robo de una joyería, José coquetea con Ana, la dueña de un bar que desconoce las verdaderas intenciones detrás de su romance.",
+        "youtube_id": "_oe2OE8TZB8",
+        "trailer_url": "https://www.youtube.com/watch?v=_oe2OE8TZB8",
+        "provider": "Recomendado para Ti"
       }
     }
   }

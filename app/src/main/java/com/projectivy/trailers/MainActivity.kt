@@ -1,256 +1,372 @@
 package com.projectivy.trailers
 
-import android.annotation.SuppressLint
-import android.content.Intent
-import android.net.Uri
 import android.os.Bundle
-import android.os.Environment
 import android.view.KeyEvent
 import android.view.View
 import android.view.WindowManager
-import android.webkit.WebChromeClient
-import android.webkit.WebResourceRequest
-import android.webkit.WebResourceResponse
-import android.webkit.WebSettings
-import android.webkit.WebView
-import android.webkit.WebViewClient
-import android.widget.Toast
-import androidx.appcompat.app.AppCompatActivity
-import androidx.core.content.FileProvider
-import androidx.webkit.WebViewAssetLoader
-import org.json.JSONObject
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.lifecycle.lifecycleScope
+import coil.ImageLoader
+import coil.disk.DiskCache
+import coil.memory.MemoryCache
+import com.projectivy.trailers.data.CatalogRepository
+import com.projectivy.trailers.model.CatalogParser
+import com.projectivy.trailers.player.YouTubeController
+import com.projectivy.trailers.ui.TrailersTvScreen
+import com.projectivy.trailers.ui.TvUiState
+import com.projectivy.trailers.updater.AppUpdater
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import java.io.File
-import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
 
-class MainActivity : AppCompatActivity() {
+class MainActivity : ComponentActivity() {
 
-    private lateinit var webView: WebView
+    private var uiState by mutableStateOf(TvUiState())
+    private lateinit var repository: CatalogRepository
+    private lateinit var imageLoader: ImageLoader
+    private lateinit var youTubeController: YouTubeController
 
-    @SuppressLint("SetJavaScriptEnabled")
+    private var autoPlayJob: Job? = null
+    private var miniBadgeJob: Job? = null
+    private var toastJob: Job? = null
+    private var isPlayerReady = false
+    private var hasStartedInitialPlayback = false
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        
-        // Mantener la pantalla encendida y en pantalla completa
+
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
-        window.decorView.systemUiVisibility = (
-            View.SYSTEM_UI_FLAG_FULLSCREEN
-            or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
-            or View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
-        )
+        hideSystemUi()
 
-        webView = WebView(this)
-        setContentView(webView)
-
-        val assetLoader = WebViewAssetLoader.Builder()
-            .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
+        repository = CatalogRepository(applicationContext)
+        imageLoader = ImageLoader.Builder(applicationContext)
+            .memoryCache {
+                MemoryCache.Builder(applicationContext)
+                    .maxSizePercent(0.25)
+                    .build()
+            }
+            .diskCache {
+                DiskCache.Builder()
+                    .directory(File(cacheDir, "trailers_image_cache"))
+                    .maxSizeBytes(100L * 1024L * 1024L)
+                    .build()
+            }
+            .crossfade(true)
+            .respectCacheHeaders(false)
             .build()
 
-        val settings: WebSettings = webView.settings
-        settings.javaScriptEnabled = true
-        settings.domStorageEnabled = true
-        settings.databaseEnabled = true
-        settings.mediaPlaybackRequiresUserGesture = false
-        settings.allowFileAccess = true
-        settings.allowContentAccess = true
-        settings.useWideViewPort = true
-        settings.loadWithOverviewMode = true
-        settings.cacheMode = WebSettings.LOAD_DEFAULT
-        settings.loadsImagesAutomatically = true
-
-        // Habilitar aceleración por hardware a nivel de vista
-        webView.setLayerType(View.LAYER_TYPE_HARDWARE, null)
-
-        webView.webViewClient = object : WebViewClient() {
-            override fun shouldInterceptRequest(
-                view: WebView,
-                request: WebResourceRequest
-            ): WebResourceResponse? {
-                return assetLoader.shouldInterceptRequest(request.url)
-            }
-        }
-        webView.webChromeClient = WebChromeClient()
-
-        webView.addJavascriptInterface(JavaScriptInterface(this), "Android")
-
-        // Cargar reproductor HTML de TV desde origen virtual HTTPS para evitar Error 153 de YouTube
-        webView.loadUrl("https://appassets.androidplatform.net/assets/tv_player.html")
-    }
-
-    class JavaScriptInterface(private val activity: MainActivity) {
-        @android.webkit.JavascriptInterface
-        fun exitApp() {
-            activity.runOnUiThread {
-                activity.finish()
-            }
-        }
-
-        @android.webkit.JavascriptInterface
-        fun checkAppUpdate(isManual: Boolean) {
-            activity.runOnUiThread {
-                activity.performUpdateCheck(isManual)
-            }
-        }
-    }
-
-    fun performUpdateCheck(isManual: Boolean) {
-        if (isManual) {
-            Toast.makeText(this, "Comprobando actualizaciones...", Toast.LENGTH_SHORT).show()
-        }
-        Thread {
-            try {
-                val updateUrl = "https://raw.githubusercontent.com/todout/trailers-projectivy/main/app/src/main/assets/version.json?t=${System.currentTimeMillis()}"
-                val connection = URL(updateUrl).openConnection() as HttpURLConnection
-                connection.connectTimeout = 8000
-                connection.readTimeout = 8000
-                val inputStream = connection.inputStream
-                val jsonStr = inputStream.bufferedReader().use { it.readText() }
-                val json = JSONObject(jsonStr)
-
-                val remoteVersionCode = json.optInt("versionCode", 1)
-                val apkUrl = json.optString("apkUrl", "")
-                val currentVersionCode = getAppVersionCode()
-
-                if (remoteVersionCode > currentVersionCode && apkUrl.isNotEmpty()) {
-                    runOnUiThread {
-                        Toast.makeText(this, "Descargando actualización de la app...", Toast.LENGTH_LONG).show()
-                    }
-                    downloadAndInstallApk(apkUrl)
-                } else if (isManual) {
-                    runOnUiThread {
-                        val vName = try { packageManager.getPackageInfo(packageName, 0).versionName } catch(e: Exception) { "1.0.0" }
-                        Toast.makeText(this, "La app está en la versión más reciente (v$vName)", Toast.LENGTH_SHORT).show()
-                    }
+        youTubeController = YouTubeController(
+            onReadyCallback = {
+                isPlayerReady = true
+                if (!hasStartedInitialPlayback && uiState.currentItem != null) {
+                    hasStartedInitialPlayback = true
+                    scheduleAutoPlay(delayMs = 1500L)
                 }
-            } catch (e: Exception) {
-                e.printStackTrace()
-                if (isManual) {
-                    runOnUiThread {
-                        Toast.makeText(this, "No se pudo comprobar la actualización.", Toast.LENGTH_SHORT).show()
-                    }
-                }
+            },
+            onStateCallback = { state -> handleYouTubeState(state) },
+            onErrorCallback = {
+                uiState = uiState.copy(isVideoBuffering = false, isVideoPlaying = false)
+                showToast("Tráiler no disponible")
             }
-        }.start()
-    }
+        )
 
-    private fun getAppVersionCode(): Long {
-        return try {
-            val pInfo = packageManager.getPackageInfo(packageName, 0)
-            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.P) {
-                pInfo.longVersionCode
-            } else {
-                @Suppress("DEPRECATION")
-                pInfo.versionCode.toLong()
-            }
-        } catch (e: Exception) {
-            1L
-        }
-    }
+        uiState = uiState.copy(appVersionName = AppUpdater.getAppVersionName(this))
 
-    private fun downloadAndInstallApk(apkUrl: String) {
-        Thread {
-            try {
-                val url = URL(apkUrl)
-                val conn = url.openConnection() as HttpURLConnection
-                conn.instanceFollowRedirects = true
-                conn.setRequestProperty("User-Agent", "Mozilla/5.0 (Android TV)")
-                conn.connectTimeout = 15000
-                conn.readTimeout = 15000
-
-                val responseCode = conn.responseCode
-                if (responseCode != HttpURLConnection.HTTP_OK) {
-                    runOnUiThread {
-                        Toast.makeText(this, "El archivo APK de actualización aún no está subido en GitHub (HTTP $responseCode)", Toast.LENGTH_LONG).show()
-                    }
-                    return@Thread
+        setContent {
+            TrailersTvScreen(
+                state = uiState,
+                imageLoader = imageLoader,
+                youTubeController = youTubeController,
+                onCardClick = { r, c ->
+                    selectPosition(r, c, autoPlayDelayMs = 0L)
+                    enterFullscreenAndPlay()
+                },
+                onCheckUpdatesClick = {
+                    AppUpdater.checkForUpdates(this, isManual = true)
                 }
-
-                val input = conn.inputStream
-                val downloadDir = getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS)
-                val apkFile = File(downloadDir, "app-update.apk")
-                if (apkFile.exists()) apkFile.delete()
-
-                val output = FileOutputStream(apkFile)
-                val buffer = ByteArray(4096)
-                var bytesRead: Int
-                while (input.read(buffer).also { bytesRead = it } != -1) {
-                    output.write(buffer, 0, bytesRead)
-                }
-                output.close()
-                input.close()
-
-                runOnUiThread {
-                    installApkFile(apkFile)
-                }
-            } catch (e: Exception) {
-                e.printStackTrace()
-                runOnUiThread {
-                    Toast.makeText(this, "Error al descargar la actualización: ${e.localizedMessage}", Toast.LENGTH_LONG).show()
-                }
-            }
-        }.start()
-    }
-
-    private fun installApkFile(apkFile: File) {
-        try {
-            val intent = Intent(Intent.ACTION_VIEW)
-            val apkUri: Uri = FileProvider.getUriForFile(
-                this,
-                "$packageName.fileprovider",
-                apkFile
             )
-            intent.setDataAndType(apkUri, "application/vnd.android.package-archive")
-            intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            startActivity(intent)
-        } catch (e: Exception) {
-            e.printStackTrace()
-            Toast.makeText(this, "Error al iniciar instalador de APK.", Toast.LENGTH_SHORT).show()
         }
+
+        loadCatalog()
     }
 
-    override fun onKeyDown(keyCode: Int, event: KeyEvent?): Boolean {
-        if (keyCode == KeyEvent.KEYCODE_BACK) {
-            webView.evaluateJavascript("handleAndroidBackKey()") { result ->
-                if (result == "false" || result == "null" || result == null) {
-                    finish()
+    private fun hideSystemUi() {
+        @Suppress("DEPRECATION")
+        window.decorView.systemUiVisibility = (
+            View.SYSTEM_UI_FLAG_FULLSCREEN
+                or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
+                or View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
+        )
+    }
+
+    private fun loadCatalog() {
+        lifecycleScope.launch {
+            val localRows = repository.loadLocalCatalog()
+            if (localRows.isNotEmpty()) {
+                uiState = uiState.copy(
+                    rows = localRows,
+                    isLoadingCatalog = false,
+                    selectedRow = 0,
+                    selectedCol = 0
+                )
+                if (isPlayerReady && !hasStartedInitialPlayback) {
+                    hasStartedInitialPlayback = true
+                    scheduleAutoPlay(delayMs = 1500L)
                 }
             }
-            return true
-        }
 
-        when (keyCode) {
-            KeyEvent.KEYCODE_DPAD_UP -> {
-                webView.dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_DPAD_UP))
-                return true
-            }
-            KeyEvent.KEYCODE_DPAD_DOWN -> {
-                webView.dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_DPAD_DOWN))
-                return true
-            }
-            KeyEvent.KEYCODE_DPAD_LEFT -> {
-                webView.dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_DPAD_LEFT))
-                return true
-            }
-            KeyEvent.KEYCODE_DPAD_RIGHT -> {
-                webView.dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_DPAD_RIGHT))
-                return true
-            }
-            KeyEvent.KEYCODE_DPAD_CENTER, KeyEvent.KEYCODE_ENTER, KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE -> {
-                webView.dispatchKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_ENTER))
-                return true
+            // Sincronización silenciosa en segundo plano con GitHub
+            val remoteRows = repository.fetchRemoteCatalog()
+            if (remoteRows != null && remoteRows.isNotEmpty()) {
+                val changed = CatalogParser.signature(remoteRows) != CatalogParser.signature(uiState.rows)
+                if (changed || uiState.rows.isEmpty()) {
+                    val safeRow = uiState.selectedRow.coerceIn(0, remoteRows.size - 1)
+                    val safeCol = uiState.selectedCol.coerceIn(0, (remoteRows[safeRow].items.size - 1).coerceAtLeast(0))
+                    uiState = uiState.copy(
+                        rows = remoteRows,
+                        isLoadingCatalog = false,
+                        selectedRow = safeRow,
+                        selectedCol = safeCol
+                    )
+                    if (isPlayerReady && !hasStartedInitialPlayback) {
+                        hasStartedInitialPlayback = true
+                        scheduleAutoPlay(delayMs = 1200L)
+                    }
+                }
+            } else if (uiState.rows.isEmpty()) {
+                uiState = uiState.copy(isLoadingCatalog = false)
             }
         }
-        return super.onKeyDown(keyCode, event)
     }
 
-    @Deprecated("Deprecated in Java")
-    override fun onBackPressed() {
-        webView.evaluateJavascript("handleAndroidBackKey()") { result ->
-            if (result == "false" || result == "null" || result == null) {
-                finish()
+    private fun handleYouTubeState(state: Int) {
+        when (state) {
+            YouTubeController.STATE_PLAYING -> {
+                uiState = uiState.copy(
+                    isVideoPlaying = true,
+                    isVideoBuffering = false,
+                    isFullscreen = true,
+                    showMiniBadge = true
+                )
+                scheduleHideMiniBadge()
+            }
+            YouTubeController.STATE_BUFFERING -> {
+                uiState = uiState.copy(isVideoBuffering = true)
+            }
+            YouTubeController.STATE_PAUSED -> {
+                uiState = uiState.copy(isVideoPlaying = false, isVideoBuffering = false)
+            }
+            YouTubeController.STATE_ENDED -> {
+                uiState = uiState.copy(
+                    isVideoPlaying = false,
+                    isVideoBuffering = false,
+                    isFullscreen = false,
+                    showMiniBadge = false
+                )
             }
         }
+    }
+
+    private fun scheduleAutoPlay(delayMs: Long) {
+        autoPlayJob?.cancel()
+        val item = uiState.currentItem ?: return
+        autoPlayJob = lifecycleScope.launch {
+            if (delayMs > 0) delay(delayMs)
+            if (uiState.currentItem?.youtubeId == item.youtubeId && !uiState.isUpdateRowSelected) {
+                uiState = uiState.copy(isVideoBuffering = true)
+                youTubeController.loadVideo(item.youtubeId)
+            }
+        }
+    }
+
+    private fun scheduleHideMiniBadge() {
+        miniBadgeJob?.cancel()
+        miniBadgeJob = lifecycleScope.launch {
+            delay(4000L)
+            uiState = uiState.copy(showMiniBadge = false)
+        }
+    }
+
+    private fun showToast(message: String) {
+        toastJob?.cancel()
+        uiState = uiState.copy(statusToast = message)
+        toastJob = lifecycleScope.launch {
+            delay(1800L)
+            uiState = uiState.copy(statusToast = null)
+        }
+    }
+
+    private fun selectPosition(newRow: Int, newCol: Int, autoPlayDelayMs: Long = 5000L) {
+        val rows = uiState.rows
+        if (rows.isEmpty()) return
+
+        val clampedRow = newRow.coerceIn(0, rows.size)
+        val clampedCol = if (clampedRow == rows.size) {
+            0
+        } else {
+            newCol.coerceIn(0, (rows[clampedRow].items.size - 1).coerceAtLeast(0))
+        }
+
+        if (clampedRow == uiState.selectedRow && clampedCol == uiState.selectedCol && !uiState.isFullscreen) {
+            return
+        }
+
+        autoPlayJob?.cancel()
+        miniBadgeJob?.cancel()
+        youTubeController.stopIfActive()
+
+        uiState = uiState.copy(
+            selectedRow = clampedRow,
+            selectedCol = clampedCol,
+            isFullscreen = false,
+            isVideoPlaying = false,
+            isVideoBuffering = false,
+            showMiniBadge = false
+        )
+
+        if (clampedRow < rows.size && autoPlayDelayMs > 0L) {
+            scheduleAutoPlay(autoPlayDelayMs)
+        }
+    }
+
+    private fun enterFullscreenAndPlay() {
+        if (uiState.isUpdateRowSelected) {
+            AppUpdater.checkForUpdates(this, isManual = true)
+            return
+        }
+        val item = uiState.currentItem ?: return
+        autoPlayJob?.cancel()
+
+        if (youTubeController.getLoadedVideoId() == item.youtubeId) {
+            youTubeController.play()
+        } else {
+            uiState = uiState.copy(isVideoBuffering = true)
+            youTubeController.loadVideo(item.youtubeId)
+        }
+        uiState = uiState.copy(isFullscreen = true, showMiniBadge = true)
+        scheduleHideMiniBadge()
+    }
+
+    private fun pauseAndShowMenu() {
+        autoPlayJob?.cancel()
+        miniBadgeJob?.cancel()
+        youTubeController.pause()
+        uiState = uiState.copy(
+            isFullscreen = false,
+            isVideoPlaying = false,
+            isVideoBuffering = false,
+            showMiniBadge = false
+        )
+    }
+
+    override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+        if (event.action != KeyEvent.ACTION_DOWN) {
+            return super.dispatchKeyEvent(event)
+        }
+
+        when (event.keyCode) {
+            KeyEvent.KEYCODE_BACK -> {
+                if (uiState.isFullscreen) {
+                    pauseAndShowMenu()
+                    return true
+                }
+                finish()
+                return true
+            }
+
+            KeyEvent.KEYCODE_DPAD_UP -> {
+                selectPosition(uiState.selectedRow - 1, 0)
+                return true
+            }
+
+            KeyEvent.KEYCODE_DPAD_DOWN -> {
+                selectPosition(uiState.selectedRow + 1, 0)
+                return true
+            }
+
+            KeyEvent.KEYCODE_DPAD_LEFT -> {
+                if (uiState.isFullscreen && uiState.isVideoPlaying) {
+                    youTubeController.seekBy(-10)
+                    showToast("⏪ -10s")
+                } else {
+                    selectPosition(uiState.selectedRow, uiState.selectedCol - 1)
+                }
+                return true
+            }
+
+            KeyEvent.KEYCODE_DPAD_RIGHT -> {
+                if (uiState.isFullscreen && uiState.isVideoPlaying) {
+                    youTubeController.seekBy(10)
+                    showToast("⏩ +10s")
+                } else {
+                    selectPosition(uiState.selectedRow, uiState.selectedCol + 1)
+                }
+                return true
+            }
+
+            KeyEvent.KEYCODE_DPAD_CENTER, KeyEvent.KEYCODE_ENTER -> {
+                if (uiState.isFullscreen) {
+                    pauseAndShowMenu()
+                } else {
+                    enterFullscreenAndPlay()
+                }
+                return true
+            }
+
+            KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE -> {
+                if (uiState.isVideoPlaying) {
+                    pauseAndShowMenu()
+                    showToast("⏸ Pausa")
+                } else {
+                    enterFullscreenAndPlay()
+                }
+                return true
+            }
+
+            KeyEvent.KEYCODE_MEDIA_FAST_FORWARD -> {
+                if (uiState.isVideoPlaying) {
+                    youTubeController.seekBy(10)
+                    showToast("⏩ +10s")
+                    return true
+                }
+            }
+
+            KeyEvent.KEYCODE_MEDIA_REWIND -> {
+                if (uiState.isVideoPlaying) {
+                    youTubeController.seekBy(-10)
+                    showToast("⏪ -10s")
+                    return true
+                }
+            }
+
+            KeyEvent.KEYCODE_MENU, KeyEvent.KEYCODE_INFO -> {
+                AppUpdater.checkForUpdates(this, isManual = true)
+                return true
+            }
+        }
+        return super.dispatchKeyEvent(event)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        hideSystemUi()
+    }
+
+    override fun onPause() {
+        super.onPause()
+        youTubeController.pause()
+    }
+
+    override fun onDestroy() {
+        autoPlayJob?.cancel()
+        miniBadgeJob?.cancel()
+        toastJob?.cancel()
+        youTubeController.destroy()
+        super.onDestroy()
     }
 }
