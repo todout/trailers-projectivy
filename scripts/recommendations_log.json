@@ -435,19 +435,21 @@
       }
     },
     "nada": {
-      "count": 3,
-      "last_recommended": "2026-08-15",
+      "count": 4,
+      "last_recommended": "2026-12-16",
       "item": {
+        "tmdb_id": "tv:201413",
         "title": "Nada",
-        "subtitle": "PELÍCULA • 1974 • 1h 45m",
-        "media_type": "PELÍCULA",
-        "year": "1974",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/wxxNqUgtpQPCFS8Bkg50olhsBFA.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/qLnZ9U1jiAIXVWoLLGF8DAiKbq2.jpg",
-        "overview": "Un grupo terrorista europeo llamado 'Nada\" secuestra al embajador americano. Pronto surgen tensiones entre ellos debido a las discrepancias sobre los pasos a seguir. La división interna de la banda junto a la total confusión de la policía hace que la violencia se intensifique cada vez más en ambos lados",
+        "subtitle": "SERIE • 2023 • 1 Temporada • 5 cap. • 32m",
+        "media_type": "SERIE",
+        "year": "2023",
+        "extra_info": "1 Temporada • 5 cap. • 32m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/5NBVnp1Alm8xf6vfM9X6gpIZUNd.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/p3iKi7aaD2bbpftrZpSshGEvajr.jpg",
+        "overview": "Un emblemático dandy porteño, que apenas cuenta con los recursos suficientes para no perder su estilo de vida acomodado, pierde a su empleada doméstica de los últimos 40 años. Mientras entrena a su potencial reemplazo, una joven de Paraguay, descubrirá que la chica tiene más para enseñarle que para aprender, enfrentándolo a la inédita aventura de valerse por sí mismo.",
         "youtube_id": "4l6twsLh5P4",
-        "trailer_url": "https://www.youtube.com/watch?v=4l6twsLh5P4"
+        "trailer_url": "https://www.youtube.com/watch?v=4l6twsLh5P4",
+        "provider": "Recomendado para Ti"
       }
     },
     "el inocente": {
@@ -597,35 +599,39 @@
       }
     },
     "succession": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-16",
       "item": {
+        "tmdb_id": "tv:76331",
         "title": "Succession",
-        "subtitle": "SERIE • 2018 • 39 cap. • 19m",
+        "subtitle": "SERIE • 2018 • 4 Temporadas • 39 cap. • 45m",
         "media_type": "SERIE",
         "year": "2018",
-        "extra_info": "39 cap. • 19m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/xyHasySw0HQ4ndRWHvrpRTAsWXd.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/bcdUYUFk8GdpZJPiSAas9UeocLH.jpg",
-        "overview": "La serie gira en torno a la vida de la familia Roy. Son multimillonarios y poderosos, tienen todo lo que ansían, salvo vida familiar. Son dueños de una de la compañías de comunicaciones más exitosas del mundo. Su objetivo principal es hacer que el imperio crezca y, para ello, las lealtades se pondrán en juego.",
+        "extra_info": "4 Temporadas • 39 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/xyHasySw0HQ4ndRWHvrpRTAsWXd.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg",
+        "overview": "Succession es un retrato ficticio de una dinastía familiar con problemas emocionales que explora temas de poder, política y dinero a través de los ojos de Logan, un envejecido magnate de los medios de comunicación con planes de jubilarse, y sus cuatro hijos adultos, cuyos planes podrían no alinearse con los de su padre.",
         "youtube_id": "I9PRSk53f5o",
-        "trailer_url": "https://www.youtube.com/watch?v=I9PRSk53f5o"
+        "trailer_url": "https://www.youtube.com/watch?v=I9PRSk53f5o",
+        "provider": "Recomendado para Ti"
       }
     },
     "mindhunter": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-16",
       "item": {
-        "title": "Mindhunter",
-        "subtitle": "SERIE • 2017 • 19 cap. • 19m",
+        "tmdb_id": "tv:67744",
+        "title": "MINDHUNTER",
+        "subtitle": "SERIE • 2017 • 2 Temporadas • 19 cap. • 45m",
         "media_type": "SERIE",
         "year": "2017",
-        "extra_info": "19 cap. • 19m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/fbKE87mojpIETWepSbD5Qt741fp.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/lpDVJuIro21gtMj9iXMFKHuroZN.jpg",
-        "overview": "Un agente del FBI, experto en asesinos en serie, inventa técnicas de creación de perfiles mientras persigue a violadores y asesinos famosos.",
+        "extra_info": "2 Temporadas • 19 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/fbKE87mojpIETWepSbD5Qt741fp.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/lpDVJuIro21gtMj9iXMFKHuroZN.jpg",
+        "overview": "Dos agentes del FBI que buscan desarrollar la ciencia criminal analizan la psicología de atroces asesinatos mediante encuentros peligrosamente cercanos con los homicidas.",
         "youtube_id": "Fz5au4VLZjo",
-        "trailer_url": "https://www.youtube.com/watch?v=Fz5au4VLZjo"
+        "trailer_url": "https://www.youtube.com/watch?v=Fz5au4VLZjo",
+        "provider": "Recomendado para Ti"
       }
     },
     "fargo": {
@@ -697,35 +703,39 @@
       }
     },
     "reina roja": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-16",
       "item": {
-        "title": "Reina Roja",
-        "subtitle": "SERIE • 2024 • 8 cap. • 19m",
+        "tmdb_id": "tv:203667",
+        "title": "Reina roja",
+        "subtitle": "SERIE • 2024 • 3 Temporadas • 14 cap. • 45m",
         "media_type": "SERIE",
         "year": "2024",
-        "extra_info": "8 cap. • 19m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/kWp6VEXlh7mMxbIZyYHWfVHetts.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/5xgzZtYAROgzyFObUmfBDqYzOFM.jpg",
-        "overview": "Antonia es la mujer más inteligente del mundo, lo que la convirtió en la Reina Roja de un proyecto policial secreto. Tras dejar el servicio por una tragedia personal, el policía Jon -fuerte, vasco, gay- revoluciona su vida y sus métodos en un emocionante caso doble, de secuestro y asesinato.",
+        "extra_info": "3 Temporadas • 14 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/kWp6VEXlh7mMxbIZyYHWfVHetts.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/2SJ6OOyK8tWaKF7W7PzYxOKKStZ.jpg",
+        "overview": "Con un cociente intelectual de 242, Antonia Scott es oficialmente la persona más inteligente de la Tierra. Su inteligencia le valió convertirse en la “Reina Roja” de un proyecto policial secreto y experimental, pero lo que parecía un don se convirtió en una maldición y acabó perdiéndolo todo. Cuando el hijo de una poderosa magnate aparece asesinado grotescamente en su mansión, y la hija del hombre más rico de España es secuestrada, la organización Reina Roja se pone en marcha. Mentor, antiguo jefe de Antonia, recurre a Jon Gutiérrez, un policía vasco y temperamental a punto de ser expulsado del cuerpo, para reactivar a Antonia. El retorcido juego del gato y el ratón en el que se ven envueltos Jon y Antonia durante su investigación les servirá también para descubrir que se admiran y complementan mutuamente casi tanto como se irritan.",
         "youtube_id": "bH1g07mBHGw",
-        "trailer_url": "https://www.youtube.com/watch?v=bH1g07mBHGw"
+        "trailer_url": "https://www.youtube.com/watch?v=bH1g07mBHGw",
+        "provider": "Recomendado para Ti"
       }
     },
     "misántropo": {
-      "count": 2,
-      "last_recommended": "2026-08-15",
+      "count": 3,
+      "last_recommended": "2026-12-16",
       "item": {
-        "title": "Misántropo",
-        "subtitle": "PELÍCULA • 2023 • 1h 45m",
+        "tmdb_id": "movie:605886",
+        "title": "Misántropo",
+        "subtitle": "PELÍCULA • 2023 • 1h 59m",
         "media_type": "PELÍCULA",
         "year": "2023",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/tfjxw4nBFe7DlOMujBBcDnRb6KR.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/T5xXoFqyc9jNXZIbH4Sw0jwWjw.jpg",
+        "extra_info": "1h 59m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/tfjxw4nBFe7DlOMujBBcDnRb6KR.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/T5xXoFqyc9jNXZIbH4Sw0jwWjw.jpg",
         "overview": "Baltimore. Año nuevo. Una talentosa pero conflictuada policía (Shailene Woodley) es reclutada por el jefe de investigaciones del FBI (Ben Mendelsohn) para ayudar a identificar y atrapar a un asesino en serie.",
         "youtube_id": "Ez1cCz_m-Ro",
-        "trailer_url": "https://www.youtube.com/watch?v=Ez1cCz_m-Ro"
+        "trailer_url": "https://www.youtube.com/watch?v=Ez1cCz_m-Ro",
+        "provider": "Recomendado para Ti"
       }
     },
     "iosi, el espía arrepentido": {
@@ -779,35 +789,39 @@
       }
     },
     "la odisea de los giles": {
-      "count": 2,
-      "last_recommended": "2026-08-15",
+      "count": 3,
+      "last_recommended": "2026-12-16",
       "item": {
+        "tmdb_id": "movie:596054",
         "title": "La odisea de los giles",
-        "subtitle": "PELÍCULA • 2019 • 1h 45m",
+        "subtitle": "PELÍCULA • 2019 • 1h 58m",
         "media_type": "PELÍCULA",
         "year": "2019",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/t5oMn99BVp9IJruztEwpKgvqA2h.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/1lVzpmCxVd7SNSswEIfFND4I2si.jpg",
-        "overview": "En un pueblo del Noroeste de la provincia de Buenos Aires, un grupo de vecinos se organiza para recuperar la economía de la zona, pero cuando el Corralito se implementa en el país y sufren un fraude, sus esperanzas desaparecen. Ahora, se unirán para recuperar el dinero perdido y dar el golpe de sus vidas a su mayor enemigo.",
+        "extra_info": "1h 58m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/t5oMn99BVp9IJruztEwpKgvqA2h.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/431KEqTcCkKIjIF5Vl22yP8LJGT.jpg",
+        "overview": "Provincia de Buenos Aires, fines del 2001. Un grupo de amigos y vecinos pierde el dinero que había logrado reunir para reflotar una vieja cooperativa agrícola. Al poco tiempo, descubren que sus ahorros se perdieron por una estafa realizada por un inescrupuloso abogado y un gerente de banco que contaban con información de lo que se iba a desencadenar en el país. Al enterarse de lo sucedido, este grupo de vecinos decide organizarse y armar un minucioso plan con el objetivo de recuperar lo que les pertenece.",
         "youtube_id": "ZP_o6GQaFW8",
-        "trailer_url": "https://www.youtube.com/watch?v=ZP_o6GQaFW8"
+        "trailer_url": "https://www.youtube.com/watch?v=ZP_o6GQaFW8",
+        "provider": "Recomendado para Ti"
       }
     },
     "el hijo de la novia": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-16",
       "item": {
+        "tmdb_id": "movie:19460",
         "title": "El hijo de la novia",
-        "subtitle": "PELÍCULA • 2001 • 1h 45m",
+        "subtitle": "PELÍCULA • 2001 • 2h 3m",
         "media_type": "PELÍCULA",
         "year": "2001",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/d7asQbYjP3iAICg7CRKbis0MIcf.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/kPRHoq1g68O5qawcnrB1c4LeO4I.jpg",
-        "overview": "A los 42, Rafael Belvedere está pasando una crisis. Vive a la sombra de su padre, se siente culpable porque rara vez visita a su anciana madre, su ex esposa dice que no pasa suficiente tiempo con su hija y aún tiene que adquirir un compromiso con su novia. En su punto más bajo, un pequeño ataque cardiaco lo reúne con Juan Carlos, un amigo de la infancia que le ayuda a reconstruir su pasado.",
-        "youtube_id": "KFgrCEQYPuY",
-        "trailer_url": "https://www.youtube.com/watch?v=KFgrCEQYPuY"
+        "extra_info": "2h 3m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/d7asQbYjP3iAICg7CRKbis0MIcf.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/kPRHoq1g68O5qawcnrB1c4LeO4I.jpg",
+        "overview": "A sus 42 años, Rafael Belvedere atraviesa una crisis. Vive a la sombra de su padre, se siente culpable por visitar raramente a su anciana madre, su ex esposa dice que no pasa suficiente tiempo con su hija y aún no se ha comprometido con su novia. En su punto más bajo, un pequeño infarto lo reúne con Juan Carlos, un amigo de la infancia, que ayuda a Rafael a reconstruir su pasado.",
+        "youtube_id": "W-bp_E0Xq7w",
+        "trailer_url": "https://www.youtube.com/watch?v=W-bp_E0Xq7w",
+        "provider": "Recomendado para Ti"
       }
     },
     "el método": {
@@ -915,19 +929,21 @@
       }
     },
     "carancho": {
-      "count": 1,
-      "last_recommended": "2026-08-15",
+      "count": 2,
+      "last_recommended": "2026-12-16",
       "item": {
+        "tmdb_id": "movie:47261",
         "title": "Carancho",
-        "subtitle": "PELÍCULA • 2010 • 1h 45m",
+        "subtitle": "PELÍCULA • 2010 • 1h 47m",
         "media_type": "PELÍCULA",
         "year": "2010",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/5raNl2q1SyBYQkhkg9mdXAQqgeq.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/vzhb18e8CVKhs3KAwhOb64XOM63.jpg",
-        "overview": "Cada año mueren en Argentina más de ocho mil personas, y detrás de cada una de esas tragedias existe una industria floreciente basada en los pagos de los seguros y resquicios legales. Sosa es un abogado que recorre los hospitales públicos y las comisarías en busca de potenciales clientes. Luján es una joven doctora que acaba de llegar a Buenos Aires. Una noche sus destinos se cruzan cuando coinciden en un accidente.",
-        "youtube_id": "o4LEsWcTuCo",
-        "trailer_url": "https://www.youtube.com/watch?v=o4LEsWcTuCo"
+        "extra_info": "1h 47m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/5raNl2q1SyBYQkhkg9mdXAQqgeq.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/vzhb18e8CVKhs3KAwhOb64XOM63.jpg",
+        "overview": "Sosa, un abogado especialista en accidentes de tránsito, busca posibles clientes, y Luján es una joven médica del interior. La historia empieza la noche en que ambos se conocen en la calle, ella tratando de salvar la vida de un accidentado, y él tratando de convertirlo en su cliente, momento a partir del cual sus vidas se entrelazan.",
+        "youtube_id": "Cd5qeUmVH7c",
+        "trailer_url": "https://www.youtube.com/watch?v=Cd5qeUmVH7c",
+        "provider": "Recomendado para Ti"
       }
     },
     "crimen ferpecto": {
@@ -1109,8 +1125,8 @@
       }
     },
     "el robo del siglo": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-16",
       "item": {
         "tmdb_id": "movie:609242",
         "title": "El robo del siglo",
@@ -1159,6 +1175,204 @@
         "overview": "Después de que su amante muere en el robo de una joyería, José coquetea con Ana, la dueña de un bar que desconoce las verdaderas intenciones detrás de su romance.",
         "youtube_id": "_oe2OE8TZB8",
         "trailer_url": "https://www.youtube.com/watch?v=_oe2OE8TZB8",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el caso asunta": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "tv:239966",
+        "title": "El Caso Asunta",
+        "subtitle": "SERIE • 2024 • Miniserie • 6 cap. • 55m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "Miniserie • 6 cap. • 55m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/mqVwu7nwNyYv6ehdVbRGCkLraUQ.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/sU43u8iWvCT6aQ0Mvi4hB6VkuDg.jpg",
+        "overview": "Cuando los padres de Asunta, que tiene solo doce años, denuncian su desaparición, la investigación pronto se vuelve en su contra.",
+        "youtube_id": "ve9EAJ41zhU",
+        "trailer_url": "https://www.youtube.com/watch?v=ve9EAJ41zhU",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "los enviados": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "tv:153411",
+        "title": "Los Enviados",
+        "subtitle": "SERIE • 2021 • 2 Temporadas • 16 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2021",
+        "extra_info": "2 Temporadas • 16 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/3NJjBZYt9KATMPXPJSFzOJY0lfi.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/d2T2uk2joXhdJ5RuRG56rgsLoPp.jpg",
+        "overview": "Dos sacerdotes de la Congregación para las Causas de los Santos, el equipo del Vaticano responsable de verificar y estudiar los milagros de potenciales santos, son enviados a México para verificar supuestas sanaciones milagrosas en una institución psiquiátrica por parte de otro clérigo. Al llegar a Ciudad de México reciben la noticia de que el sacerdote ha desaparecido. Sus vidas y su fe son puestas a prueba cuando descubren una colonia psiquiátrica ubicada en la periferia que parece esconder más de un secreto: un misterio enterrado durante décadas que involucra a todos los habitantes del pueblo.",
+        "youtube_id": "L6YdhD9uLXc",
+        "trailer_url": "https://www.youtube.com/watch?v=L6YdhD9uLXc",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "slow horses": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "tv:95480",
+        "title": "Caballos lentos",
+        "subtitle": "SERIE • 2022 • 6 Temporadas • 36 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2022",
+        "extra_info": "6 Temporadas • 36 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/jnbQWjyWxcCf6DaGQXC5AACHCYv.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
+        "overview": "Esta ingeniosa serie de espionaje sigue a un equipo disfuncional de agentes del MI5, y a su insoportable jefe, el famoso Jackson Lamb, mientras exploran el engañoso mundo del espionaje para defender a Inglaterra de perversos enemigos.",
+        "youtube_id": "lBE9aXCZY50",
+        "trailer_url": "https://www.youtube.com/watch?v=lBE9aXCZY50",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "anatomía de una caída": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "movie:915935",
+        "title": "Anatomía de una Caída",
+        "subtitle": "PELÍCULA • 2023 • 2h 31m",
+        "media_type": "PELÍCULA",
+        "year": "2023",
+        "extra_info": "2h 31m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/31MkIlfEaQ5vopz5lulP96xbZyU.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/lDVl2jf6VB8ODl1olZ6FLvOV1gX.jpg",
+        "overview": "Sandra, una escritora alemana, vive con su marido Samuel y su hijo ciego, Daniel, en un chalé en medio de los Alpes franceses. Cuando Samuel fallece en misteriosas circunstancias, la investigación no puede determinar si se trata de un suicidio o de un homicidio. Sandra es arrestada y juzgada por asesinato, y el proceso pone su tumultuosa relación y su ambigua personalidad en el punto de mira.",
+        "youtube_id": "Io10Pglz_zs",
+        "trailer_url": "https://www.youtube.com/watch?v=Io10Pglz_zs",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "blackberry": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "movie:1016084",
+        "title": "Blackberry: El Inicio De La Historia",
+        "subtitle": "PELÍCULA • 2023 • 2h 1m",
+        "media_type": "PELÍCULA",
+        "year": "2023",
+        "extra_info": "2h 1m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/mfTWiM8hAMpcgGxt5UNAjcBTcVJ.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/cUHxmWfkp6se0Rt10Kr86bMCYDE.jpg",
+        "overview": "Dos emprendedores, el innovador Mike Lazaridis y el despiadado empresario Jim Balsillie, unieron sus fuerzas en una empresa que se convertiría en un éxito mundial en poco más de una década. El dispositivo que uno de ellos inventó y el otro vendió, BlackBerry, fue un adictivo teléfono móvil que cambió la forma en la que el mundo trabajaba, jugaba y se comunicaba. Pero justo cuando BlackBerry alcanzaba nuevas cimas, también empezó a perderse entre la niebla de las guerras de los teléfonos inteligentes, la indecisión de sus directivos y las distracciones externas.",
+        "youtube_id": "ow6MR9XVk_8",
+        "trailer_url": "https://www.youtube.com/watch?v=ow6MR9XVk_8",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "vórtice": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "tv:206344",
+        "title": "Vortex",
+        "subtitle": "SERIE • 2023 • Miniserie • 6 cap. • 52m",
+        "media_type": "SERIE",
+        "year": "2023",
+        "extra_info": "Miniserie • 6 cap. • 52m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/fC8tcG4gzRQb1RAs6ZLN8wcKLpl.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/kRunIIWwTQDttT6PR5mHrM79zak.jpg",
+        "overview": "En 2025, gracias a una nueva tecnología, la policía podrá sumergirse en las escenas del crimen, reconstruidas en realidad virtual, para ayudarles a resolver sus investigaciones.",
+        "youtube_id": "qXcfJOh3-p0",
+        "trailer_url": "https://www.youtube.com/watch?v=qXcfJOh3-p0",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "elena sabe": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "movie:948038",
+        "title": "Elena sabe",
+        "subtitle": "PELÍCULA • 2023 • 1h 40m",
+        "media_type": "PELÍCULA",
+        "year": "2023",
+        "extra_info": "1h 40m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/msBqpMwotbdLYrbHNrr3gSBN952.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/qlNaYlXsDYnL6YeZg0QzPczW5jN.jpg",
+        "overview": "Mientras el párkinson intenta doblegarla, una tenaz mujer lleva adelante su propia investigación para encontrar a las personas responsables de la inesperada muerte de su hija.",
+        "youtube_id": "P0jWwsPE2_U",
+        "trailer_url": "https://www.youtube.com/watch?v=P0jWwsPE2_U",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "truman": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "movie:341744",
+        "title": "Una sonrisa a la vida",
+        "subtitle": "PELÍCULA • 2015 • 1h 45m",
+        "media_type": "PELÍCULA",
+        "year": "2015",
+        "extra_info": "1h 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/eXISQb5JHkHTtn9LUpflRNmRaQG.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/iUAFLqAj7p1v8zkOReyd7tjSLDg.jpg",
+        "overview": "Tomás, que vive en Canadá, viaja a Madrid, España, para visitar a su viejo amigo Julián. Ambos, acompañados por Truman, el fiel perro de Julián, compartirán durante apenas unos días muchos pequeños momentos sorprendentes y emotivos, desencadenados por la dura situación que Julián está viviendo.",
+        "youtube_id": "uAYaeTX46ZQ",
+        "trailer_url": "https://www.youtube.com/watch?v=uAYaeTX46ZQ",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "okupas": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "tv:60549",
+        "title": "Okupas",
+        "subtitle": "SERIE • 2000 • Miniserie • 11 cap. • 40m",
+        "media_type": "SERIE",
+        "year": "2000",
+        "extra_info": "Miniserie • 11 cap. • 40m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/5uf6L2w2QRomahGMCniHskNOQWf.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/eoZe9dqseN8FHT3hhZHJAVDAVtZ.jpg",
+        "overview": "En el año 2000, un grupo de jóvenes ocupa ilegalmente una casa en Buenos Aires, al tiempo que lucha por la supervivencia en una ciudad cada vez más violenta y hostil.",
+        "youtube_id": "krNjzL2qFxo",
+        "trailer_url": "https://www.youtube.com/watch?v=krNjzL2qFxo",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "un gallo para esculapio": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "tv:73700",
+        "title": "Un gallo para Esculapio",
+        "subtitle": "SERIE • 2017 • Miniserie • 15 cap. • 60m",
+        "media_type": "SERIE",
+        "year": "2017",
+        "extra_info": "Miniserie • 15 cap. • 60m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/en9LmgDdmyQEGFtwyOUAT7W03gc.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/3GQFcJln8KbCSojNgTOC2CeroPU.jpg",
+        "overview": "Nelson, un muchacho humilde, viaja desde el interior trayéndole un gallo de riña a su hermano. Al no poder encontrarse con él, emprende su búsqueda por el difícil escenario del conurbano bonaerense. Siguiendo las pistas sobre su paradero, se vincula con Chelo, gallero y jefe de una banda de piratas del asfalto. Pronto comenzará a sospechar que este personaje está vinculado con la desaparición. Decidido a descubrir qué pasó con su hermano, el joven se infiltra en la banda de Chelo y en el entorno del desaparecido. El estallido de una violenta guerra entre bandas rivales modificará todo el panorama para Nelson, y así su camino de descubrimiento se convertirá en el principio de un nuevo viaje que lo cambiará para siempre.",
+        "youtube_id": "IZv1sBWd-lg",
+        "trailer_url": "https://www.youtube.com/watch?v=IZv1sBWd-lg",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "criminal: españa": {
+      "count": 1,
+      "last_recommended": "2026-12-16",
+      "item": {
+        "tmdb_id": "tv:93878",
+        "title": "Criminal: España",
+        "subtitle": "SERIE • 2019 • Miniserie • 3 cap. • 40m",
+        "media_type": "SERIE",
+        "year": "2019",
+        "extra_info": "Miniserie • 3 cap. • 40m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/dLXoEooo1ocH1qQGjvgD1ywsX4R.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/1MHLZXNZcr8jHZQ6Ir3XN53XV21.jpg",
+        "overview": "Interrogadores y sospechosos juegan al límite de la mente y de la ley. Las preguntas se acercan a la verdad, pero el costo a veces es demasiado alto.",
+        "youtube_id": "HhGAlBxtTPo",
+        "trailer_url": "https://www.youtube.com/watch?v=HhGAlBxtTPo",
         "provider": "Recomendado para Ti"
       }
     }
