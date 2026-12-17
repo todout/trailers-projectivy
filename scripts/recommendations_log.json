@@ -877,19 +877,21 @@
       }
     },
     "fase 7": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-17",
       "item": {
+        "tmdb_id": "movie:69278",
         "title": "Fase 7",
-        "subtitle": "PELÍCULA • 2010 • 1h 45m",
+        "subtitle": "PELÍCULA • 2010 • 1h 35m",
         "media_type": "PELÍCULA",
         "year": "2010",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/1ulZPG3DHz1U3IWUa3ShDBwm3Ul.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/rWRjiJFZ7uBsEGsgZkXC3HMyWsr.jpg",
-        "overview": "Tomando como base la reciente epidemia de la Gripe A y más interesado por la situación de psicosis que generó que por la infección en si misma, Fase 7 se va convirtiendo poco a poco en un relato cerrado, desarrollado en un bloque de apartamentos donde las situaciones cómicas, absurdas y aterradoras se van desarrollando. Nicolás Goldbart dirige con pulso hábil a un estupendo grupo de actores encabezados por Daniel Hendler y el mítico Federico Luppi, componiendo un fresco de comportamientos humanos al límite que no seria raro describir como una especie de Rec pasado por el ácido humor bonaerense.",
-        "youtube_id": "0PW0PQjXp4w",
-        "trailer_url": "https://www.youtube.com/watch?v=0PW0PQjXp4w"
+        "extra_info": "1h 35m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/1ulZPG3DHz1U3IWUa3ShDBwm3Ul.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/rWRjiJFZ7uBsEGsgZkXC3HMyWsr.jpg",
+        "overview": "Coco y Pipi son una pareja que acaban de mudarse a un edificio, el cual ha sido puesto en cuarentena bajo el contexto de una pandemia. Todo se complica debido a la falta de alimento e insumos básicos, lo que genera una gran tensión entre todos los habitantes del edificio. Al poco tiempo Coco debe aliarse con su vecino Horacio (Yayo Guridi), un hombre antipático e inestable, pero cuya supuesta paranoia, basada en la teoría de conspiración sobre el Nuevo Orden Mundial, lo ha llevado a estar realmente preparado para proteger y ayudar a Coco y a su novia ante el caos que está por surgir en el edificio y más allá.",
+        "youtube_id": "1ywON0BI454",
+        "trailer_url": "https://www.youtube.com/watch?v=1ywON0BI454",
+        "provider": "Recomendado para Ti"
       }
     },
     "descansar en paz": {
@@ -911,8 +913,8 @@
       }
     },
     "as bestas": {
-      "count": 2,
-      "last_recommended": "2026-12-15",
+      "count": 3,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "movie:848685",
         "title": "Las bestias",
@@ -929,8 +931,8 @@
       }
     },
     "carancho": {
-      "count": 2,
-      "last_recommended": "2026-12-16",
+      "count": 3,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "movie:47261",
         "title": "Carancho",
@@ -981,8 +983,8 @@
       }
     },
     "santa evita": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "tv:122048",
         "title": "Santa Evita",
@@ -999,8 +1001,8 @@
       }
     },
     "mano de hierro": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "tv:242875",
         "title": "Mano de hierro",
@@ -1017,8 +1019,8 @@
       }
     },
     "coppola, el representante": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "tv:128330",
         "title": "Coppola, el representante",
@@ -1053,8 +1055,8 @@
       }
     },
     "blondi": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "movie:982502",
         "title": "Blondi",
@@ -1125,8 +1127,8 @@
       }
     },
     "el robo del siglo": {
-      "count": 2,
-      "last_recommended": "2026-12-16",
+      "count": 3,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "movie:609242",
         "title": "El robo del siglo",
@@ -1143,8 +1145,8 @@
       }
     },
     "betibú": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "movie:262492",
         "title": "Betibú",
@@ -1305,8 +1307,8 @@
       }
     },
     "truman": {
-      "count": 1,
-      "last_recommended": "2026-12-16",
+      "count": 2,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "movie:341744",
         "title": "Una sonrisa a la vida",
@@ -1341,8 +1343,8 @@
       }
     },
     "un gallo para esculapio": {
-      "count": 1,
-      "last_recommended": "2026-12-16",
+      "count": 2,
+      "last_recommended": "2026-12-17",
       "item": {
         "tmdb_id": "tv:73700",
         "title": "Un gallo para Esculapio",
@@ -1373,6 +1375,168 @@
         "overview": "Interrogadores y sospechosos juegan al límite de la mente y de la ley. Las preguntas se acercan a la verdad, pero el costo a veces es demasiado alto.",
         "youtube_id": "HhGAlBxtTPo",
         "trailer_url": "https://www.youtube.com/watch?v=HhGAlBxtTPo",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el rapto": {
+      "count": 1,
+      "last_recommended": "2026-12-17",
+      "item": {
+        "tmdb_id": "movie:1002459",
+        "title": "El rapto",
+        "subtitle": "PELÍCULA • 2023 • 1h 35m",
+        "media_type": "PELÍCULA",
+        "year": "2023",
+        "extra_info": "1h 35m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/7ayaN1HSWcBO8ODQmONQKzleZep.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/2LgFJs1INVKYJXeCqVBXZxltwY8.jpg",
+        "overview": "Julio vuelve a Argentina tras la caída de la dictadura. Cuando su hermano es secuestrado, Julio toma las riendas y se convierte en el valiente negociador.",
+        "youtube_id": "nEv0CcVOXNk",
+        "trailer_url": "https://www.youtube.com/watch?v=nEv0CcVOXNk",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "la mesías": {
+      "count": 1,
+      "last_recommended": "2026-12-17",
+      "item": {
+        "tmdb_id": "tv:201420",
+        "title": "La mesías",
+        "subtitle": "SERIE • 2023 • Miniserie • 7 cap. • 65m",
+        "media_type": "SERIE",
+        "year": "2023",
+        "extra_info": "Miniserie • 7 cap. • 65m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/3RG1JkUj42H2VqIUdUMAkZ0m4YB.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/iD37swNJML4LvhQSKcijxfsSLAI.jpg",
+        "overview": "El vídeo viral de un grupo de música pop cristiana compuesto por varias hermanas impacta en la vida de Enric: un hombre atormentado por una infancia marcada por el fanatismo religioso y el yugo de una madre con delirios mesiánicos.",
+        "youtube_id": "nQKEnY_KsrQ",
+        "trailer_url": "https://www.youtube.com/watch?v=nQKEnY_KsrQ",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "modelo 77": {
+      "count": 1,
+      "last_recommended": "2026-12-17",
+      "item": {
+        "tmdb_id": "movie:913991",
+        "title": "Modelo 77",
+        "subtitle": "PELÍCULA • 2022 • 2h 5m",
+        "media_type": "PELÍCULA",
+        "year": "2022",
+        "extra_info": "2h 5m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/pZkhtaqZzcTSz2e5GxUj3CM6jz6.jpg",
+        "overview": "Cárcel Modelo. Barcelona, 1977. Manuel (Miguel Herrán), un joven contable, encarcelado y pendiente de juicio por cometer un desfalco, se enfrenta a una posible pena de entre 10 y 20 años, un castigo desproporcionado para la cuantía de su delito. Pronto, junto a su compañero de celda, Pino (Javier Gutiérrez), se une a un grupo de presos comunes que se está organizando para exigir una amnistía. Se inicia una guerra por la libertad que hará tambalearse al sistema penitenciario español. Si las cosas están cambiando fuera, dentro también tendrán que hacerlo",
+        "youtube_id": "Lp-AtB0ny3k",
+        "trailer_url": "https://www.youtube.com/watch?v=Lp-AtB0ny3k",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "diciembre 2001": {
+      "count": 1,
+      "last_recommended": "2026-12-17",
+      "item": {
+        "tmdb_id": "tv:128301",
+        "title": "Diciembre 2001",
+        "subtitle": "SERIE • 2023 • 1 Temporada • 6 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2023",
+        "extra_info": "1 Temporada • 6 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/yBPyZcjl0CNVxlc9CbSZ2cWpvWp.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/i3bxyNzTE1pnXG9u4R00Xr7gLzW.jpg",
+        "overview": "Revela el detrás de escena de las decisiones y los hechos que llevaron a Argentina a su crisis económica más profunda y al estallido social más grande desde la vuelta de la democracia. Basada en el libro El Palacio y la Calle de Miguel Bonasso, esta ficción recrea los últimos días del gobierno de Fernando de la Rúa y las revueltas populares que desembocaron en su precipitado fin.",
+        "youtube_id": "UQZESAB8V0I",
+        "trailer_url": "https://www.youtube.com/watch?v=UQZESAB8V0I",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "clanes": {
+      "count": 1,
+      "last_recommended": "2026-12-17",
+      "item": {
+        "tmdb_id": "tv:227042",
+        "title": "Clanes",
+        "subtitle": "SERIE • 2024 • 2 Temporadas • 13 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "2 Temporadas • 13 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/sp63Z2BLpOpsvv9G9g4xArY1HnN.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/aqyeIdqUzVBwd22mXHI7I6tk1EM.jpg",
+        "overview": "Cuando el asesinato de su padre pone al descubierto una doble vida, una abogada busca vengarse y se infiltra en un cartel de drogas en Galicia para llegar cerca de su líder.",
+        "youtube_id": "glP84DUDXy4",
+        "trailer_url": "https://www.youtube.com/watch?v=glP84DUDXy4",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "séptimo": {
+      "count": 1,
+      "last_recommended": "2026-12-17",
+      "item": {
+        "tmdb_id": "movie:214761",
+        "title": "Séptimo",
+        "subtitle": "PELÍCULA • 2013 • 1h 24m",
+        "media_type": "PELÍCULA",
+        "year": "2013",
+        "extra_info": "1h 24m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/hYDiAFCWJTgD2aSfYjYtboPp38r.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/nFgQU011NrKHPKDxjow24lncMck.jpg",
+        "overview": "Buenos Aires, Argentina. Sebastián, un exitoso abogado, sale del departamento de su exmujer, situado en la séptima planta de un gran edificio, para llevar a sus dos hijos al colegio. Mientras ellos bajan corriendo por las escaleras, él usa el ascensor. Una vez en la planta inferior, Sebastián aguarda la llegada de los niños.",
+        "youtube_id": "5nYhx04pCB0",
+        "trailer_url": "https://www.youtube.com/watch?v=5nYhx04pCB0",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "la isla mínima": {
+      "count": 1,
+      "last_recommended": "2026-12-17",
+      "item": {
+        "tmdb_id": "movie:236735",
+        "title": "La isla mínima",
+        "subtitle": "PELÍCULA • 2014 • 1h 44m",
+        "media_type": "PELÍCULA",
+        "year": "2014",
+        "extra_info": "1h 44m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/v6R3cpLDHhOcuyxXNvlNOtU5kQo.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/qLuu0GysqAM2nw6JEIjTkJdEwp7.jpg",
+        "overview": "Ambientada en 1980, cuenta la historia de Juan y Pedro, dos policías ideológicamente opuestos que trabajan en el departamento de homicidios de Madrid y que, como sanción, son destinados a un pequeño pueblo en las marismas del Guadalquivir. Allí tratarán de resolver el caso de dos adolescentes, que fueron brutalmente asesinadas durante las fiestas del pueblo. Los agentes deberán dejar de lado sus diferencias para dar con el peligroso asesino de las chicas, el cual lleva años matando a jóvenes de los alrededores. Una investigación que a los aldeanos no les parece interesar, pues es un pueblo anclado en el pasado y las mujeres están menospreciadas.",
+        "youtube_id": "GErVX6VnJ2o",
+        "trailer_url": "https://www.youtube.com/watch?v=GErVX6VnJ2o",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "vientos de agua": {
+      "count": 1,
+      "last_recommended": "2026-12-17",
+      "item": {
+        "tmdb_id": "tv:15937",
+        "title": "Vientos de agua",
+        "subtitle": "SERIE • 2006 • 1 Temporada • 13 cap. • 75m",
+        "media_type": "SERIE",
+        "year": "2006",
+        "extra_info": "1 Temporada • 13 cap. • 75m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/kjf1xYZD0GDib8k4KoiNlkd2o1K.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/xnxZp0DjcXMr2GoiQpHqRXPUlz6.jpg",
+        "overview": "Narra dos historias paralelas: la de José Olaya (Ernesto Alterio), un joven minero asturiano que se ve obligado a emigrar a Argentina en el año 1934 utilizando la documentación y el nombre de su hermano Andrés; y la de su hijo, Ernesto Olaya (Eduardo Blanco), un arquitecto argentino de mediana edad que emigra a España en 2001, también en contra de su voluntad, en busca de una salida a los problemas económicos que acucian a su familia.",
+        "youtube_id": "GEQT55XhYg4",
+        "trailer_url": "https://www.youtube.com/watch?v=GEQT55XhYg4",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el crack cero": {
+      "count": 1,
+      "last_recommended": "2026-12-17",
+      "item": {
+        "tmdb_id": "movie:613092",
+        "title": "El crack cero",
+        "subtitle": "PELÍCULA • 2019 • 1h 57m",
+        "media_type": "PELÍCULA",
+        "year": "2019",
+        "extra_info": "1h 57m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/kzgPu2CMxBr4YZZxC1Off4cUfR9.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/JeGkRdNsOuMrgwBdtB0hp763MU.jpg",
+        "overview": "Madrid, España, 1975; poco después del fin de la dictadura franquista. Seis meses después de la misteriosa muerte de su amante, un prestigioso sastre, una mujer casada visita la oficina del joven Germán Areta, expolicía convertido en detective privado, para solicitar sus servicios profesionales.",
+        "youtube_id": "nYcq_Dy-EWw",
+        "trailer_url": "https://www.youtube.com/watch?v=nYcq_Dy-EWw",
         "provider": "Recomendado para Ti"
       }
     }
