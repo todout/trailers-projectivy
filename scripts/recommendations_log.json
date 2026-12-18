@@ -469,19 +469,21 @@
       }
     },
     "un crimen argentino": {
-      "count": 2,
-      "last_recommended": "2026-08-15",
+      "count": 3,
+      "last_recommended": "2026-12-18",
       "item": {
+        "tmdb_id": "movie:941959",
         "title": "Un crimen argentino",
-        "subtitle": "PELÍCULA • 2022 • 1h 45m",
+        "subtitle": "PELÍCULA • 2022 • 1h 54m",
         "media_type": "PELÍCULA",
         "year": "2022",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/1iGVhDwTaLMPYVK2DeOLa1uAKjN.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/aMBCjbwCw51ino91kmS7VbmxbAl.jpg",
+        "extra_info": "1h 54m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/1iGVhDwTaLMPYVK2DeOLa1uAKjN.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/aMBCjbwCw51ino91kmS7VbmxbAl.jpg",
         "overview": "Basado en un hecho criminal ocurrido en 1980: la intrigante desaparición de un acaudalado empresario en la ciudad de Rosario, en el marco de la dictadura militar. La investigación es liderada por dos jóvenes secretarios de un juzgado de instrucción, pocas semanas antes que uno de ellos emigre a España. En una carrera contra el tiempo, ambos juristas intentarán resolver el caso enfrentando las interferencias de una policía subordinada al poder represor.",
         "youtube_id": "9asnDzEQJ4g",
-        "trailer_url": "https://www.youtube.com/watch?v=9asnDzEQJ4g"
+        "trailer_url": "https://www.youtube.com/watch?v=9asnDzEQJ4g",
+        "provider": "Recomendado para Ti"
       }
     },
     "los delincuentes": {
@@ -757,19 +759,21 @@
       }
     },
     "el amor después del amor": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-18",
       "item": {
+        "tmdb_id": "tv:223666",
         "title": "El amor después del amor",
-        "subtitle": "SERIE • 2023 • 8 cap. • 19m",
+        "subtitle": "SERIE • 2023 • 1 Temporada • 8 cap. • 40m",
         "media_type": "SERIE",
         "year": "2023",
-        "extra_info": "8 cap. • 19m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/9o3xQzWNcsyji7XMeZpL52XUolg.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/pLyO9Henf48KeODwP9E3YAJEEK4.jpg",
+        "extra_info": "1 Temporada • 8 cap. • 40m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/9o3xQzWNcsyji7XMeZpL52XUolg.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/pLyO9Henf48KeODwP9E3YAJEEK4.jpg",
         "overview": "Nadie puede ni debe vivir sin amor. Esta serie biográfica relata la vida y la carrera del icónico y apasionado rockero argentino Fito Páez.",
         "youtube_id": "xUlJZ7AMaro",
-        "trailer_url": "https://www.youtube.com/watch?v=xUlJZ7AMaro"
+        "trailer_url": "https://www.youtube.com/watch?v=xUlJZ7AMaro",
+        "provider": "Recomendado para Ti"
       }
     },
     "los simuladores": {
@@ -913,8 +917,8 @@
       }
     },
     "as bestas": {
-      "count": 3,
-      "last_recommended": "2026-12-17",
+      "count": 4,
+      "last_recommended": "2026-12-18",
       "item": {
         "tmdb_id": "movie:848685",
         "title": "Las bestias",
@@ -983,8 +987,8 @@
       }
     },
     "santa evita": {
-      "count": 2,
-      "last_recommended": "2026-12-17",
+      "count": 3,
+      "last_recommended": "2026-12-18",
       "item": {
         "tmdb_id": "tv:122048",
         "title": "Santa Evita",
@@ -1019,8 +1023,8 @@
       }
     },
     "coppola, el representante": {
-      "count": 2,
-      "last_recommended": "2026-12-17",
+      "count": 3,
+      "last_recommended": "2026-12-18",
       "item": {
         "tmdb_id": "tv:128330",
         "title": "Coppola, el representante",
@@ -1127,8 +1131,8 @@
       }
     },
     "el robo del siglo": {
-      "count": 3,
-      "last_recommended": "2026-12-17",
+      "count": 4,
+      "last_recommended": "2026-12-18",
       "item": {
         "tmdb_id": "movie:609242",
         "title": "El robo del siglo",
@@ -1163,8 +1167,8 @@
       }
     },
     "tarde para la ira": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-18",
       "item": {
         "tmdb_id": "movie:411638",
         "title": "Tarde para la ira",
@@ -1181,8 +1185,8 @@
       }
     },
     "el caso asunta": {
-      "count": 1,
-      "last_recommended": "2026-12-16",
+      "count": 2,
+      "last_recommended": "2026-12-18",
       "item": {
         "tmdb_id": "tv:239966",
         "title": "El Caso Asunta",
@@ -1235,8 +1239,8 @@
       }
     },
     "anatomía de una caída": {
-      "count": 1,
-      "last_recommended": "2026-12-16",
+      "count": 2,
+      "last_recommended": "2026-12-18",
       "item": {
         "tmdb_id": "movie:915935",
         "title": "Anatomía de una Caída",
@@ -1307,8 +1311,8 @@
       }
     },
     "truman": {
-      "count": 2,
-      "last_recommended": "2026-12-17",
+      "count": 3,
+      "last_recommended": "2026-12-18",
       "item": {
         "tmdb_id": "movie:341744",
         "title": "Una sonrisa a la vida",
@@ -1397,8 +1401,8 @@
       }
     },
     "la mesías": {
-      "count": 1,
-      "last_recommended": "2026-12-17",
+      "count": 2,
+      "last_recommended": "2026-12-18",
       "item": {
         "tmdb_id": "tv:201420",
         "title": "La mesías",
@@ -1537,6 +1541,168 @@
         "overview": "Madrid, España, 1975; poco después del fin de la dictadura franquista. Seis meses después de la misteriosa muerte de su amante, un prestigioso sastre, una mujer casada visita la oficina del joven Germán Areta, expolicía convertido en detective privado, para solicitar sus servicios profesionales.",
         "youtube_id": "nYcq_Dy-EWw",
         "trailer_url": "https://www.youtube.com/watch?v=nYcq_Dy-EWw",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "glass onion: a knives out mystery": {
+      "count": 1,
+      "last_recommended": "2026-12-18",
+      "item": {
+        "tmdb_id": "movie:661374",
+        "title": "Glass Onion: Un misterio de Knives Out",
+        "subtitle": "PELÍCULA • 2022 • 2h 20m",
+        "media_type": "PELÍCULA",
+        "year": "2022",
+        "extra_info": "2h 20m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/yXGsWQURm614onIpb3iBcp1iLz8.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/dKqa850uvbNSCaQCV4Im1XlzEtQ.jpg",
+        "overview": "Cuando el multimillonario Miles Bron invita a algunos de sus allegados a una escapada a su isla griega privada, pronto queda claro que no todo es perfecto en el paraíso. Y cuando alguien aparece muerto, ¿quién mejor que Benoit Blanc para desentrañar todas las capas del misterio?",
+        "youtube_id": "tFXrdgtNBD4",
+        "trailer_url": "https://www.youtube.com/watch?v=tFXrdgtNBD4",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "goyo": {
+      "count": 1,
+      "last_recommended": "2026-12-18",
+      "item": {
+        "tmdb_id": "movie:1191610",
+        "title": "Goyo",
+        "subtitle": "PELÍCULA • 2024 • 1h 48m",
+        "media_type": "PELÍCULA",
+        "year": "2024",
+        "extra_info": "1h 48m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/9lURUfL1cbPRbEawphL7ZKEgsJ.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/1EiESIhVU4529hXWEfPw2XIrWjc.jpg",
+        "overview": "Goyo es un hombre con Asperger, fanático de Van Gogh, que trabaja como guía en el Museo de Bellas Artes en la Ciudad de Buenos Aires. Su estructurada rutina se ve interrumpida cuando conoce a Eva, la nueva guardia de seguridad del museo, y el enamoramiento y la ternura se apoderan de él. Ella es una mujer que perdió la fe en el amor por una crisis en su matrimonio, y que por momentos la hace perder también la fe en sí misma. El inesperado encuentro entre Goyo y Eva les hará descubrir otra forma de amar y ser amados.",
+        "youtube_id": "FxIUptcRppA",
+        "trailer_url": "https://www.youtube.com/watch?v=FxIUptcRppA",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "7 cajas": {
+      "count": 1,
+      "last_recommended": "2026-12-18",
+      "item": {
+        "tmdb_id": "movie:127847",
+        "title": "7 Cajas",
+        "subtitle": "PELÍCULA • 2012 • 1h 46m",
+        "media_type": "PELÍCULA",
+        "year": "2012",
+        "extra_info": "1h 46m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/miOzroAxU8cXd35p1nqAYKGOjRJ.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/1TMYFW2r12R1qmSu1Ykgqs7EoHx.jpg",
+        "overview": "Es viernes con 40 grados en Asunción. Víctor, un carretillero de 17 años, sueña con ser famoso absorto en una televisión en el Mercado 4. Entonces recibe la propuesta de transportar siete cajas de las cuales desconoce su contenido a cambio de 100 dólares. La labor parece fácil, pero las cosas se complican. En las cajas hay algo que genera una verdadera persecución. Víctor y sus perseguidores se irán involucrando en un crimen que desconocen del todo.",
+        "youtube_id": "t1ax_XInBLE",
+        "trailer_url": "https://www.youtube.com/watch?v=t1ax_XInBLE",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el desconocido": {
+      "count": 1,
+      "last_recommended": "2026-12-18",
+      "item": {
+        "tmdb_id": "movie:351145",
+        "title": "El desconocido",
+        "subtitle": "PELÍCULA • 2015 • 1h 41m",
+        "media_type": "PELÍCULA",
+        "year": "2015",
+        "extra_info": "1h 41m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/nRaBBPb2YyVJW5qNSC7DmrICE7B.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/g1AKuu59k5tC9Cukjns0VmH1wiI.jpg",
+        "overview": "Carlos, ejecutivo de banca, comienza su rutinaria mañana llevando a sus hijos al colegio. Cuando arranca el coche, recibe una llamada anónima que le anuncia que tiene una bomba debajo del asiento y que dispone apenas de unas horas para reunir una elevada cantidad de dinero; si no lo consigue, su coche volará por los aires.",
+        "youtube_id": "4a0IE_gSMYI",
+        "trailer_url": "https://www.youtube.com/watch?v=4a0IE_gSMYI",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "crematorio": {
+      "count": 1,
+      "last_recommended": "2026-12-18",
+      "item": {
+        "tmdb_id": "tv:38312",
+        "title": "Crematorio",
+        "subtitle": "SERIE • 2011 • Miniserie • 8 cap. • 60m",
+        "media_type": "SERIE",
+        "year": "2011",
+        "extra_info": "Miniserie • 8 cap. • 60m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/fZfYnjC2Vrx78TEIDA67wtagkKM.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/yEo43WrWZQepXN0zKSgzGCldVBi.jpg",
+        "overview": "En los años 90, un constructor sin escrúpulos, que ha amasado una gran fortuna con empresas  agrícolas, se dedica a hacer negocios en el litoral español. Tras la  muerte de su hermano, crea un gran entramado empresarial y urbanístico  que lo convierte en el hombre más poderoso de Misent, una ciudad  imaginaria del Levante español.",
+        "youtube_id": "I9joAr5ca_8",
+        "trailer_url": "https://www.youtube.com/watch?v=I9joAr5ca_8",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "hierro": {
+      "count": 1,
+      "last_recommended": "2026-12-18",
+      "item": {
+        "tmdb_id": "tv:89586",
+        "title": "Hierro",
+        "subtitle": "SERIE • 2019 • 2 Temporadas • 14 cap. • 50m",
+        "media_type": "SERIE",
+        "year": "2019",
+        "extra_info": "2 Temporadas • 14 cap. • 50m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/mPCtR4myjwWtrlEoKDn3eOZ2yDf.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/i1Y9r9Fgk29gq3KjiWdlkkKVekj.jpg",
+        "overview": "Candela es una jueza que acaban de destinar a El Hierro, la isla más remota del archipiélago canario. No le va a resultar fácil adaptarse a la vida en una comunidad que, como ella misma, tiene un fuerte carácter. De hecho, la han enviado allí como castigo por su comportamiento heterodoxo.  Nada más llegar a la isla, Candela tiene que instruir un caso complicado: aparece asesinado Fran, un joven herreño, el mismo día en el que iba a casarse con la hija de Díaz.",
+        "youtube_id": "-UeTexVCI9g",
+        "trailer_url": "https://www.youtube.com/watch?v=-UeTexVCI9g",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "the game": {
+      "count": 1,
+      "last_recommended": "2026-12-18",
+      "item": {
+        "tmdb_id": "movie:2649",
+        "title": "El juego",
+        "subtitle": "PELÍCULA • 1997 • 2h 8m",
+        "media_type": "PELÍCULA",
+        "year": "1997",
+        "extra_info": "2h 8m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/us1lgJerKgrDqfGyMMwM9m9UIMj.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/k7GM13qRYSour3lk90Dq1EwdpoW.jpg",
+        "overview": "El multimillonario Nicholas Van Orton (Michael Douglas) tiene todo lo que un hombre puede desear. Pero Conrad (Sean Penn), su díscolo hermano, aún es capaz de encontrar un regalo de cumpleaños que pueda sorprenderle: su ingreso en un club de ocio capaz de diseñar a su medida aventuras y pasatiempos exclusivos.",
+        "youtube_id": "hT1XgddaOmY",
+        "trailer_url": "https://www.youtube.com/watch?v=hT1XgddaOmY",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "prisoners": {
+      "count": 1,
+      "last_recommended": "2026-12-18",
+      "item": {
+        "tmdb_id": "movie:146233",
+        "title": "Intriga",
+        "subtitle": "PELÍCULA • 2013 • 2h 33m",
+        "media_type": "PELÍCULA",
+        "year": "2013",
+        "extra_info": "2h 33m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/sxNRj5VftRw0Vu5nhoJuAkDEpBm.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
+        "overview": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
+        "youtube_id": "P99iQMCI32U",
+        "trailer_url": "https://www.youtube.com/watch?v=P99iQMCI32U",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "luna de avellaneda": {
+      "count": 1,
+      "last_recommended": "2026-12-18",
+      "item": {
+        "tmdb_id": "movie:57977",
+        "title": "Luna de Avellaneda",
+        "subtitle": "PELÍCULA • 2004 • 2h 23m",
+        "media_type": "PELÍCULA",
+        "year": "2004",
+        "extra_info": "2h 23m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/vyGtvy3TCMzULGznJwXUJ4tGxUT.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/srroA2hnqkrvQKpoXkEl6KgE9hA.jpg",
+        "overview": "Luna de Avellaneda, un club de barrio que vivió en el pasado una época de esplendor, está atravesando una crisis que pone en peligro su existencia. Al parecer, la única salida posible es que se convierta en un Casino, pero esto se aparta de los ideales y de los fines para los que fue fundado en los años 40: un club social, deportivo y cultural. Los descendientes de los fundadores se debatirán entre la posibilidad de salvarse a cualquier precio o conservar el espíritu original del club.",
+        "youtube_id": "B2ZnKwQA33U",
+        "trailer_url": "https://www.youtube.com/watch?v=B2ZnKwQA33U",
         "provider": "Recomendado para Ti"
       }
     }
