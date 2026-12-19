@@ -847,8 +847,8 @@
       }
     },
     "hermanos y detectives": {
-      "count": 3,
-      "last_recommended": "2026-12-15",
+      "count": 4,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "tv:78584",
         "title": "Hermanos y detectives",
@@ -899,8 +899,8 @@
       }
     },
     "descansar en paz": {
-      "count": 2,
-      "last_recommended": "2026-12-15",
+      "count": 3,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:1106049",
         "title": "Descansar en paz",
@@ -935,8 +935,8 @@
       }
     },
     "carancho": {
-      "count": 3,
-      "last_recommended": "2026-12-17",
+      "count": 4,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:47261",
         "title": "Carancho",
@@ -969,8 +969,8 @@
       }
     },
     "la extorsión": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:931935",
         "title": "La extorsión",
@@ -1005,8 +1005,8 @@
       }
     },
     "mano de hierro": {
-      "count": 2,
-      "last_recommended": "2026-12-17",
+      "count": 3,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "tv:242875",
         "title": "Mano de hierro",
@@ -1023,8 +1023,8 @@
       }
     },
     "coppola, el representante": {
-      "count": 3,
-      "last_recommended": "2026-12-18",
+      "count": 4,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "tv:128330",
         "title": "Coppola, el representante",
@@ -1095,8 +1095,8 @@
       }
     },
     "celda 211": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:33273",
         "title": "Celda 211",
@@ -1131,8 +1131,8 @@
       }
     },
     "el robo del siglo": {
-      "count": 4,
-      "last_recommended": "2026-12-18",
+      "count": 5,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:609242",
         "title": "El robo del siglo",
@@ -1149,8 +1149,8 @@
       }
     },
     "betibú": {
-      "count": 2,
-      "last_recommended": "2026-12-17",
+      "count": 3,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:262492",
         "title": "Betibú",
@@ -1185,8 +1185,8 @@
       }
     },
     "el caso asunta": {
-      "count": 2,
-      "last_recommended": "2026-12-18",
+      "count": 3,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "tv:239966",
         "title": "El Caso Asunta",
@@ -1311,8 +1311,8 @@
       }
     },
     "truman": {
-      "count": 3,
-      "last_recommended": "2026-12-18",
+      "count": 4,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:341744",
         "title": "Una sonrisa a la vida",
@@ -1329,8 +1329,8 @@
       }
     },
     "okupas": {
-      "count": 1,
-      "last_recommended": "2026-12-16",
+      "count": 2,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "tv:60549",
         "title": "Okupas",
@@ -1401,8 +1401,8 @@
       }
     },
     "la mesías": {
-      "count": 2,
-      "last_recommended": "2026-12-18",
+      "count": 3,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "tv:201420",
         "title": "La mesías",
@@ -1419,8 +1419,8 @@
       }
     },
     "modelo 77": {
-      "count": 1,
-      "last_recommended": "2026-12-17",
+      "count": 2,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:913991",
         "title": "Modelo 77",
@@ -1473,8 +1473,8 @@
       }
     },
     "séptimo": {
-      "count": 1,
-      "last_recommended": "2026-12-17",
+      "count": 2,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:214761",
         "title": "Séptimo",
@@ -1563,8 +1563,8 @@
       }
     },
     "goyo": {
-      "count": 1,
-      "last_recommended": "2026-12-18",
+      "count": 2,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:1191610",
         "title": "Goyo",
@@ -1689,8 +1689,8 @@
       }
     },
     "luna de avellaneda": {
-      "count": 1,
-      "last_recommended": "2026-12-18",
+      "count": 2,
+      "last_recommended": "2026-12-19",
       "item": {
         "tmdb_id": "movie:57977",
         "title": "Luna de Avellaneda",
@@ -1703,6 +1703,60 @@
         "overview": "Luna de Avellaneda, un club de barrio que vivió en el pasado una época de esplendor, está atravesando una crisis que pone en peligro su existencia. Al parecer, la única salida posible es que se convierta en un Casino, pero esto se aparta de los ideales y de los fines para los que fue fundado en los años 40: un club social, deportivo y cultural. Los descendientes de los fundadores se debatirán entre la posibilidad de salvarse a cualquier precio o conservar el espíritu original del club.",
         "youtube_id": "B2ZnKwQA33U",
         "trailer_url": "https://www.youtube.com/watch?v=B2ZnKwQA33U",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el cuerpo en llamas": {
+      "count": 1,
+      "last_recommended": "2026-12-19",
+      "item": {
+        "tmdb_id": "tv:229962",
+        "title": "El cuerpo en llamas",
+        "subtitle": "SERIE • 2023 • Miniserie • 8 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2023",
+        "extra_info": "Miniserie • 8 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/9owvb3SXwNB7I7lnf0Yffo4BJHv.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/rq3nfr6lbYVY9rhBR4Q6BoMFNNE.jpg",
+        "overview": "Cuando un policía es asesinado y prendido fuego, todas las miradas se centran en otros dos agentes: su novia y su amante.",
+        "youtube_id": "4YIF0q_UwhE",
+        "trailer_url": "https://www.youtube.com/watch?v=4YIF0q_UwhE",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "entre hombres": {
+      "count": 1,
+      "last_recommended": "2026-12-19",
+      "item": {
+        "tmdb_id": "tv:100354",
+        "title": "Entre hombres",
+        "subtitle": "SERIE • 2021 • Miniserie • 4 cap. • 60m",
+        "media_type": "SERIE",
+        "year": "2021",
+        "extra_info": "Miniserie • 4 cap. • 60m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/q0wEfPnqOg0eCp4Sc9eLl0HrwT9.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/48xptQ21l5U46xAym5a5ehezTVT.jpg",
+        "overview": "La historia se sitúa en 1996, en los bajos fondos de Buenos Aires, donde no existen diferencias entre santos y pecadores. Una fiesta prohibida, un asesinato que debe ser silenciado y un cassette de VHS serán los elementos que unirán una historia llena de sangre y violencia en un mundo brutal, sin esperanza.",
+        "youtube_id": "jPCzXhdIO9M",
+        "trailer_url": "https://www.youtube.com/watch?v=jPCzXhdIO9M",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el fondo del mar": {
+      "count": 1,
+      "last_recommended": "2026-12-19",
+      "item": {
+        "tmdb_id": "movie:244145",
+        "title": "El fondo del mar",
+        "subtitle": "PELÍCULA • 2003 • 1h 32m",
+        "media_type": "PELÍCULA",
+        "year": "2003",
+        "extra_info": "1h 32m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/rdfn8WiPfc5wDGrce2orDBlE1li.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/f2x1uVCQwAP0Ta2Wb0jdP2LUTAj.jpg",
+        "overview": "Toledo , 26 años, futuro arquitecto, sufre de celos agudos. Vive obsesionado con los movimientos y actividades de su novia. Un día llega a casa y descubre que su peor pesadilla se ha hecho realidad: hay otro hombre. Superado el golpe, inicia una particular persecución nocturna de descubrimiento de personalidades: la del misterioso enemigo y, trágicamente, la suya propia.",
+        "youtube_id": "cV5_dvlCZ84",
+        "trailer_url": "https://www.youtube.com/watch?v=cV5_dvlCZ84",
         "provider": "Recomendado para Ti"
       }
     }
