@@ -847,8 +847,8 @@
       }
     },
     "hermanos y detectives": {
-      "count": 5,
-      "last_recommended": "2026-12-20",
+      "count": 6,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "tv:78584",
         "title": "Hermanos y detectives",
@@ -865,19 +865,21 @@
       }
     },
     "el clan": {
-      "count": 2,
-      "last_recommended": "2026-08-15",
+      "count": 3,
+      "last_recommended": "2026-12-21",
       "item": {
+        "tmdb_id": "movie:352161",
         "title": "El clan",
-        "subtitle": "PELÍCULA • 2015 • 1h 45m",
+        "subtitle": "PELÍCULA • 2015 • 1h 48m",
         "media_type": "PELÍCULA",
         "year": "2015",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/mhFKzAvuBb87fwygkcLvhiJ0bbS.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/wbA13Xns8EtbIubDOPLl7kCYYA4.jpg",
+        "extra_info": "1h 48m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/mhFKzAvuBb87fwygkcLvhiJ0bbS.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/wbA13Xns8EtbIubDOPLl7kCYYA4.jpg",
         "overview": "La historia se basa en el caso policial del Clan Puccio, que conmocionó a la sociedad argentina a principios de los 80. Tras la aparente normalidad de la familia Puccio se oculta un siniestro clan dedicado al secuestro y al asesinato. Arquímedes, el patriarca, miembro del Servicio de Inteligencia desde la dictadura, lidera y planifica las operaciones. Alejandro, el hijo mayor, estrella de un club de rugby, se sirve de su popularidad para no levantar sospechas. Los demás miembros de la familia son cómplices en mayor o menor grado de los crímenes del clan, y viven de los beneficios obtenidos de los rescates que pagan los familiares de los secuestrados.",
-        "youtube_id": "Xdpb7obyt30",
-        "trailer_url": "https://www.youtube.com/watch?v=Xdpb7obyt30"
+        "youtube_id": "AuWcyl3xZVo",
+        "trailer_url": "https://www.youtube.com/watch?v=AuWcyl3xZVo",
+        "provider": "Recomendado para Ti"
       }
     },
     "fase 7": {
@@ -899,8 +901,8 @@
       }
     },
     "descansar en paz": {
-      "count": 4,
-      "last_recommended": "2026-12-20",
+      "count": 5,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:1106049",
         "title": "Descansar en paz",
@@ -917,8 +919,8 @@
       }
     },
     "as bestas": {
-      "count": 5,
-      "last_recommended": "2026-12-20",
+      "count": 6,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:848685",
         "title": "Las bestias",
@@ -969,8 +971,8 @@
       }
     },
     "la extorsión": {
-      "count": 2,
-      "last_recommended": "2026-12-19",
+      "count": 3,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:931935",
         "title": "La extorsión",
@@ -987,8 +989,8 @@
       }
     },
     "santa evita": {
-      "count": 4,
-      "last_recommended": "2026-12-20",
+      "count": 5,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "tv:122048",
         "title": "Santa Evita",
@@ -1023,8 +1025,8 @@
       }
     },
     "coppola, el representante": {
-      "count": 5,
-      "last_recommended": "2026-12-20",
+      "count": 6,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "tv:128330",
         "title": "Coppola, el representante",
@@ -1059,8 +1061,8 @@
       }
     },
     "blondi": {
-      "count": 3,
-      "last_recommended": "2026-12-20",
+      "count": 4,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:982502",
         "title": "Blondi",
@@ -1095,8 +1097,8 @@
       }
     },
     "celda 211": {
-      "count": 2,
-      "last_recommended": "2026-12-19",
+      "count": 3,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:33273",
         "title": "Celda 211",
@@ -1131,8 +1133,8 @@
       }
     },
     "el robo del siglo": {
-      "count": 6,
-      "last_recommended": "2026-12-20",
+      "count": 7,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:609242",
         "title": "El robo del siglo",
@@ -1149,8 +1151,8 @@
       }
     },
     "betibú": {
-      "count": 3,
-      "last_recommended": "2026-12-19",
+      "count": 4,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:262492",
         "title": "Betibú",
@@ -1203,8 +1205,8 @@
       }
     },
     "los enviados": {
-      "count": 1,
-      "last_recommended": "2026-12-16",
+      "count": 2,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "tv:153411",
         "title": "Los Enviados",
@@ -1311,8 +1313,8 @@
       }
     },
     "truman": {
-      "count": 5,
-      "last_recommended": "2026-12-20",
+      "count": 6,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:341744",
         "title": "Una sonrisa a la vida",
@@ -1383,8 +1385,8 @@
       }
     },
     "el rapto": {
-      "count": 1,
-      "last_recommended": "2026-12-17",
+      "count": 2,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:1002459",
         "title": "El rapto",
@@ -1473,8 +1475,8 @@
       }
     },
     "séptimo": {
-      "count": 2,
-      "last_recommended": "2026-12-19",
+      "count": 3,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:214761",
         "title": "Séptimo",
@@ -1509,8 +1511,8 @@
       }
     },
     "vientos de agua": {
-      "count": 1,
-      "last_recommended": "2026-12-17",
+      "count": 2,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "tv:15937",
         "title": "Vientos de agua",
@@ -1563,8 +1565,8 @@
       }
     },
     "goyo": {
-      "count": 3,
-      "last_recommended": "2026-12-20",
+      "count": 4,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:1191610",
         "title": "Goyo",
@@ -1581,8 +1583,8 @@
       }
     },
     "7 cajas": {
-      "count": 1,
-      "last_recommended": "2026-12-18",
+      "count": 2,
+      "last_recommended": "2026-12-21",
       "item": {
         "tmdb_id": "movie:127847",
         "title": "7 Cajas",
@@ -1865,6 +1867,42 @@
         "overview": "Moderna actualización del mito de Sherlock Holmes, ambientado en el Londres del siglo XXI. Sus insuperables habilidades de deducción y su arrogante distanciamiento emocional le convierten en el perfecto detective junto a su inseparable compañero John Watson.",
         "youtube_id": "y9ZouUyPKx8",
         "trailer_url": "https://www.youtube.com/watch?v=y9ZouUyPKx8",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "ringo: gloria y muerte": {
+      "count": 1,
+      "last_recommended": "2026-12-21",
+      "item": {
+        "tmdb_id": "tv:127447",
+        "title": "Ringo, gloria y muerte",
+        "subtitle": "SERIE • 2023 • Miniserie • 7 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2023",
+        "extra_info": "Miniserie • 7 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/yBVbwNp27znIpG4Q0Fhh9AUm0Y0.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/qGfygSzVY0ygxTc7ldBMzSRPaTn.jpg",
+        "overview": "Buscando reavivar su carrera, el boxeador argentino de la categoría pesado, Oscar “Ringo” Bonavena, llega a Nevada en 1976. Sin saberlo, se involucra con la mafia del juego, liderada por Joe Conforte, quien le promete un futuro exitoso. Ringo vivirá sus últimos tres meses de vida con la esperanza de conseguir una pelea final con Muhammad Alí, pero terminará asesinado en circunstancias poco claras.",
+        "youtube_id": "bxbchL8qJLw",
+        "trailer_url": "https://www.youtube.com/watch?v=bxbchL8qJLw",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "caballos salvajes": {
+      "count": 1,
+      "last_recommended": "2026-12-21",
+      "item": {
+        "tmdb_id": "movie:32208",
+        "title": "Caballos salvajes",
+        "subtitle": "PELÍCULA • 1995 • 2h 2m",
+        "media_type": "PELÍCULA",
+        "year": "1995",
+        "extra_info": "2h 2m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/eUrRGnqraD8qZqHYsxYT2ZFZQR4.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/q7C3pXklXXKuSpIQShgRzlN4Wqp.jpg",
+        "overview": "Unidos por el destino y el robo en una financiera, José (Héctor Alterio), un viejo anarquista, y un joven empleado, Pedro (Leonardo Sbaraglia) viven durante cuatro días alternativas violentas y solidarias en su huida desesperada por la Patagonia argentina. En el camino se encuentran con Ana (Cecilia Dopazo), una adolescente que los acompaña en el viaje.",
+        "youtube_id": "uHzb0rOiisI",
+        "trailer_url": "https://www.youtube.com/watch?v=uHzb0rOiisI",
         "provider": "Recomendado para Ti"
       }
     }
