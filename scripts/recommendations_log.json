@@ -487,19 +487,21 @@
       }
     },
     "los delincuentes": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-22",
       "item": {
+        "tmdb_id": "movie:714889",
         "title": "Los delincuentes",
-        "subtitle": "PELÍCULA • 2023 • 1h 45m",
+        "subtitle": "PELÍCULA • 2023 • 3h 10m",
         "media_type": "PELÍCULA",
         "year": "2023",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/rEMspUNW6J2Hn6CYecdg4pBOywA.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/xwMI3XD4EvQtLcBCGUoGx0TBWwd.jpg",
+        "extra_info": "3h 10m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/rEMspUNW6J2Hn6CYecdg4pBOywA.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/xwMI3XD4EvQtLcBCGUoGx0TBWwd.jpg",
         "overview": "Dos empleados de banco en un determinado momento de sus vidas se cuestionan la existencia rutinaria que llevan adelante. Uno de ellos encuentra una solución, cometer un delito. De alguna manera lo logra y compromete su destino al de su compañero.",
         "youtube_id": "sxxbOFfagKI",
-        "trailer_url": "https://www.youtube.com/watch?v=sxxbOFfagKI"
+        "trailer_url": "https://www.youtube.com/watch?v=sxxbOFfagKI",
+        "provider": "Recomendado para Ti"
       }
     },
     "the white lotus": {
@@ -655,19 +657,21 @@
       }
     },
     "cien años de perdón": {
-      "count": 3,
-      "last_recommended": "2026-08-15",
+      "count": 4,
+      "last_recommended": "2026-12-22",
       "item": {
-        "title": "Cien años de perdón",
-        "subtitle": "PELÍCULA • 2016 • 1h 45m",
+        "tmdb_id": "movie:351809",
+        "title": "Cien Años de Perdón",
+        "subtitle": "PELÍCULA • 2016 • 1h 37m",
         "media_type": "PELÍCULA",
         "year": "2016",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/v2j3jrNrnzvMiEkCsgaXFbyj2hV.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/61x4IXb92ZPhqBJvzVW6Et9pvmY.jpg",
-        "overview": "Un grupo de ladrones profesionales liderados por \"El uruguayo\" se dispone a robar un banco en Valencia. El objetivo es robar el mayor número de cajas de seguridad posibles. El plan es perfecto, pues el banco comunica a través de un túnel excavado con una estación de metro abandonada, por donde tienen pensado escapar.",
-        "youtube_id": "RwU2s0Qs2ys",
-        "trailer_url": "https://www.youtube.com/watch?v=RwU2s0Qs2ys"
+        "extra_info": "1h 37m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/v2j3jrNrnzvMiEkCsgaXFbyj2hV.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/61x4IXb92ZPhqBJvzVW6Et9pvmY.jpg",
+        "overview": "Una mañana lluviosa. Seis hombres disfrazados y armados asaltan la sede central de un banco en Valencia. Lo que parecía un robo limpio y fácil pronto se complica y nada saldrá como estaba planeado. Esto provoca desconfianza y el enfrentamiento entre los dos líderes de la banda, El Uruguayo y El Gallego. Pero ¿qué es exactamente lo que buscan los atracadores?",
+        "youtube_id": "GfyQLb7Xy18",
+        "trailer_url": "https://www.youtube.com/watch?v=GfyQLb7Xy18",
+        "provider": "Recomendado para Ti"
       }
     },
     "tesis": {
@@ -901,8 +905,8 @@
       }
     },
     "descansar en paz": {
-      "count": 5,
-      "last_recommended": "2026-12-21",
+      "count": 6,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:1106049",
         "title": "Descansar en paz",
@@ -919,8 +923,8 @@
       }
     },
     "as bestas": {
-      "count": 6,
-      "last_recommended": "2026-12-21",
+      "count": 7,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:848685",
         "title": "Las bestias",
@@ -937,8 +941,8 @@
       }
     },
     "carancho": {
-      "count": 4,
-      "last_recommended": "2026-12-19",
+      "count": 5,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:47261",
         "title": "Carancho",
@@ -989,8 +993,8 @@
       }
     },
     "santa evita": {
-      "count": 5,
-      "last_recommended": "2026-12-21",
+      "count": 6,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "tv:122048",
         "title": "Santa Evita",
@@ -1007,8 +1011,8 @@
       }
     },
     "mano de hierro": {
-      "count": 3,
-      "last_recommended": "2026-12-19",
+      "count": 4,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "tv:242875",
         "title": "Mano de hierro",
@@ -1025,8 +1029,8 @@
       }
     },
     "coppola, el representante": {
-      "count": 6,
-      "last_recommended": "2026-12-21",
+      "count": 7,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "tv:128330",
         "title": "Coppola, el representante",
@@ -1061,8 +1065,8 @@
       }
     },
     "blondi": {
-      "count": 4,
-      "last_recommended": "2026-12-21",
+      "count": 5,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:982502",
         "title": "Blondi",
@@ -1097,8 +1101,8 @@
       }
     },
     "celda 211": {
-      "count": 3,
-      "last_recommended": "2026-12-21",
+      "count": 4,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:33273",
         "title": "Celda 211",
@@ -1133,8 +1137,8 @@
       }
     },
     "el robo del siglo": {
-      "count": 7,
-      "last_recommended": "2026-12-21",
+      "count": 8,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:609242",
         "title": "El robo del siglo",
@@ -1151,8 +1155,8 @@
       }
     },
     "betibú": {
-      "count": 4,
-      "last_recommended": "2026-12-21",
+      "count": 5,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:262492",
         "title": "Betibú",
@@ -1313,8 +1317,8 @@
       }
     },
     "truman": {
-      "count": 6,
-      "last_recommended": "2026-12-21",
+      "count": 7,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:341744",
         "title": "Una sonrisa a la vida",
@@ -1403,8 +1407,8 @@
       }
     },
     "la mesías": {
-      "count": 3,
-      "last_recommended": "2026-12-19",
+      "count": 4,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "tv:201420",
         "title": "La mesías",
@@ -1415,8 +1419,8 @@
         "poster_url": "https://image.tmdb.org/t/p/w342/3RG1JkUj42H2VqIUdUMAkZ0m4YB.jpg",
         "backdrop_url": "https://image.tmdb.org/t/p/w780/iD37swNJML4LvhQSKcijxfsSLAI.jpg",
         "overview": "El vídeo viral de un grupo de música pop cristiana compuesto por varias hermanas impacta en la vida de Enric: un hombre atormentado por una infancia marcada por el fanatismo religioso y el yugo de una madre con delirios mesiánicos.",
-        "youtube_id": "nQKEnY_KsrQ",
-        "trailer_url": "https://www.youtube.com/watch?v=nQKEnY_KsrQ",
+        "youtube_id": "bEknsQNwEKk",
+        "trailer_url": "https://www.youtube.com/watch?v=bEknsQNwEKk",
         "provider": "Recomendado para Ti"
       }
     },
@@ -1457,8 +1461,8 @@
       }
     },
     "clanes": {
-      "count": 1,
-      "last_recommended": "2026-12-17",
+      "count": 2,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "tv:227042",
         "title": "Clanes",
@@ -1493,8 +1497,8 @@
       }
     },
     "la isla mínima": {
-      "count": 2,
-      "last_recommended": "2026-12-20",
+      "count": 3,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:236735",
         "title": "La isla mínima",
@@ -1511,8 +1515,8 @@
       }
     },
     "vientos de agua": {
-      "count": 2,
-      "last_recommended": "2026-12-21",
+      "count": 3,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "tv:15937",
         "title": "Vientos de agua",
@@ -1565,8 +1569,8 @@
       }
     },
     "goyo": {
-      "count": 4,
-      "last_recommended": "2026-12-21",
+      "count": 5,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:1191610",
         "title": "Goyo",
@@ -1583,8 +1587,8 @@
       }
     },
     "7 cajas": {
-      "count": 2,
-      "last_recommended": "2026-12-21",
+      "count": 3,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:127847",
         "title": "7 Cajas",
@@ -1691,8 +1695,8 @@
       }
     },
     "luna de avellaneda": {
-      "count": 2,
-      "last_recommended": "2026-12-19",
+      "count": 3,
+      "last_recommended": "2026-12-22",
       "item": {
         "tmdb_id": "movie:57977",
         "title": "Luna de Avellaneda",
