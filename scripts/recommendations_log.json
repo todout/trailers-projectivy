@@ -17,36 +17,39 @@
       }
     },
     "bellas artes": {
-      "count": 140,
-      "last_recommended": "2026-12-15",
+      "count": 141,
+      "last_recommended": "2026-12-23",
       "item": {
-        "title": "Bellas Artes",
-        "subtitle": "SERIE • 2024 • 1 Temporada • 12 cap. • 29m",
+        "tmdb_id": "tv:128327",
+        "title": "Bellas artes",
+        "subtitle": "SERIE • 2024 • 2 Temporadas • 12 cap. • 30m",
         "media_type": "SERIE",
         "year": "2024",
-        "extra_info": "1 Temporada • 12 cap. • 29m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/qAwpgOb59jvBu6eFfxztUQ3tN1Y.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/aMUHIBGoR61cZh3bTGCbGQU626B.jpg",
-        "overview": "Antonio Dumas, un prestigioso historiador de arte y gestor cultural. Culto y sofisticado, aunque bastante cínico y engreído, es nombrado director de un importante museo de arte contemporáneo en Madrid al salir victorioso en un concurso para ese cargo. Una vez asumida su nueva posición deberá afrontar, en medio de la fauna insólita del mundo del arte, un abanico de circunstancias y conflictos dispares: desde problemas gremiales y presiones políticas, hasta situaciones disparatadas en relación a las exposiciones y a los artistas.",
+        "extra_info": "2 Temporadas • 12 cap. • 30m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/qAwpgOb59jvBu6eFfxztUQ3tN1Y.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/aMUHIBGoR61cZh3bTGCbGQU626B.jpg",
+        "overview": "Retrata la historia de un sofisticado museo de arte contemporáneo y los múltiples aspectos del fascinante mundo del arte, la cultura y la creación artística. Pero, a la vez, revela sus lados más oscuros como los fraudes, las excentricidades, las imposturas, los abusos de poder, el autoritarismo, las diferencias sociales y la frivolidad.",
         "youtube_id": "GETmKHsvTnM",
         "trailer_url": "https://www.youtube.com/watch?v=GETmKHsvTnM",
         "provider": "Recomendado para Ti"
       }
     },
     "el reino": {
-      "count": 22,
-      "last_recommended": "2026-12-15",
+      "count": 23,
+      "last_recommended": "2026-12-23",
       "item": {
+        "tmdb_id": "tv:130364",
         "title": "El Reino",
-        "subtitle": "SERIE • 2021 • 1 Temporada • 719 cap. • 20m",
+        "subtitle": "SERIE • 2021 • 2 Temporadas • 14 cap. • 45m",
         "media_type": "SERIE",
         "year": "2021",
-        "extra_info": "1 Temporada • 719 cap. • 20m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/gG7VzFKAOuGqCJyHQJRTn9f7UMl.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/5772mIxerrOtleSmFadAV8RyXQZ.jpg",
-        "overview": "Hailing from a middle-class family, Lakshmi’s life is upended when she realises that her marriage to Rishi Oberoi, an industrialist’s son, is a sham to keep his death at bay.",
+        "extra_info": "2 Temporadas • 14 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/jQZIZcmkSFPL1QEMjQgqXKKFb44.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/yhhStAMdc6Q0iwDlOdqgjN2x5L0.jpg",
+        "overview": "Un líder religioso asume la candidatura presidencial de Argentina tras un asesinato, mientras la fiscalía busca desenmarañar la verdad.",
         "youtube_id": "QMWtJ3Mx-8g",
-        "trailer_url": "https://www.youtube.com/watch?v=QMWtJ3Mx-8g"
+        "trailer_url": "https://www.youtube.com/watch?v=QMWtJ3Mx-8g",
+        "provider": "Recomendado para Ti"
       }
     },
     "la sociedad de la nieve": {
@@ -67,17 +70,18 @@
       }
     },
     "knives out": {
-      "count": 143,
-      "last_recommended": "2026-12-15",
+      "count": 144,
+      "last_recommended": "2026-12-23",
       "item": {
-        "title": "Knives Out",
-        "subtitle": "PELÍCULA • 2019 • 1h 45m",
+        "tmdb_id": "movie:546554",
+        "title": "Entre Navajas y Secretos",
+        "subtitle": "PELÍCULA • 2019 • 2h 11m",
         "media_type": "PELÍCULA",
         "year": "2019",
-        "extra_info": "1h 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/7scJ3fVmwdSpGG87wvxH3kk0RPc.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
-        "overview": "Cuando el renombrado novelista de misterio Harlan Thrombey es encontrado muerto en su mansión justo después de su 85 cumpleaños, el inquisitivo y cortés detective Benoit Blanc es misteriosamente reclutado para investigar. Se moverá entre una red de pistas falsas y mentiras interesadas para tratar de descubrir la verdad tras la prematura muerte del escritor.",
+        "extra_info": "2h 11m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/omPRLe495hZSsKdI3LjYsK7HcYn.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+        "overview": "Cuando el renombrado novelista de misterio Harlan Thrombey es encontrado muerto en su mansión justo después de su 85 cumpleaños, el inquisitivo y cortés detective Benoit Blanc es misteriosamente reclutado para investigar. Se moverá entre una red de pistas falsas y mentiras interesadas para tratar de descubrir la verdad tras la muerte del escritor.",
         "youtube_id": "WoB-N1h4NlQ",
         "trailer_url": "https://www.youtube.com/watch?v=WoB-N1h4NlQ",
         "provider": "Recomendado para Ti"
@@ -691,8 +695,8 @@
       }
     },
     "puan": {
-      "count": 2,
-      "last_recommended": "2026-12-15",
+      "count": 3,
+      "last_recommended": "2026-12-23",
       "item": {
         "tmdb_id": "movie:764442",
         "title": "Puan",
@@ -703,8 +707,8 @@
         "poster_url": "https://image.tmdb.org/t/p/w342/z0jLa2Ke2JASn21C2idntTnMmfF.jpg",
         "backdrop_url": "https://image.tmdb.org/t/p/w780/1TJgdDUWfeeyHqagLY77A88Y3Cq.jpg",
         "overview": "Marcelo Peña es desde hace años profesor asistente de filosofía política en la Facultad de la UBA de la calle Puan. Tras la muerte de su mentor, el venerable profesor Caselli, se ha abierto una brutal e inesperada rivalidad por la cátedra con Rafael Sujarchuk, un antiguo discípulo de Caselli que vuelve de Alemania.",
-        "youtube_id": "8i0om7ezuxI",
-        "trailer_url": "https://www.youtube.com/watch?v=8i0om7ezuxI",
+        "youtube_id": "mjsOa9VheTU",
+        "trailer_url": "https://www.youtube.com/watch?v=mjsOa9VheTU",
         "provider": "Recomendado para Ti"
       }
     },
@@ -745,8 +749,8 @@
       }
     },
     "iosi, el espía arrepentido": {
-      "count": 3,
-      "last_recommended": "2026-12-15",
+      "count": 4,
+      "last_recommended": "2026-12-23",
       "item": {
         "tmdb_id": "tv:155646",
         "title": "Iosi, el espía arrepentido",
@@ -833,8 +837,8 @@
       }
     },
     "el método": {
-      "count": 3,
-      "last_recommended": "2026-12-15",
+      "count": 4,
+      "last_recommended": "2026-12-23",
       "item": {
         "tmdb_id": "movie:21043",
         "title": "El Método",
@@ -1317,8 +1321,8 @@
       }
     },
     "truman": {
-      "count": 7,
-      "last_recommended": "2026-12-22",
+      "count": 8,
+      "last_recommended": "2026-12-23",
       "item": {
         "tmdb_id": "movie:341744",
         "title": "Una sonrisa a la vida",
@@ -1515,8 +1519,8 @@
       }
     },
     "vientos de agua": {
-      "count": 3,
-      "last_recommended": "2026-12-22",
+      "count": 4,
+      "last_recommended": "2026-12-23",
       "item": {
         "tmdb_id": "tv:15937",
         "title": "Vientos de agua",
@@ -1659,8 +1663,8 @@
       }
     },
     "the game": {
-      "count": 1,
-      "last_recommended": "2026-12-18",
+      "count": 2,
+      "last_recommended": "2026-12-23",
       "item": {
         "tmdb_id": "movie:2649",
         "title": "El juego",
@@ -1803,8 +1807,8 @@
       }
     },
     "the bear": {
-      "count": 1,
-      "last_recommended": "2026-12-20",
+      "count": 2,
+      "last_recommended": "2026-12-23",
       "item": {
         "tmdb_id": "tv:136315",
         "title": "El Oso",
@@ -1821,18 +1825,18 @@
       }
     },
     "the gentlemen": {
-      "count": 1,
-      "last_recommended": "2026-12-20",
+      "count": 2,
+      "last_recommended": "2026-12-23",
       "item": {
-        "tmdb_id": "movie:522627",
-        "title": "Los Caballeros",
-        "subtitle": "PELÍCULA • 2020 • 1h 53m",
-        "media_type": "PELÍCULA",
-        "year": "2020",
-        "extra_info": "1h 53m",
-        "poster_url": "https://image.tmdb.org/t/p/w342/tNZoj4tN3RqssMC0xvjqlaqB7no.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w780/tintsaQ0WLzZsTMkTiqtMB3rfc8.jpg",
-        "overview": "Un capo de la droga con un marcado estilo británico intenta vender su imperio a una dinastía de multimillonarios procedentes de Oklahoma.",
+        "tmdb_id": "tv:236235",
+        "title": "Los caballeros",
+        "subtitle": "SERIE • 2024 • 3 Temporadas • 16 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "3 Temporadas • 16 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/3BJ9nFUwROVisxkWPJJdZS3r9xc.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
+        "overview": "Cuando el aristócrata Eddie hereda la finca familiar, descubre que alberga un enorme imperio de cannabis... y que sus propietarios no se van a ir a ninguna parte.",
         "youtube_id": "jfP4OGskLis",
         "trailer_url": "https://www.youtube.com/watch?v=jfP4OGskLis",
         "provider": "Recomendado para Ti"
@@ -1907,6 +1911,168 @@
         "overview": "Unidos por el destino y el robo en una financiera, José (Héctor Alterio), un viejo anarquista, y un joven empleado, Pedro (Leonardo Sbaraglia) viven durante cuatro días alternativas violentas y solidarias en su huida desesperada por la Patagonia argentina. En el camino se encuentran con Ana (Cecilia Dopazo), una adolescente que los acompaña en el viaje.",
         "youtube_id": "uHzb0rOiisI",
         "trailer_url": "https://www.youtube.com/watch?v=uHzb0rOiisI",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el correo": {
+      "count": 1,
+      "last_recommended": "2026-12-23",
+      "item": {
+        "tmdb_id": "movie:1148713",
+        "title": "El correo",
+        "subtitle": "PELÍCULA • 2024 • 1h 42m",
+        "media_type": "PELÍCULA",
+        "year": "2024",
+        "extra_info": "1h 42m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/flo8jta3TotJZaF3pvjh9Q2C40U.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/6SukPXIL4ipy2JptYaTgeYnRD0p.jpg",
+        "overview": "Tras emplear su astucia para unirse a un esquema de lavado de dinero, un modesto «valet parking» descubre un mundo que se mueve a toda velocidad. Estrellarse es inevitable.",
+        "youtube_id": "3wHbCXVNd_E",
+        "trailer_url": "https://www.youtube.com/watch?v=3wHbCXVNd_E",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "presumed innocent": {
+      "count": 1,
+      "last_recommended": "2026-12-23",
+      "item": {
+        "tmdb_id": "tv:156933",
+        "title": "Se presume inocente",
+        "subtitle": "SERIE • 2024 • 2 Temporadas • 16 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "2 Temporadas • 16 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/u1keQ8BmyL4qaTICQLKqWDQ4dXh.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/qzi8rTS2KpkrYNWxC1tt7xkRlTY.jpg",
+        "overview": "Un asesinato espantoso pone de cabeza la oficina de la fiscalía de Chicago cuando uno de los suyos resulta sospechoso del crimen, por lo que el acusado tendrá que luchar por mantener unida a su familia.",
+        "youtube_id": "VCDqmXOpZPw",
+        "trailer_url": "https://www.youtube.com/watch?v=VCDqmXOpZPw",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "disclaimer": {
+      "count": 1,
+      "last_recommended": "2026-12-23",
+      "item": {
+        "tmdb_id": "tv:147050",
+        "title": "Desprecio",
+        "subtitle": "SERIE • 2024 • Miniserie • 7 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "Miniserie • 7 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/hV9VZXN9GRiNOOPPGM4EFD7JlyX.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/j7HEQlQoWA2weOR7jS1h5YbsEvM.jpg",
+        "overview": "Cuando aparece una misteriosa novela junto a la cama de una periodista que ha dedicado toda su carrera a exhibir transgresiones, queda horrorizada al darse cuenta de que ella misma es un personaje clave en una historia que permaneció oculta durante mucho tiempo y que pone al descubierto su más oscuro secreto.",
+        "youtube_id": "dXfRt8WiyGk",
+        "trailer_url": "https://www.youtube.com/watch?v=dXfRt8WiyGk",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "ripley": {
+      "count": 1,
+      "last_recommended": "2026-12-23",
+      "item": {
+        "tmdb_id": "tv:94028",
+        "title": "RIPLEY",
+        "subtitle": "SERIE • 2024 • Miniserie • 8 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "Miniserie • 8 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/rpSo8z9alultGVTqQ3dkLEyU8xx.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/Av4ku3UIoWBbxNxKjXrFohMS6xi.jpg",
+        "overview": "Un estafador se adentra en un mundo de riqueza y privilegio luego de aceptar un trabajo único en Italia. Pero para alcanzar la vida que desea, debe tejer una red de mentiras.",
+        "youtube_id": "a_0KudFXWQA",
+        "trailer_url": "https://www.youtube.com/watch?v=a_0KudFXWQA",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "7 años": {
+      "count": 1,
+      "last_recommended": "2026-12-23",
+      "item": {
+        "tmdb_id": "movie:423093",
+        "title": "7 años",
+        "subtitle": "PELÍCULA • 2016 • 1h 17m",
+        "media_type": "PELÍCULA",
+        "year": "2016",
+        "extra_info": "1h 17m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/rWPHFAVZFFVcPzy5HYMGS7beHjA.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/3Qc3A0bl6sSiyhh2RjuHxlw14gF.jpg",
+        "overview": "Cuatro amigos fundadores de una exitosa empresa de diseño de aplicaciones tecnológicas son pillados desviando fondos a un paraíso fiscal. Un mediador tratará de ayudarles a decidir a quién echarán la culpa del fraude.",
+        "youtube_id": "XVL7-GkLO4M",
+        "trailer_url": "https://www.youtube.com/watch?v=XVL7-GkLO4M",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "dos buenos tipos": {
+      "count": 1,
+      "last_recommended": "2026-12-23",
+      "item": {
+        "tmdb_id": "movie:290250",
+        "title": "Dos Tipos Peligrosos",
+        "subtitle": "PELÍCULA • 2016 • 1h 56m",
+        "media_type": "PELÍCULA",
+        "year": "2016",
+        "extra_info": "1h 56m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/90WQR6D6CVCr6euK13vClAnfXNU.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/yxYUN3fBPJdTNdXC1l8L24XFPhX.jpg",
+        "overview": "En la década de 1970, en Los Ángeles, un par de detectives privados incompatibles investigan una chica desaparecida y la misteriosa muerte de una estrella porno.",
+        "youtube_id": "mCfyTulhO_4",
+        "trailer_url": "https://www.youtube.com/watch?v=mCfyTulhO_4",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "plan oculto": {
+      "count": 1,
+      "last_recommended": "2026-12-23",
+      "item": {
+        "tmdb_id": "movie:388",
+        "title": "El Plan Perfecto",
+        "subtitle": "PELÍCULA • 2006 • 2h 9m",
+        "media_type": "PELÍCULA",
+        "year": "2006",
+        "extra_info": "2h 9m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/6s0sQCUTqOvQTXkeqbugmctB3jI.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/tOkSenL74N23O4S7wjJSUHz7Aeh.jpg",
+        "overview": "Duelo entre un duro policía y un inteligente atracador durante un tenso secuestro con rehenes en un banco de Manhattan. De repente, aparece una tercera persona que ha sido contratada por el influyente propietario del banco. Se trata de Madaline, una poderosa bróker que tiene una agenda secreta.",
+        "youtube_id": "FesqbVxyuCM",
+        "trailer_url": "https://www.youtube.com/watch?v=FesqbVxyuCM",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "las dos caras de la verdad": {
+      "count": 1,
+      "last_recommended": "2026-12-23",
+      "item": {
+        "tmdb_id": "movie:1592",
+        "title": "La raíz del miedo",
+        "subtitle": "PELÍCULA • 1996 • 2h 10m",
+        "media_type": "PELÍCULA",
+        "year": "1996",
+        "extra_info": "2h 10m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/7FEbuIIFrovP7njLjEHXobEq2Z.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/dZM71rHXh3Oo3WZlw8YpMMsoVB5.jpg",
+        "overview": "Martin Vail, un ambicioso abogado de Chicago, es capaz de aceptar cualquier caso con tal de salir en la prensa. Un día decide ocuparse de uno que parece imposible de ganar: la defensa de Aaron, un joven que es acusado del asesinato del arzobispo de Chicago, tras ser detenido mientras huía del escenario del crimen.",
+        "youtube_id": "glWAjoDVH3c",
+        "trailer_url": "https://www.youtube.com/watch?v=glWAjoDVH3c",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "felicidades": {
+      "count": 1,
+      "last_recommended": "2026-12-23",
+      "item": {
+        "tmdb_id": "movie:71118",
+        "title": "Felicidades",
+        "subtitle": "PELÍCULA • 2000 • 1h 40m",
+        "media_type": "PELÍCULA",
+        "year": "2000",
+        "extra_info": "1h 40m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/ozRxMgEMNITFS2tGRha3da7pJIW.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w500/ozRxMgEMNITFS2tGRha3da7pJIW.jpg",
+        "overview": "Es Nochebuena en Argentina. Un escritor famoso que no es feliz y que decide viajar al encuentro de su amada; un médico que quiere ligar con una española, y un odontólogo loco por encontrar el juguete que su hijo quiere de regalo. Una ácida visión sobre la otra cara de la navidad, donde la clase media insiste en sostener una celebración que ya ha perdido su naturaleza. Todos la festejan, pero se centra en los que quedan fuera: los protagonistas, que transitan en un mundo al revés, un mundo en el que irónicamente los justicieros se vuelven delincuentes y los nobles, miserables.",
+        "youtube_id": "zswZM-P9oms",
+        "trailer_url": "https://www.youtube.com/watch?v=zswZM-P9oms",
         "provider": "Recomendado para Ti"
       }
     }
