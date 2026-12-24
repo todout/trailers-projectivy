@@ -53,16 +53,17 @@
       }
     },
     "la sociedad de la nieve": {
-      "count": 142,
-      "last_recommended": "2026-12-15",
+      "count": 143,
+      "last_recommended": "2026-12-24",
       "item": {
+        "tmdb_id": "movie:906126",
         "title": "La sociedad de la nieve",
-        "subtitle": "PELÍCULA • 2023 • 2h 23m",
+        "subtitle": "PELÍCULA • 2023 • 2h 25m",
         "media_type": "PELÍCULA",
         "year": "2023",
-        "extra_info": "2h 23m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
+        "extra_info": "2h 25m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
         "overview": "El 13 de octubre de 1972, el vuelo 571 de la Fuerza Aérea Uruguaya, fletado para llevar a un equipo de rugby a Chile, se estrella en un glaciar en el corazón de los Andes.",
         "youtube_id": "l9tP4M8URhQ",
         "trailer_url": "https://www.youtube.com/watch?v=l9tP4M8URhQ",
@@ -406,19 +407,20 @@
       }
     },
     "severance": {
-      "count": 139,
-      "last_recommended": "2026-12-15",
+      "count": 140,
+      "last_recommended": "2026-12-24",
       "item": {
+        "tmdb_id": "tv:95396",
         "title": "Severance",
-        "subtitle": "SERIE • 2022 • 2 Temporadas • 19 cap. • 48m",
+        "subtitle": "SERIE • 2022 • 3 Temporadas • 19 cap. • 45m",
         "media_type": "SERIE",
         "year": "2022",
-        "extra_info": "2 Temporadas • 19 cap. • 48m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/wrZjYKxObEaWZmjB7scQMYo40o8.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
-        "overview": "Mark Scout dirige un equipo en Lumon Industries cuyos empleados se han sometido a un procedimiento quirúrgico que separa sus recuerdos entre trabajo y vida personal. Este arriesgado experimento de conciliación es puesto en tela de juicio cuando Mark se encuentra envuelto en un misterio que le obligará a confrontar la verdadera naturaleza de su trabajo y de sí mismo.",
-        "youtube_id": "69p1h2en2OI",
-        "trailer_url": "https://www.youtube.com/watch?v=69p1h2en2OI",
+        "extra_info": "3 Temporadas • 19 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/xNVt7xHWyUcZfzrs5IHQ9arlmWl.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
+        "overview": "Mark dirige un equipo de oficinistas, cuyas memorias fueron divididas quirúrgicamente entre sus vidas personales y laborales. Cuando un colega misterioso aparece fuera del trabajo, inicia un viaje por descubrir la verdad sobre sus empleos.",
+        "youtube_id": "j1UZQKfG9gg",
+        "trailer_url": "https://www.youtube.com/watch?v=j1UZQKfG9gg",
         "provider": "Recomendado para Ti"
       }
     },
@@ -439,8 +441,8 @@
       }
     },
     "nada": {
-      "count": 4,
-      "last_recommended": "2026-12-16",
+      "count": 5,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "tv:201413",
         "title": "Nada",
@@ -713,8 +715,8 @@
       }
     },
     "reina roja": {
-      "count": 2,
-      "last_recommended": "2026-12-16",
+      "count": 3,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "tv:203667",
         "title": "Reina roja",
@@ -731,8 +733,8 @@
       }
     },
     "misántropo": {
-      "count": 3,
-      "last_recommended": "2026-12-16",
+      "count": 4,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "movie:605886",
         "title": "Misántropo",
@@ -801,8 +803,8 @@
       }
     },
     "la odisea de los giles": {
-      "count": 3,
-      "last_recommended": "2026-12-16",
+      "count": 4,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "movie:596054",
         "title": "La odisea de los giles",
@@ -819,8 +821,8 @@
       }
     },
     "el hijo de la novia": {
-      "count": 2,
-      "last_recommended": "2026-12-16",
+      "count": 3,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "movie:19460",
         "title": "El hijo de la novia",
@@ -1051,8 +1053,8 @@
       }
     },
     "un asunto privado": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "tv:112321",
         "title": "Un Asunto Privado",
@@ -1321,8 +1323,8 @@
       }
     },
     "truman": {
-      "count": 8,
-      "last_recommended": "2026-12-23",
+      "count": 9,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "movie:341744",
         "title": "Una sonrisa a la vida",
@@ -1519,8 +1521,8 @@
       }
     },
     "vientos de agua": {
-      "count": 4,
-      "last_recommended": "2026-12-23",
+      "count": 5,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "tv:15937",
         "title": "Vientos de agua",
@@ -1663,8 +1665,8 @@
       }
     },
     "the game": {
-      "count": 2,
-      "last_recommended": "2026-12-23",
+      "count": 3,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "movie:2649",
         "title": "El juego",
@@ -1717,8 +1719,8 @@
       }
     },
     "el cuerpo en llamas": {
-      "count": 1,
-      "last_recommended": "2026-12-19",
+      "count": 2,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "tv:229962",
         "title": "El cuerpo en llamas",
@@ -1825,18 +1827,18 @@
       }
     },
     "the gentlemen": {
-      "count": 2,
-      "last_recommended": "2026-12-23",
+      "count": 3,
+      "last_recommended": "2026-12-24",
       "item": {
-        "tmdb_id": "tv:236235",
-        "title": "Los caballeros",
-        "subtitle": "SERIE • 2024 • 3 Temporadas • 16 cap. • 45m",
-        "media_type": "SERIE",
-        "year": "2024",
-        "extra_info": "3 Temporadas • 16 cap. • 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w342/3BJ9nFUwROVisxkWPJJdZS3r9xc.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w780/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-        "overview": "Cuando el aristócrata Eddie hereda la finca familiar, descubre que alberga un enorme imperio de cannabis... y que sus propietarios no se van a ir a ninguna parte.",
+        "tmdb_id": "movie:522627",
+        "title": "Los Caballeros",
+        "subtitle": "PELÍCULA • 2020 • 1h 53m",
+        "media_type": "PELÍCULA",
+        "year": "2020",
+        "extra_info": "1h 53m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/tNZoj4tN3RqssMC0xvjqlaqB7no.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/tintsaQ0WLzZsTMkTiqtMB3rfc8.jpg",
+        "overview": "Un capo de la droga con un marcado estilo británico intenta vender su imperio a una dinastía de multimillonarios procedentes de Oklahoma.",
         "youtube_id": "jfP4OGskLis",
         "trailer_url": "https://www.youtube.com/watch?v=jfP4OGskLis",
         "provider": "Recomendado para Ti"
@@ -1861,8 +1863,8 @@
       }
     },
     "sherlock": {
-      "count": 1,
-      "last_recommended": "2026-12-20",
+      "count": 2,
+      "last_recommended": "2026-12-24",
       "item": {
         "tmdb_id": "tv:19885",
         "title": "Sherlock",
@@ -2073,6 +2075,114 @@
         "overview": "Es Nochebuena en Argentina. Un escritor famoso que no es feliz y que decide viajar al encuentro de su amada; un médico que quiere ligar con una española, y un odontólogo loco por encontrar el juguete que su hijo quiere de regalo. Una ácida visión sobre la otra cara de la navidad, donde la clase media insiste en sostener una celebración que ya ha perdido su naturaleza. Todos la festejan, pero se centra en los que quedan fuera: los protagonistas, que transitan en un mundo al revés, un mundo en el que irónicamente los justicieros se vuelven delincuentes y los nobles, miserables.",
         "youtube_id": "zswZM-P9oms",
         "trailer_url": "https://www.youtube.com/watch?v=zswZM-P9oms",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "asalto al banco central": {
+      "count": 1,
+      "last_recommended": "2026-12-24",
+      "item": {
+        "tmdb_id": "tv:236449",
+        "title": "Asalto al Banco Central",
+        "subtitle": "SERIE • 2024 • Miniserie • 5 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "Miniserie • 5 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/qotEvxBhgVJpnN3Mf23GYJ3ESRG.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/bodPktpIZRsMbM2FBhdHBQqedZC.jpg",
+        "overview": "España, 1981. Un grupo de hombres armados atraca un banco y toma cientos de rehenes. Una periodista compite con las autoridades para descubrir el verdadero motivo del golpe.",
+        "youtube_id": "EDmrzRfUG80",
+        "trailer_url": "https://www.youtube.com/watch?v=EDmrzRfUG80",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "empieza el baile": {
+      "count": 1,
+      "last_recommended": "2026-12-24",
+      "item": {
+        "tmdb_id": "movie:924054",
+        "title": "Empieza el baile",
+        "subtitle": "PELÍCULA • 2023 • 1h 38m",
+        "media_type": "PELÍCULA",
+        "year": "2023",
+        "extra_info": "1h 38m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/39PwnUTPbDjeNS6Yg5FP7kJqEGE.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/93gKddwfNoWwATiUW4MZQ5MJxvA.jpg",
+        "overview": "Carlos y Margarita fueron la pareja de tango más famosa y reconocida de su época. Hoy, poco y nada queda de ese esplendor, de esa pasión que los llevó a compartir, escenarios, viajes y vida... Carlos vive en Madrid, disfrutando de la segunda oportunidad que le ha dado la vida y Margarita vive en Buenos Aires inmersa en la pobreza y el olvido, pero con ese humor socarrón y canalla que siempre la ha caracterizado. Junto a su inseparable amigo Pichuquito, la pareja inicia un viaje desde la ciudad de Carlos Gardel hasta el pie de la cordillera de Los Andes en busca de respuestas, que los enfrentará a sus recuerdos, a sus miedos, pero sobre todo a sus verdaderos deseos.",
+        "youtube_id": "PMq3Zl4f6AQ",
+        "trailer_url": "https://www.youtube.com/watch?v=PMq3Zl4f6AQ",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "lupin": {
+      "count": 1,
+      "last_recommended": "2026-12-24",
+      "item": {
+        "tmdb_id": "tv:96677",
+        "title": "Lupin",
+        "subtitle": "SERIE • 2021 • 3 Temporadas • 25 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2021",
+        "extra_info": "3 Temporadas • 25 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+        "overview": "Inspirado en las aventuras de Arsène Lupin, el caballeroso ladrón Assane Diop se propone vengar a su padre de las injusticias sufridas a manos de una familia adinerada.",
+        "youtube_id": "yX5Py7lL5dw",
+        "trailer_url": "https://www.youtube.com/watch?v=yX5Py7lL5dw",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el marginal": {
+      "count": 1,
+      "last_recommended": "2026-12-24",
+      "item": {
+        "tmdb_id": "tv:67166",
+        "title": "El marginal",
+        "subtitle": "SERIE • 2016 • 5 Temporadas • 43 cap. • 60m",
+        "media_type": "SERIE",
+        "year": "2016",
+        "extra_info": "5 Temporadas • 43 cap. • 60m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/p1GFsUK5nCVHYNtjRxoGyfGdD9C.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/b2HJgNFTyqhd2BKmgWImG6r7mGy.jpg",
+        "overview": "Sigue la historia de Miguel Palacios, un ex policía que se infiltra como convicto en la peligrosa cárcel de San Onofre bajo el nombre de Pastor. Su misión es desarticular una red criminal y localizar a la hija secuestrada de un juez corrupto, mientras sobrevive a los códigos del hampa carcelario.",
+        "youtube_id": "mN7xQF3hO1M",
+        "trailer_url": "https://www.youtube.com/watch?v=mN7xQF3hO1M",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "catch me if you can": {
+      "count": 1,
+      "last_recommended": "2026-12-24",
+      "item": {
+        "tmdb_id": "movie:640",
+        "title": "Atrápame si puedes",
+        "subtitle": "PELÍCULA • 2002 • 2h 21m",
+        "media_type": "PELÍCULA",
+        "year": "2002",
+        "extra_info": "2h 21m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/wcWi3xIEzIjDERTZyWoqryQGURA.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/eS3xZQ1C8lt6mm4K5lTmjbYn2HE.jpg",
+        "overview": "Basada en una historia real. En los años sesenta, Frank W. Abagnale era un joven y escurridizo delincuente que adoptaba diversas identidades (médico, abogado o copiloto de líneas aéreas). Carl Hanratty, un agente del FBI, tenía la misión de seguir su pista y capturarlo para llevarlo ante la justicia, pero Frank siempre iba un paso por delante de él.",
+        "youtube_id": "DwOXbHnnmMc",
+        "trailer_url": "https://www.youtube.com/watch?v=DwOXbHnnmMc",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "ocean's eleven": {
+      "count": 1,
+      "last_recommended": "2026-12-24",
+      "item": {
+        "tmdb_id": "movie:161",
+        "title": "La Gran Estafa",
+        "subtitle": "PELÍCULA • 2001 • 1h 56m",
+        "media_type": "PELÍCULA",
+        "year": "2001",
+        "extra_info": "1h 56m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/fxLINgpYDDRDljEn3ukKhOcvZdw.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/ncoqdHs1poUaBqyKic9YI8ai7MP.jpg",
+        "overview": "Danny Ocean es un carismático ladrón que, tan sólo 24 horas después de cumplir una larga condena en prisión, ya está planeando su próximo delito. Su objetivo: realizar el mayor atraco de casinos de la historia. Para ello formará un equipo de once hombres, cada uno de ellos el mejor en su campo. Sin embargo surgirá un problema inesperado: el dueño de los locales, Terry Benedic, está saliendo con Tess, su ex-mujer.",
+        "youtube_id": "YNBBj47zx44",
+        "trailer_url": "https://www.youtube.com/watch?v=YNBBj47zx44",
         "provider": "Recomendado para Ti"
       }
     }
