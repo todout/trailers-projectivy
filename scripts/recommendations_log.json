@@ -157,19 +157,21 @@
       }
     },
     "sugar": {
-      "count": 138,
-      "last_recommended": "2026-12-15",
+      "count": 139,
+      "last_recommended": "2026-12-26",
       "item": {
+        "tmdb_id": "tv:203744",
         "title": "Sugar",
         "subtitle": "SERIE • 2024 • 2 Temporadas • 16 cap. • 45m",
         "media_type": "SERIE",
         "year": "2024",
         "extra_info": "2 Temporadas • 16 cap. • 45m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/hL8GNwTjFlvB3nyMuIYldLWWYb5.jpg",
-        "overview": "John Sugar es un detective privado que se adentra en los barrios más oscuros de L.A., aunque él solo ve lo bueno de la humanidad. A Sugar lo acecha un secreto demasiado peligroso.",
+        "poster_url": "https://image.tmdb.org/t/p/w342/dNrk52Rt13MxwahLneTZJezM6qD.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/hL8GNwTjFlvB3nyMuIYldLWWYb5.jpg",
+        "overview": "John Sugar es un investigador privado que navega los rincones oscuros de Los Ángeles. Aunque solo ve lo bueno de la humanidad, está afligido por un secreto muy peligroso de exponer.",
         "youtube_id": "bb_UeDI7rT4",
-        "trailer_url": "https://www.youtube.com/watch?v=bb_UeDI7rT4"
+        "trailer_url": "https://www.youtube.com/watch?v=bb_UeDI7rT4",
+        "provider": "Recomendado para Ti"
       }
     },
     "relatos salvajes": {
@@ -475,8 +477,8 @@
       }
     },
     "un crimen argentino": {
-      "count": 3,
-      "last_recommended": "2026-12-18",
+      "count": 4,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "movie:941959",
         "title": "Un crimen argentino",
@@ -511,19 +513,21 @@
       }
     },
     "the white lotus": {
-      "count": 1,
-      "last_recommended": "2026-08-09",
+      "count": 2,
+      "last_recommended": "2026-12-26",
       "item": {
+        "tmdb_id": "tv:111803",
         "title": "The White Lotus",
-        "subtitle": "SERIE • 2021 • 14 cap. • 19m",
+        "subtitle": "SERIE • 2021 • 3 Temporadas • 21 cap. • 45m",
         "media_type": "SERIE",
         "year": "2021",
-        "extra_info": "14 cap. • 19m",
-        "poster_url": "https://image.tmdb.org/t/p/w500/gbSaK9v1CbcYH1ISgbM7XObD2dW.jpg",
-        "backdrop_url": "https://image.tmdb.org/t/p/w500/rCTLaPwuApDx8vLGjYZ9pRl7zRB.jpg",
-        "overview": "Ingeniosa sátira social que sigue las andanzas de diferentes empleados y huéspedes de un exclusivo resort a lo largo de una semana de lo más transformativa.",
+        "extra_info": "3 Temporadas • 21 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/gbSaK9v1CbcYH1ISgbM7XObD2dW.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/qVBIAcZkK5j6WRq7JehJcOMbdgb.jpg",
+        "overview": "Sigue las vacaciones de varios huéspedes y empleados de un exclusivo hotel a lo largo de una semana, mientras se relajan y rejuvenecen en el paraíso. Pero, con cada día que pasa, surge una complejidad más oscura en estos viajeros perfectos, los alegres empleados del hotel y el idílico lugar en sí.",
         "youtube_id": "CKyDlmdGc5k",
-        "trailer_url": "https://www.youtube.com/watch?v=CKyDlmdGc5k"
+        "trailer_url": "https://www.youtube.com/watch?v=CKyDlmdGc5k",
+        "provider": "Recomendado para Ti"
       }
     },
     "nueve reinas": {
@@ -627,8 +631,8 @@
       }
     },
     "mindhunter": {
-      "count": 2,
-      "last_recommended": "2026-12-16",
+      "count": 3,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "tv:67744",
         "title": "MINDHUNTER",
@@ -1127,8 +1131,8 @@
       }
     },
     "los sospechosos de siempre": {
-      "count": 1,
-      "last_recommended": "2026-12-15",
+      "count": 2,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "movie:629",
         "title": "Los sospechosos de siempre",
@@ -1181,8 +1185,8 @@
       }
     },
     "tarde para la ira": {
-      "count": 2,
-      "last_recommended": "2026-12-18",
+      "count": 3,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "movie:411638",
         "title": "Tarde para la ira",
@@ -1235,8 +1239,8 @@
       }
     },
     "slow horses": {
-      "count": 1,
-      "last_recommended": "2026-12-16",
+      "count": 2,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "tv:95480",
         "title": "Caballos lentos",
@@ -1325,8 +1329,8 @@
       }
     },
     "truman": {
-      "count": 10,
-      "last_recommended": "2026-12-25",
+      "count": 11,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "movie:341744",
         "title": "Una sonrisa a la vida",
@@ -1433,8 +1437,8 @@
       }
     },
     "modelo 77": {
-      "count": 3,
-      "last_recommended": "2026-12-20",
+      "count": 4,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "movie:913991",
         "title": "Modelo 77",
@@ -1445,8 +1449,8 @@
         "poster_url": "https://image.tmdb.org/t/p/w342/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg",
         "backdrop_url": "https://image.tmdb.org/t/p/w780/pZkhtaqZzcTSz2e5GxUj3CM6jz6.jpg",
         "overview": "Cárcel Modelo. Barcelona, 1977. Manuel (Miguel Herrán), un joven contable, encarcelado y pendiente de juicio por cometer un desfalco, se enfrenta a una posible pena de entre 10 y 20 años, un castigo desproporcionado para la cuantía de su delito. Pronto, junto a su compañero de celda, Pino (Javier Gutiérrez), se une a un grupo de presos comunes que se está organizando para exigir una amnistía. Se inicia una guerra por la libertad que hará tambalearse al sistema penitenciario español. Si las cosas están cambiando fuera, dentro también tendrán que hacerlo",
-        "youtube_id": "Lp-AtB0ny3k",
-        "trailer_url": "https://www.youtube.com/watch?v=Lp-AtB0ny3k",
+        "youtube_id": "Y1e-NJObVFQ",
+        "trailer_url": "https://www.youtube.com/watch?v=Y1e-NJObVFQ",
         "provider": "Recomendado para Ti"
       }
     },
@@ -1505,8 +1509,8 @@
       }
     },
     "la isla mínima": {
-      "count": 3,
-      "last_recommended": "2026-12-22",
+      "count": 4,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "movie:236735",
         "title": "La isla mínima",
@@ -1721,8 +1725,8 @@
       }
     },
     "el cuerpo en llamas": {
-      "count": 2,
-      "last_recommended": "2026-12-24",
+      "count": 3,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "tv:229962",
         "title": "El cuerpo en llamas",
@@ -1793,8 +1797,8 @@
       }
     },
     "poker face": {
-      "count": 1,
-      "last_recommended": "2026-12-20",
+      "count": 2,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "tv:120998",
         "title": "Poker Face",
@@ -2081,8 +2085,8 @@
       }
     },
     "asalto al banco central": {
-      "count": 1,
-      "last_recommended": "2026-12-24",
+      "count": 2,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "tv:236449",
         "title": "Asalto al Banco Central",
@@ -2243,8 +2247,8 @@
       }
     },
     "galgos": {
-      "count": 1,
-      "last_recommended": "2026-12-25",
+      "count": 2,
+      "last_recommended": "2026-12-26",
       "item": {
         "tmdb_id": "tv:214216",
         "title": "Galgos",
@@ -2437,6 +2441,114 @@
         "overview": "Después de pasar por la cárcel, Johnny Clay ha decidido dar el último golpe de su vida, el que le permita retirarse junto a su amada Fay. El plan es llevarse la recaudación de las carreras de caballos de un hipódromo. Después de una meticulosa selección de colaboradores, planea la estrategia del asalto con una precisión insospechada. Tratará de provocar un altercado en la sala de apuestas y matar al caballo favorito de la séptima carrera. Clay cuenta con la ayuda de Randy, un policía sobornado, George, el cajero de las apuestas, y Mike, barman del hipódromo. El atraco se desarrolla según lo previsto, pero los problemas se presentan con el reparto del botín.",
         "youtube_id": "mVRiezkxwDg",
         "trailer_url": "https://www.youtube.com/watch?v=mVRiezkxwDg",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "presunto inocente": {
+      "count": 1,
+      "last_recommended": "2026-12-26",
+      "item": {
+        "tmdb_id": "tv:156933",
+        "title": "Se presume inocente",
+        "subtitle": "SERIE • 2024 • 2 Temporadas • 16 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2024",
+        "extra_info": "2 Temporadas • 16 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/u1keQ8BmyL4qaTICQLKqWDQ4dXh.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/qzi8rTS2KpkrYNWxC1tt7xkRlTY.jpg",
+        "overview": "Un asesinato espantoso pone de cabeza la oficina de la fiscalía de Chicago cuando uno de los suyos resulta sospechoso del crimen, por lo que el acusado tendrá que luchar por mantener unida a su familia.",
+        "youtube_id": "VCDqmXOpZPw",
+        "trailer_url": "https://www.youtube.com/watch?v=VCDqmXOpZPw",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "que dios nos perdone": {
+      "count": 1,
+      "last_recommended": "2026-12-26",
+      "item": {
+        "tmdb_id": "movie:394684",
+        "title": "Que Dios nos perdone",
+        "subtitle": "PELÍCULA • 2016 • 2h 7m",
+        "media_type": "PELÍCULA",
+        "year": "2016",
+        "extra_info": "2h 7m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/u1oRVKazdDa99fAJJkGjT0mZXUb.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/92oqNzaQrXbqc7ewO2BPfnLBVvi.jpg",
+        "overview": "Javier Alfaro, un policía de homicidios con problemas de conducta acaba de incorporarse a su trabajo tras un periodo de suspensión por agresión. José Velarde es su compañero y además su antítesis… callado, retraído, tartamudo y absolutamente minucioso en sus investigaciones. Ambos deben enfrentarse a un asesino en serie de ancianas que actúa en el centro de Madrid y cuyas pautas son ganarse la confianza de las ancianas hasta conseguir entrar en sus casas donde las viola y las mata a golpes.",
+        "youtube_id": "4vOFjgZC3RU",
+        "trailer_url": "https://www.youtube.com/watch?v=4vOFjgZC3RU",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el gran lebowski": {
+      "count": 1,
+      "last_recommended": "2026-12-26",
+      "item": {
+        "tmdb_id": "movie:115",
+        "title": "El gran Lebowski: Identidad peligrosa",
+        "subtitle": "PELÍCULA • 1998 • 1h 57m",
+        "media_type": "PELÍCULA",
+        "year": "1998",
+        "extra_info": "1h 57m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/EJFkJD9BH400jfzKz3W5xLYHQa.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/lpTXHNKCozJgfUQZZJ1Xn3LKpIS.jpg",
+        "overview": "El Nota es un hombre fracasado y en paro que un día es confundido con otra persona con su mismo nombre. Dos matones irrumpen en su apartamento y destrozan su alfombra creyendo que están ante Jeff Lebowski un millonario de Pasadena. El primer error de El Nota es visitar a su opulento tocayo con la esperanza de que le reponga su vieja alfombra.Sin embargo, nuestro reticente héroe y su compinche Water se ven atrapados en un thriller con toques humorísticos muy al estilo de los hermanos Coen donde se mezclan la extorsión, la traición, la decepción, el chantaje, el sexo y las drogas.",
+        "youtube_id": "3pGyhLA_HQE",
+        "trailer_url": "https://www.youtube.com/watch?v=3pGyhLA_HQE",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "atrápame si puedes": {
+      "count": 1,
+      "last_recommended": "2026-12-26",
+      "item": {
+        "tmdb_id": "movie:640",
+        "title": "Atrápame si puedes",
+        "subtitle": "PELÍCULA • 2002 • 2h 21m",
+        "media_type": "PELÍCULA",
+        "year": "2002",
+        "extra_info": "2h 21m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/wcWi3xIEzIjDERTZyWoqryQGURA.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/eS3xZQ1C8lt6mm4K5lTmjbYn2HE.jpg",
+        "overview": "Basada en una historia real. En los años sesenta, Frank W. Abagnale era un joven y escurridizo delincuente que adoptaba diversas identidades (médico, abogado o copiloto de líneas aéreas). Carl Hanratty, un agente del FBI, tenía la misión de seguir su pista y capturarlo para llevarlo ante la justicia, pero Frank siempre iba un paso por delante de él.",
+        "youtube_id": "DwOXbHnnmMc",
+        "trailer_url": "https://www.youtube.com/watch?v=DwOXbHnnmMc",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "snatch": {
+      "count": 1,
+      "last_recommended": "2026-12-26",
+      "item": {
+        "tmdb_id": "movie:107",
+        "title": "Snatch: Cerdos y diamantes",
+        "subtitle": "PELÍCULA • 2000 • 1h 44m",
+        "media_type": "PELÍCULA",
+        "year": "2000",
+        "extra_info": "1h 44m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/ziWecvSRGjqeNKPx3kMqlYwssDo.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/32V4uHVRU2fbDsQl1dsYsZm3uba.jpg",
+        "overview": "Franky es un ladrón de diamantes que tiene que entregar un valioso ejemplar a su jefe Avi, pero, antes de hacerlo, se deja convencer por un tal Boris para apostar en un combate ilegal de boxeo. En realidad, se trata de una trampa para arrebatarle el diamante. Cuando Avi se entera, contrata a Tony para encontrar a Franky y al diamante. Descubierto el triste destino de Franky, la recuperación de la gema desaparecida provoca una situación caótica, donde el engaño, el chantaje y el fraude se mezclan de forma sangrienta con perros, diamantes, boxeadores y gran variedad de armas.",
+        "youtube_id": "_bMAF2WMcL0",
+        "trailer_url": "https://www.youtube.com/watch?v=_bMAF2WMcL0",
+        "provider": "Recomendado para Ti"
+      }
+    },
+    "el infiltrado": {
+      "count": 1,
+      "last_recommended": "2026-12-26",
+      "item": {
+        "tmdb_id": "tv:61859",
+        "title": "El infiltrado",
+        "subtitle": "SERIE • 2016 • 2 Temporadas • 12 cap. • 45m",
+        "media_type": "SERIE",
+        "year": "2016",
+        "extra_info": "2 Temporadas • 12 cap. • 45m",
+        "poster_url": "https://image.tmdb.org/t/p/w342/mpegR0goWmr1uBZ5DaPGIQDvMHg.jpg",
+        "backdrop_url": "https://image.tmdb.org/t/p/w780/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg",
+        "overview": "El exsoldado británico Jonathan Pine es reclutado por la agente Burr, de los servicios de inteligencia, para infiltrarse en la red de un traficante de armas internacional liderada por Richard Onslow Roper.",
+        "youtube_id": "PNR-q3mgxFM",
+        "trailer_url": "https://www.youtube.com/watch?v=PNR-q3mgxFM",
         "provider": "Recomendado para Ti"
       }
     }
